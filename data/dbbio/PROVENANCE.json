@@ -1,0 +1,24 @@
+{
+  "dataset": "DB-Bio (Yang, Zhu, Gurevych, ACL 2025, doi:10.18653/v1/2025.acl-long.1404)",
+  "source": "https://huggingface.co/datasets/gabrielloiseau/DB-Bio",
+  "revision": "1f0465475dfe87197f37fa55928dae5ca8e0cca0",
+  "license": "Apache-2.0",
+  "downloaded": "2026-10-28",
+  "files": {
+    "raw/train.jsonl": {
+      "sha256": "36962e85aa8a74f0da9cbfb470f111596bcb59c13ac9ad5ace7395f25d64ade9",
+      "rows": 1938
+    },
+    "raw/val.jsonl": {
+      "sha256": "640e34fd580e9728070f2adc44111e0591e0da58778aed322939a496dc5a42e0",
+      "rows": 243
+    },
+    "raw/test.jsonl": {
+      "sha256": "7d6146d70a423ec48b46d25c2de0ec18d88242cb1370b4ac09dc5f3e57c855a0",
+      "rows": 239
+    }
+  },
+  "wikidata": "wikidata/{titles,persons,entities}.json: Wikipedia API (title → QID, redirects resolved) and Wikidata SPARQL, fetched 2026-10-28 by `python -m rtg.data.dbbio --fetch`; Wikidata content is CC0.",
+  "use": "R2 (docs/experiments.md §2.2, §3). Loader: rtg/data/dbbio.py.",
+  "sealed": "150 documents of a 500-document sample are the sealed test set of a separate study; their id list is in sealed_ids.json, DBBIO-n = index n of train ‖ val ‖ test, verified 350/350 on the non-sealed ones). rtg.data.dbbio.r2_split leaves them out by default: 126 in train, 14 in test, 10 in val."
+}

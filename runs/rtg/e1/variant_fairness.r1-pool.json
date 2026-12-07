@@ -1,0 +1,152 @@
+{
+ "instance": "r1-pool",
+ "documents": 780,
+ "spans": {
+  "raw": 31989,
+  "roles": 17321
+ },
+ "by_variant": {
+  "raw": {
+   "top": 1771,
+   "rtg": 1771,
+   "dp1": 1790,
+   "dp10": 1791,
+   "llm": 3980,
+   "intact": 3459
+  },
+  "roles": {
+   "top": 649,
+   "rtg": 649,
+   "dp1": 668,
+   "dp10": 669,
+   "llm": 1008,
+   "intact": 783
+  }
+ },
+ "ratio_llm_over_rtg": {
+  "raw": 2.2473178994918124,
+  "roles": 1.5531587057010785
+ },
+ "top_survivors": [
+  {
+   "text": "preventive detention",
+   "documents": 33
+  },
+  {
+   "text": "the King",
+   "documents": 22
+  },
+  {
+   "text": "applicant",
+   "documents": 19
+  },
+  {
+   "text": "the Board",
+   "documents": 14
+  },
+  {
+   "text": "the villages",
+   "documents": 14
+  },
+  {
+   "text": "Government",
+   "documents": 13
+  },
+  {
+   "text": "the prison",
+   "documents": 13
+  },
+  {
+   "text": "BBC Scotland",
+   "documents": 12
+  },
+  {
+   "text": "gender reassignment",
+   "documents": 10
+  },
+  {
+   "text": "the expert",
+   "documents": 10
+  },
+  {
+   "text": "the company",
+   "documents": 9
+  },
+  {
+   "text": "the Council",
+   "documents": 8
+  },
+  {
+   "text": "the Minister",
+   "documents": 7
+  },
+  {
+   "text": "the registry",
+   "documents": 6
+  },
+  {
+   "text": "judicial review",
+   "documents": 6
+  },
+  {
+   "text": "Autonomous Community",
+   "documents": 6
+  },
+  {
+   "text": "the Office",
+   "documents": 6
+  },
+  {
+   "text": "the prosecutor",
+   "documents": 6
+  },
+  {
+   "text": "hospital",
+   "documents": 5
+  },
+  {
+   "text": "public prosecutor",
+   "documents": 4
+  },
+  {
+   "text": "police officers",
+   "documents": 4
+  },
+  {
+   "text": "The Board",
+   "documents": 4
+  },
+  {
+   "text": "the Criminal Code",
+   "documents": 4
+  },
+  {
+   "text": "The Council",
+   "documents": 4
+  },
+  {
+   "text": "the Appeals Selection Committee",
+   "documents": 4
+  },
+  {
+   "text": "health insurance",
+   "documents": 4
+  },
+  {
+   "text": "applicants",
+   "documents": 4
+  },
+  {
+   "text": "the assessor",
+   "documents": 3
+  },
+  {
+   "text": "a doctor",
+   "documents": 3
+  },
+  {
+   "text": "the defendant",
+   "documents": 3
+  }
+ ]
+}

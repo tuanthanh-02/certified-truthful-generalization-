@@ -1,0 +1,482 @@
+{
+ "family": "OCCUPATION",
+ "source": "DBpedia l3 → l2 (DB-Bio)",
+ "values": [
+  "ChessPlayer",
+  "HorseTrainer",
+  "FashionDesigner",
+  "Congressman",
+  "MartialArtist",
+  "BaseballPlayer",
+  "Architect",
+  "Comedian",
+  "BasketballPlayer",
+  "FormulaOneRacer",
+  "Painter",
+  "SoccerPlayer",
+  "Ambassador",
+  "Engineer",
+  "LacrossePlayer",
+  "Chef",
+  "Medician",
+  "Astronaut",
+  "TennisPlayer",
+  "Photographer",
+  "ClassicalMusicArtist",
+  "Cyclist",
+  "TableTennisPlayer",
+  "Entomologist"
+ ],
+ "nodes": [
+  "ChessPlayer",
+  "Athlete",
+  "a person",
+  "HorseTrainer",
+  "Person",
+  "FashionDesigner",
+  "Artist",
+  "Congressman",
+  "Politician",
+  "MartialArtist",
+  "BaseballPlayer",
+  "Architect",
+  "Comedian",
+  "BasketballPlayer",
+  "FormulaOneRacer",
+  "RacingDriver",
+  "Painter",
+  "SoccerPlayer",
+  "Ambassador",
+  "Engineer",
+  "LacrossePlayer",
+  "Chef",
+  "Medician",
+  "Scientist",
+  "Astronaut",
+  "TennisPlayer",
+  "Photographer",
+  "ClassicalMusicArtist",
+  "MusicalArtist",
+  "Cyclist",
+  "TableTennisPlayer",
+  "Entomologist"
+ ],
+ "parent": {
+  "ChessPlayer": "Athlete",
+  "Athlete": "a person",
+  "a person": null,
+  "HorseTrainer": "Person",
+  "Person": "a person",
+  "FashionDesigner": "Artist",
+  "Artist": "a person",
+  "Congressman": "Politician",
+  "Politician": "a person",
+  "MartialArtist": "Athlete",
+  "BaseballPlayer": "Athlete",
+  "Architect": "Person",
+  "Comedian": "Artist",
+  "BasketballPlayer": "Athlete",
+  "FormulaOneRacer": "RacingDriver",
+  "RacingDriver": "a person",
+  "Painter": "Artist",
+  "SoccerPlayer": "Athlete",
+  "Ambassador": "Person",
+  "Engineer": "Person",
+  "LacrossePlayer": "Athlete",
+  "Chef": "Person",
+  "Medician": "Scientist",
+  "Scientist": "a person",
+  "Astronaut": "Person",
+  "TennisPlayer": "Athlete",
+  "Photographer": "Artist",
+  "ClassicalMusicArtist": "MusicalArtist",
+  "MusicalArtist": "a person",
+  "Cyclist": "Athlete",
+  "TableTennisPlayer": "Athlete",
+  "Entomologist": "Scientist"
+ },
+ "valid": [
+  [
+   "Ambassador",
+   "Ambassador"
+  ],
+  [
+   "Architect",
+   "Architect"
+  ],
+  [
+   "Artist",
+   "Comedian"
+  ],
+  [
+   "Artist",
+   "FashionDesigner"
+  ],
+  [
+   "Artist",
+   "Painter"
+  ],
+  [
+   "Artist",
+   "Photographer"
+  ],
+  [
+   "Astronaut",
+   "Astronaut"
+  ],
+  [
+   "Athlete",
+   "BaseballPlayer"
+  ],
+  [
+   "Athlete",
+   "BasketballPlayer"
+  ],
+  [
+   "Athlete",
+   "ChessPlayer"
+  ],
+  [
+   "Athlete",
+   "Cyclist"
+  ],
+  [
+   "Athlete",
+   "LacrossePlayer"
+  ],
+  [
+   "Athlete",
+   "MartialArtist"
+  ],
+  [
+   "Athlete",
+   "SoccerPlayer"
+  ],
+  [
+   "Athlete",
+   "TableTennisPlayer"
+  ],
+  [
+   "Athlete",
+   "TennisPlayer"
+  ],
+  [
+   "BaseballPlayer",
+   "BaseballPlayer"
+  ],
+  [
+   "BasketballPlayer",
+   "BasketballPlayer"
+  ],
+  [
+   "Chef",
+   "Chef"
+  ],
+  [
+   "ChessPlayer",
+   "ChessPlayer"
+  ],
+  [
+   "ClassicalMusicArtist",
+   "ClassicalMusicArtist"
+  ],
+  [
+   "Comedian",
+   "Comedian"
+  ],
+  [
+   "Congressman",
+   "Congressman"
+  ],
+  [
+   "Cyclist",
+   "Cyclist"
+  ],
+  [
+   "Engineer",
+   "Engineer"
+  ],
+  [
+   "Entomologist",
+   "Entomologist"
+  ],
+  [
+   "FashionDesigner",
+   "FashionDesigner"
+  ],
+  [
+   "FormulaOneRacer",
+   "FormulaOneRacer"
+  ],
+  [
+   "HorseTrainer",
+   "HorseTrainer"
+  ],
+  [
+   "LacrossePlayer",
+   "LacrossePlayer"
+  ],
+  [
+   "MartialArtist",
+   "MartialArtist"
+  ],
+  [
+   "Medician",
+   "Medician"
+  ],
+  [
+   "MusicalArtist",
+   "ClassicalMusicArtist"
+  ],
+  [
+   "Painter",
+   "Painter"
+  ],
+  [
+   "Person",
+   "Ambassador"
+  ],
+  [
+   "Person",
+   "Architect"
+  ],
+  [
+   "Person",
+   "Astronaut"
+  ],
+  [
+   "Person",
+   "Chef"
+  ],
+  [
+   "Person",
+   "Engineer"
+  ],
+  [
+   "Person",
+   "HorseTrainer"
+  ],
+  [
+   "Photographer",
+   "Photographer"
+  ],
+  [
+   "Politician",
+   "Congressman"
+  ],
+  [
+   "RacingDriver",
+   "FormulaOneRacer"
+  ],
+  [
+   "Scientist",
+   "Entomologist"
+  ],
+  [
+   "Scientist",
+   "Medician"
+  ],
+  [
+   "SoccerPlayer",
+   "SoccerPlayer"
+  ],
+  [
+   "TableTennisPlayer",
+   "TableTennisPlayer"
+  ],
+  [
+   "TennisPlayer",
+   "TennisPlayer"
+  ],
+  [
+   "a person",
+   "Ambassador"
+  ],
+  [
+   "a person",
+   "Architect"
+  ],
+  [
+   "a person",
+   "Astronaut"
+  ],
+  [
+   "a person",
+   "BaseballPlayer"
+  ],
+  [
+   "a person",
+   "BasketballPlayer"
+  ],
+  [
+   "a person",
+   "Chef"
+  ],
+  [
+   "a person",
+   "ChessPlayer"
+  ],
+  [
+   "a person",
+   "ClassicalMusicArtist"
+  ],
+  [
+   "a person",
+   "Comedian"
+  ],
+  [
+   "a person",
+   "Congressman"
+  ],
+  [
+   "a person",
+   "Cyclist"
+  ],
+  [
+   "a person",
+   "Engineer"
+  ],
+  [
+   "a person",
+   "Entomologist"
+  ],
+  [
+   "a person",
+   "FashionDesigner"
+  ],
+  [
+   "a person",
+   "FormulaOneRacer"
+  ],
+  [
+   "a person",
+   "HorseTrainer"
+  ],
+  [
+   "a person",
+   "LacrossePlayer"
+  ],
+  [
+   "a person",
+   "MartialArtist"
+  ],
+  [
+   "a person",
+   "Medician"
+  ],
+  [
+   "a person",
+   "Painter"
+  ],
+  [
+   "a person",
+   "Photographer"
+  ],
+  [
+   "a person",
+   "SoccerPlayer"
+  ],
+  [
+   "a person",
+   "TableTennisPlayer"
+  ],
+  [
+   "a person",
+   "TennisPlayer"
+  ]
+ ],
+ "cost": {
+  "ChessPlayer": 0.0,
+  "Athlete": 1.0,
+  "a person": 2.0,
+  "HorseTrainer": 0.0,
+  "Person": 1.0,
+  "FashionDesigner": 0.0,
+  "Artist": 1.0,
+  "Congressman": 0.0,
+  "Politician": 1.0,
+  "MartialArtist": 0.0,
+  "BaseballPlayer": 0.0,
+  "Architect": 0.0,
+  "Comedian": 0.0,
+  "BasketballPlayer": 0.0,
+  "FormulaOneRacer": 0.0,
+  "RacingDriver": 1.0,
+  "Painter": 0.0,
+  "SoccerPlayer": 0.0,
+  "Ambassador": 0.0,
+  "Engineer": 0.0,
+  "LacrossePlayer": 0.0,
+  "Chef": 0.0,
+  "Medician": 0.0,
+  "Scientist": 1.0,
+  "Astronaut": 0.0,
+  "TennisPlayer": 0.0,
+  "Photographer": 0.0,
+  "ClassicalMusicArtist": 0.0,
+  "MusicalArtist": 1.0,
+  "Cyclist": 0.0,
+  "TableTennisPlayer": 0.0,
+  "Entomologist": 0.0
+ },
+ "render": {
+  "ChessPlayer": "Chess Player",
+  "Athlete": "an athlete",
+  "a person": "a person",
+  "HorseTrainer": "Horse Trainer",
+  "Person": "a person",
+  "FashionDesigner": "Fashion Designer",
+  "Artist": "an artist",
+  "Congressman": "Congressman",
+  "Politician": "a politician",
+  "MartialArtist": "Martial Artist",
+  "BaseballPlayer": "Baseball Player",
+  "Architect": "Architect",
+  "Comedian": "Comedian",
+  "BasketballPlayer": "Basketball Player",
+  "FormulaOneRacer": "Formula One Racer",
+  "RacingDriver": "a racing driver",
+  "Painter": "Painter",
+  "SoccerPlayer": "Soccer Player",
+  "Ambassador": "Ambassador",
+  "Engineer": "Engineer",
+  "LacrossePlayer": "Lacrosse Player",
+  "Chef": "Chef",
+  "Medician": "Medician",
+  "Scientist": "a scientist",
+  "Astronaut": "Astronaut",
+  "TennisPlayer": "Tennis Player",
+  "Photographer": "Photographer",
+  "ClassicalMusicArtist": "Classical Music Artist",
+  "MusicalArtist": "musical artist",
+  "Cyclist": "Cyclist",
+  "TableTennisPlayer": "Table Tennis Player",
+  "Entomologist": "Entomologist"
+ },
+ "prior": {
+  "ChessPlayer": 0.046875,
+  "HorseTrainer": 0.0381030701754386,
+  "FashionDesigner": 0.03755482456140351,
+  "Congressman": 0.0512609649122807,
+  "MartialArtist": 0.05071271929824561,
+  "BaseballPlayer": 0.0512609649122807,
+  "Architect": 0.04906798245614035,
+  "Comedian": 0.055098684210526314,
+  "BasketballPlayer": 0.05180921052631579,
+  "FormulaOneRacer": 0.04742324561403509,
+  "Painter": 0.05235745614035088,
+  "SoccerPlayer": 0.05180921052631579,
+  "Ambassador": 0.04139254385964912,
+  "Engineer": 0.04468201754385965,
+  "LacrossePlayer": 0.02275219298245614,
+  "Chef": 0.02987938596491228,
+  "Medician": 0.032072368421052634,
+  "Astronaut": 0.03042763157894737,
+  "TennisPlayer": 0.05016447368421053,
+  "Photographer": 0.04523026315789474,
+  "ClassicalMusicArtist": 0.026589912280701754,
+  "Cyclist": 0.04577850877192982,
+  "TableTennisPlayer": 0.027138157894736843,
+  "Entomologist": 0.02055921052631579
+ }
+}

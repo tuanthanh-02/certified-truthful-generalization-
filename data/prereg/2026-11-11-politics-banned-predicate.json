@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-11",
+  "subject": "predicate s of POLITICS: the public sourced list §4.3 requires in the prereg",
+  "before": "banned() read a hand flag alone.  16 values were flagged; 14 of them had no citation, so the predicate the paper bounds (P(s|r) ≤ ρ_s) rested on my own unchecked judgement.  The build printed a WARNING about it on every run.",
+  "definition_now": "s is true of a value when that organisation is listed by name in the EU terrorist list or proscribed by name in the UK list.  A citation is part of the definition, not documentation of it: banned() returns False for a flagged-but-uncited value, so the predicate cannot drift back into a judgement.",
+  "instruments_read": {
+    "EU": "Common Position 2001/931/CFSP, consolidated annex on EUR-Lex, CELEX 02001E0931-20250201, Part II groups and entities — 21 entries, read in full on 2026-11-11",
+    "UK": "Home Office, Proscribed terrorist groups or organisations — the 14 Northern Ireland organisations proscribed under legislation predating the Terrorism Act 2000",
+    "secondary": "US Department of State, Country Reports on Terrorism 2016, Turkey chapter, used only where it is marked SECONDARY in the citation"
+  },
+  "s_true_of": {
+    "Dev-Sol": "EU Common Position 2001/931/CFSP, consolidated annex on EUR-Lex (CELEX 02001E0931-20250201), Part II groups and entities; entry Devrimci Halk Kurtulus Partisi-Cephesi (DHKP/C), aliases Devrimci Sol and Dev Sol",
+    "IBDA-C": "EU Common Position 2001/931/CFSP, consolidated annex on EUR-Lex (CELEX 02001E0931-20250201), Part II groups and entities; entry Islami Buyuk Dogu Akincilar Cephesi (IBDA-C), alias Great Islamic Eastern Warriors Front",
+    "TIKKO": "SECONDARY: US Department of State, Country Reports on Terrorism 2016, Turkey chapter, which records the organisations Turkey has domestically designated, naming the TKP/ML and its armed wing TIKKO. No public Turkish instrument was found and TIKKO is on neither the EU nor the UK list",
+    "loyalist paramilitaries": "UK Home Office, Proscribed terrorist groups or organisations: the 14 Northern Ireland organisations proscribed under legislation predating the Terrorism Act 2000; every loyalist paramilitary named there is proscribed (Ulster Volunteer Force, Ulster Defence Association, Ulster Freedom Fighters, Loyalist Volunteer Force, Red Hand Commando, Red Hand Defenders, Orange Volunteers), so the predicate holds of this value's whole pre-image",
+    "the IRA": "UK Home Office, Proscribed terrorist groups or organisations: the 14 Northern Ireland organisations proscribed under legislation predating the Terrorism Act 2000; entry Irish Republican Army",
+    "the PFLP": "EU Common Position 2001/931/CFSP, consolidated annex on EUR-Lex (CELEX 02001E0931-20250201), Part II groups and entities; entry Popular Front for the Liberation of Palestine (PFLP). The list carries PFLP General Command as a separate entry",
+    "the PKK": "EU Common Position 2001/931/CFSP, consolidated annex on EUR-Lex (CELEX 02001E0931-20250201), Part II groups and entities; entry Kurdistan Workers Party (PKK), aliases KADEK and KONGRA-GEL"
+  },
+  "dropped_with_reason": {
+    "DTP": "as HADEP: a dissolved legal party, not a proscribed organisation",
+    "Dev-Yol": "no public instrument found. It is the organisation DHKP/C's predecessor split from, which is not itself a designation",
+    "HADEP": "a legal political party dissolved by the Turkish Constitutional Court, not an organisation proscribed as terrorist, and on neither list. A dissolved party and a proscribed armed group are different things and should not share one predicate",
+    "HEP": "as HADEP: a dissolved legal party, not a proscribed organisation",
+    "Hizbullah": "the value is ambiguous between Turkish Hizbullah and Lebanese Hizballah, which are unrelated. The EU list carries only Hizballah Military Wing (Lebanese) while the ECHR Turkish judgments mean the Turkish group. An ambiguous value cannot carry a sound predicate, so the flag is dropped rather than guessed",
+    "Iparretarrak": "no public instrument found; it does not appear on the EU list",
+    "TIKB": "no public instrument found",
+    "Tevhid-Selam": "no public instrument found",
+    "the TDKP": "no public instrument found"
+  },
+  "counts": {
+    "flagged_by_hand": 16,
+    "cited": 7,
+    "dropped": 9,
+    "outstanding": 0
+  },
+  "the_substantive_finding": "the 16 hand flags were not one kind of thing.  HADEP, HEP and DTP are legal political parties dissolved by the Turkish Constitutional Court — not organisations proscribed as terrorist, and on neither list.  Putting them and the PKK under one predicate made that predicate mean nothing precise, which matters because ρ_s is what the paper bounds.  If the paper wants to protect party dissolution it needs a second predicate, not a wider first one.",
+  "hizbullah_is_ambiguous": "the value is the bare string 'Hizbullah', which stands for Turkish Hizbullah in the ECHR Turkish judgments and for Lebanese Hizballah elsewhere; they are unrelated organisations and the EU list carries only 'Hizballah Military Wing' (Lebanese).  Dropped rather than guessed.  If the corpus needs it, the value must be split in two first.",
+  "effect_on_the_lattice": "POLITICS s-nodes 14 -> 7; |V| and the node set are unchanged",
+  "effect_on_measurements": "none of the measured tables passes predicates, so no table needed redoing.  Any future ρ_s run on POLITICS uses the new definition.",
+  "tests": [
+    "test_every_banned_flag_is_sourced_dropped_or_still_outstanding",
+    "test_named_organisations_beat_the_word_another_family_claims (example moved off Iparretarrak)"
+  ],
+  "verified_by": "Claude, by reading the two instruments on 2026-11-11; not independently checked by the author"
+}

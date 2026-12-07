@@ -1,0 +1,984 @@
+{
+ "family": "NATIONALITY",
+ "source": "GeoNames + Wikidata countries + UN M49",
+ "values": [
+  "country:AUT",
+  "country:TUR",
+  "country:MNE",
+  "country:DEU",
+  "country:POL",
+  "country:GBR",
+  "country:BGR",
+  "country:FRA",
+  "country:CHE",
+  "country:NOR",
+  "country:IRL",
+  "country:XKX",
+  "country:SWE",
+  "country:GEO",
+  "country:LVA",
+  "country:LTU",
+  "country:AFG",
+  "country:HUN",
+  "country:PAK",
+  "country:UZB",
+  "country:ESP",
+  "country:DNK",
+  "country:USA",
+  "country:IMN",
+  "country:BEL",
+  "country:HKG",
+  "country:VNM",
+  "country:KHM",
+  "country:PRT",
+  "country:LIE",
+  "country:IRN",
+  "country:SMR",
+  "country:ITA",
+  "country:SYR",
+  "country:LBY",
+  "country:PSE",
+  "country:DZA",
+  "country:ROU",
+  "country:RUS",
+  "country:CYP",
+  "country:GRC"
+ ],
+ "nodes": [
+  "country:AUT",
+  "sub:155",
+  "region:150",
+  "top:country",
+  "country:TUR",
+  "sub:145",
+  "region:142",
+  "country:MNE",
+  "sub:039",
+  "country:DEU",
+  "country:POL",
+  "sub:151",
+  "country:GBR",
+  "sub:154",
+  "country:BGR",
+  "country:FRA",
+  "country:CHE",
+  "country:NOR",
+  "country:IRL",
+  "country:XKX",
+  "country:SWE",
+  "country:GEO",
+  "country:LVA",
+  "country:LTU",
+  "country:AFG",
+  "sub:034",
+  "country:HUN",
+  "country:PAK",
+  "country:UZB",
+  "sub:143",
+  "country:ESP",
+  "country:DNK",
+  "country:USA",
+  "sub:021",
+  "region:019",
+  "country:IMN",
+  "country:BEL",
+  "country:HKG",
+  "sub:030",
+  "country:VNM",
+  "sub:035",
+  "country:KHM",
+  "country:PRT",
+  "country:LIE",
+  "country:IRN",
+  "country:SMR",
+  "country:ITA",
+  "country:SYR",
+  "country:LBY",
+  "sub:015",
+  "region:002",
+  "country:PSE",
+  "country:DZA",
+  "country:ROU",
+  "country:RUS",
+  "country:CYP",
+  "country:GRC"
+ ],
+ "parent": {
+  "country:AUT": "sub:155",
+  "sub:155": "region:150",
+  "region:150": "top:country",
+  "top:country": null,
+  "country:TUR": "sub:145",
+  "sub:145": "region:142",
+  "region:142": "top:country",
+  "country:MNE": "sub:039",
+  "sub:039": "region:150",
+  "country:DEU": "sub:155",
+  "country:POL": "sub:151",
+  "sub:151": "region:150",
+  "country:GBR": "sub:154",
+  "sub:154": "region:150",
+  "country:BGR": "sub:151",
+  "country:FRA": "sub:155",
+  "country:CHE": "sub:155",
+  "country:NOR": "sub:154",
+  "country:IRL": "sub:154",
+  "country:XKX": "sub:039",
+  "country:SWE": "sub:154",
+  "country:GEO": "sub:145",
+  "country:LVA": "sub:154",
+  "country:LTU": "sub:154",
+  "country:AFG": "sub:034",
+  "sub:034": "region:142",
+  "country:HUN": "sub:151",
+  "country:PAK": "sub:034",
+  "country:UZB": "sub:143",
+  "sub:143": "region:142",
+  "country:ESP": "sub:039",
+  "country:DNK": "sub:154",
+  "country:USA": "sub:021",
+  "sub:021": "region:019",
+  "region:019": "top:country",
+  "country:IMN": "sub:154",
+  "country:BEL": "sub:155",
+  "country:HKG": "sub:030",
+  "sub:030": "region:142",
+  "country:VNM": "sub:035",
+  "sub:035": "region:142",
+  "country:KHM": "sub:035",
+  "country:PRT": "sub:039",
+  "country:LIE": "sub:155",
+  "country:IRN": "sub:034",
+  "country:SMR": "sub:039",
+  "country:ITA": "sub:039",
+  "country:SYR": "sub:145",
+  "country:LBY": "sub:015",
+  "sub:015": "region:002",
+  "region:002": "top:country",
+  "country:PSE": "sub:145",
+  "country:DZA": "sub:015",
+  "country:ROU": "sub:151",
+  "country:RUS": "sub:151",
+  "country:CYP": "sub:145",
+  "country:GRC": "sub:039"
+ },
+ "valid": [
+  [
+   "country:AFG",
+   "country:AFG"
+  ],
+  [
+   "country:AUT",
+   "country:AUT"
+  ],
+  [
+   "country:BEL",
+   "country:BEL"
+  ],
+  [
+   "country:BGR",
+   "country:BGR"
+  ],
+  [
+   "country:CHE",
+   "country:CHE"
+  ],
+  [
+   "country:CYP",
+   "country:CYP"
+  ],
+  [
+   "country:DEU",
+   "country:DEU"
+  ],
+  [
+   "country:DNK",
+   "country:DNK"
+  ],
+  [
+   "country:DZA",
+   "country:DZA"
+  ],
+  [
+   "country:ESP",
+   "country:ESP"
+  ],
+  [
+   "country:FRA",
+   "country:FRA"
+  ],
+  [
+   "country:GBR",
+   "country:GBR"
+  ],
+  [
+   "country:GEO",
+   "country:GEO"
+  ],
+  [
+   "country:GRC",
+   "country:GRC"
+  ],
+  [
+   "country:HKG",
+   "country:HKG"
+  ],
+  [
+   "country:HUN",
+   "country:HUN"
+  ],
+  [
+   "country:IMN",
+   "country:IMN"
+  ],
+  [
+   "country:IRL",
+   "country:IRL"
+  ],
+  [
+   "country:IRN",
+   "country:IRN"
+  ],
+  [
+   "country:ITA",
+   "country:ITA"
+  ],
+  [
+   "country:KHM",
+   "country:KHM"
+  ],
+  [
+   "country:LBY",
+   "country:LBY"
+  ],
+  [
+   "country:LIE",
+   "country:LIE"
+  ],
+  [
+   "country:LTU",
+   "country:LTU"
+  ],
+  [
+   "country:LVA",
+   "country:LVA"
+  ],
+  [
+   "country:MNE",
+   "country:MNE"
+  ],
+  [
+   "country:NOR",
+   "country:NOR"
+  ],
+  [
+   "country:PAK",
+   "country:PAK"
+  ],
+  [
+   "country:POL",
+   "country:POL"
+  ],
+  [
+   "country:PRT",
+   "country:PRT"
+  ],
+  [
+   "country:PSE",
+   "country:PSE"
+  ],
+  [
+   "country:ROU",
+   "country:ROU"
+  ],
+  [
+   "country:RUS",
+   "country:RUS"
+  ],
+  [
+   "country:SMR",
+   "country:SMR"
+  ],
+  [
+   "country:SWE",
+   "country:SWE"
+  ],
+  [
+   "country:SYR",
+   "country:SYR"
+  ],
+  [
+   "country:TUR",
+   "country:TUR"
+  ],
+  [
+   "country:USA",
+   "country:USA"
+  ],
+  [
+   "country:UZB",
+   "country:UZB"
+  ],
+  [
+   "country:VNM",
+   "country:VNM"
+  ],
+  [
+   "country:XKX",
+   "country:XKX"
+  ],
+  [
+   "region:002",
+   "country:DZA"
+  ],
+  [
+   "region:002",
+   "country:LBY"
+  ],
+  [
+   "region:019",
+   "country:USA"
+  ],
+  [
+   "region:142",
+   "country:AFG"
+  ],
+  [
+   "region:142",
+   "country:CYP"
+  ],
+  [
+   "region:142",
+   "country:GEO"
+  ],
+  [
+   "region:142",
+   "country:HKG"
+  ],
+  [
+   "region:142",
+   "country:IRN"
+  ],
+  [
+   "region:142",
+   "country:KHM"
+  ],
+  [
+   "region:142",
+   "country:PAK"
+  ],
+  [
+   "region:142",
+   "country:PSE"
+  ],
+  [
+   "region:142",
+   "country:SYR"
+  ],
+  [
+   "region:142",
+   "country:TUR"
+  ],
+  [
+   "region:142",
+   "country:UZB"
+  ],
+  [
+   "region:142",
+   "country:VNM"
+  ],
+  [
+   "region:150",
+   "country:AUT"
+  ],
+  [
+   "region:150",
+   "country:BEL"
+  ],
+  [
+   "region:150",
+   "country:BGR"
+  ],
+  [
+   "region:150",
+   "country:CHE"
+  ],
+  [
+   "region:150",
+   "country:DEU"
+  ],
+  [
+   "region:150",
+   "country:DNK"
+  ],
+  [
+   "region:150",
+   "country:ESP"
+  ],
+  [
+   "region:150",
+   "country:FRA"
+  ],
+  [
+   "region:150",
+   "country:GBR"
+  ],
+  [
+   "region:150",
+   "country:GRC"
+  ],
+  [
+   "region:150",
+   "country:HUN"
+  ],
+  [
+   "region:150",
+   "country:IMN"
+  ],
+  [
+   "region:150",
+   "country:IRL"
+  ],
+  [
+   "region:150",
+   "country:ITA"
+  ],
+  [
+   "region:150",
+   "country:LIE"
+  ],
+  [
+   "region:150",
+   "country:LTU"
+  ],
+  [
+   "region:150",
+   "country:LVA"
+  ],
+  [
+   "region:150",
+   "country:MNE"
+  ],
+  [
+   "region:150",
+   "country:NOR"
+  ],
+  [
+   "region:150",
+   "country:POL"
+  ],
+  [
+   "region:150",
+   "country:PRT"
+  ],
+  [
+   "region:150",
+   "country:ROU"
+  ],
+  [
+   "region:150",
+   "country:RUS"
+  ],
+  [
+   "region:150",
+   "country:SMR"
+  ],
+  [
+   "region:150",
+   "country:SWE"
+  ],
+  [
+   "region:150",
+   "country:XKX"
+  ],
+  [
+   "sub:015",
+   "country:DZA"
+  ],
+  [
+   "sub:015",
+   "country:LBY"
+  ],
+  [
+   "sub:021",
+   "country:USA"
+  ],
+  [
+   "sub:030",
+   "country:HKG"
+  ],
+  [
+   "sub:034",
+   "country:AFG"
+  ],
+  [
+   "sub:034",
+   "country:IRN"
+  ],
+  [
+   "sub:034",
+   "country:PAK"
+  ],
+  [
+   "sub:035",
+   "country:KHM"
+  ],
+  [
+   "sub:035",
+   "country:VNM"
+  ],
+  [
+   "sub:039",
+   "country:ESP"
+  ],
+  [
+   "sub:039",
+   "country:GRC"
+  ],
+  [
+   "sub:039",
+   "country:ITA"
+  ],
+  [
+   "sub:039",
+   "country:MNE"
+  ],
+  [
+   "sub:039",
+   "country:PRT"
+  ],
+  [
+   "sub:039",
+   "country:SMR"
+  ],
+  [
+   "sub:039",
+   "country:XKX"
+  ],
+  [
+   "sub:143",
+   "country:UZB"
+  ],
+  [
+   "sub:145",
+   "country:CYP"
+  ],
+  [
+   "sub:145",
+   "country:GEO"
+  ],
+  [
+   "sub:145",
+   "country:PSE"
+  ],
+  [
+   "sub:145",
+   "country:SYR"
+  ],
+  [
+   "sub:145",
+   "country:TUR"
+  ],
+  [
+   "sub:151",
+   "country:BGR"
+  ],
+  [
+   "sub:151",
+   "country:HUN"
+  ],
+  [
+   "sub:151",
+   "country:POL"
+  ],
+  [
+   "sub:151",
+   "country:ROU"
+  ],
+  [
+   "sub:151",
+   "country:RUS"
+  ],
+  [
+   "sub:154",
+   "country:DNK"
+  ],
+  [
+   "sub:154",
+   "country:GBR"
+  ],
+  [
+   "sub:154",
+   "country:IMN"
+  ],
+  [
+   "sub:154",
+   "country:IRL"
+  ],
+  [
+   "sub:154",
+   "country:LTU"
+  ],
+  [
+   "sub:154",
+   "country:LVA"
+  ],
+  [
+   "sub:154",
+   "country:NOR"
+  ],
+  [
+   "sub:154",
+   "country:SWE"
+  ],
+  [
+   "sub:155",
+   "country:AUT"
+  ],
+  [
+   "sub:155",
+   "country:BEL"
+  ],
+  [
+   "sub:155",
+   "country:CHE"
+  ],
+  [
+   "sub:155",
+   "country:DEU"
+  ],
+  [
+   "sub:155",
+   "country:FRA"
+  ],
+  [
+   "sub:155",
+   "country:LIE"
+  ],
+  [
+   "top:country",
+   "country:AFG"
+  ],
+  [
+   "top:country",
+   "country:AUT"
+  ],
+  [
+   "top:country",
+   "country:BEL"
+  ],
+  [
+   "top:country",
+   "country:BGR"
+  ],
+  [
+   "top:country",
+   "country:CHE"
+  ],
+  [
+   "top:country",
+   "country:CYP"
+  ],
+  [
+   "top:country",
+   "country:DEU"
+  ],
+  [
+   "top:country",
+   "country:DNK"
+  ],
+  [
+   "top:country",
+   "country:DZA"
+  ],
+  [
+   "top:country",
+   "country:ESP"
+  ],
+  [
+   "top:country",
+   "country:FRA"
+  ],
+  [
+   "top:country",
+   "country:GBR"
+  ],
+  [
+   "top:country",
+   "country:GEO"
+  ],
+  [
+   "top:country",
+   "country:GRC"
+  ],
+  [
+   "top:country",
+   "country:HKG"
+  ],
+  [
+   "top:country",
+   "country:HUN"
+  ],
+  [
+   "top:country",
+   "country:IMN"
+  ],
+  [
+   "top:country",
+   "country:IRL"
+  ],
+  [
+   "top:country",
+   "country:IRN"
+  ],
+  [
+   "top:country",
+   "country:ITA"
+  ],
+  [
+   "top:country",
+   "country:KHM"
+  ],
+  [
+   "top:country",
+   "country:LBY"
+  ],
+  [
+   "top:country",
+   "country:LIE"
+  ],
+  [
+   "top:country",
+   "country:LTU"
+  ],
+  [
+   "top:country",
+   "country:LVA"
+  ],
+  [
+   "top:country",
+   "country:MNE"
+  ],
+  [
+   "top:country",
+   "country:NOR"
+  ],
+  [
+   "top:country",
+   "country:PAK"
+  ],
+  [
+   "top:country",
+   "country:POL"
+  ],
+  [
+   "top:country",
+   "country:PRT"
+  ],
+  [
+   "top:country",
+   "country:PSE"
+  ],
+  [
+   "top:country",
+   "country:ROU"
+  ],
+  [
+   "top:country",
+   "country:RUS"
+  ],
+  [
+   "top:country",
+   "country:SMR"
+  ],
+  [
+   "top:country",
+   "country:SWE"
+  ],
+  [
+   "top:country",
+   "country:SYR"
+  ],
+  [
+   "top:country",
+   "country:TUR"
+  ],
+  [
+   "top:country",
+   "country:USA"
+  ],
+  [
+   "top:country",
+   "country:UZB"
+  ],
+  [
+   "top:country",
+   "country:VNM"
+  ],
+  [
+   "top:country",
+   "country:XKX"
+  ]
+ ],
+ "cost": {
+  "sub:035": 2.0,
+  "country:IMN": 1.0,
+  "country:MNE": 1.0,
+  "country:CYP": 1.0,
+  "sub:145": 2.0,
+  "country:HUN": 1.0,
+  "country:IRN": 1.0,
+  "country:USA": 1.0,
+  "sub:034": 2.0,
+  "country:CHE": 1.0,
+  "sub:030": 2.0,
+  "region:150": 3.0,
+  "country:AUT": 1.0,
+  "country:POL": 1.0,
+  "country:BEL": 1.0,
+  "country:LVA": 1.0,
+  "country:HKG": 1.0,
+  "country:BGR": 1.0,
+  "country:SYR": 1.0,
+  "country:UZB": 1.0,
+  "sub:151": 2.0,
+  "country:DZA": 1.0,
+  "country:PSE": 1.0,
+  "sub:155": 2.0,
+  "region:019": 3.0,
+  "country:SWE": 1.0,
+  "country:LBY": 1.0,
+  "country:ESP": 1.0,
+  "country:FRA": 1.0,
+  "country:GEO": 1.0,
+  "country:PRT": 1.0,
+  "country:PAK": 1.0,
+  "country:LIE": 1.0,
+  "region:142": 3.0,
+  "country:DNK": 1.0,
+  "country:SMR": 1.0,
+  "country:XKX": 1.0,
+  "region:002": 3.0,
+  "country:DEU": 1.0,
+  "sub:021": 2.0,
+  "country:VNM": 1.0,
+  "country:KHM": 1.0,
+  "country:GRC": 1.0,
+  "country:AFG": 1.0,
+  "country:LTU": 1.0,
+  "sub:143": 2.0,
+  "country:ROU": 1.0,
+  "country:ITA": 1.0,
+  "country:RUS": 1.0,
+  "sub:015": 2.0,
+  "sub:154": 2.0,
+  "country:TUR": 1.0,
+  "country:NOR": 1.0,
+  "sub:039": 2.0,
+  "country:IRL": 1.0,
+  "country:GBR": 1.0,
+  "top:country": 4.0
+ },
+ "render": {
+  "country:AUT": "Austria",
+  "sub:155": "Western Europe",
+  "region:150": "Europe",
+  "top:country": "a country",
+  "country:TUR": "Turkey",
+  "sub:145": "Western Asia",
+  "region:142": "Asia",
+  "country:MNE": "Montenegro",
+  "sub:039": "Southern Europe",
+  "country:DEU": "Germany",
+  "country:POL": "Poland",
+  "sub:151": "Eastern Europe",
+  "country:GBR": "United Kingdom",
+  "sub:154": "Northern Europe",
+  "country:BGR": "Bulgaria",
+  "country:FRA": "France",
+  "country:CHE": "Switzerland",
+  "country:NOR": "Norway",
+  "country:IRL": "Ireland",
+  "country:XKX": "XKX",
+  "country:SWE": "Sweden",
+  "country:GEO": "Georgia",
+  "country:LVA": "Latvia",
+  "country:LTU": "Lithuania",
+  "country:AFG": "Afghanistan",
+  "sub:034": "Southern Asia",
+  "country:HUN": "Hungary",
+  "country:PAK": "Pakistan",
+  "country:UZB": "Uzbekistan",
+  "sub:143": "Central Asia",
+  "country:ESP": "Spain",
+  "country:DNK": "Denmark",
+  "country:USA": "United States",
+  "sub:021": "Northern America",
+  "region:019": "Americas",
+  "country:IMN": "Isle of Man",
+  "country:BEL": "Belgium",
+  "country:HKG": "Hong Kong",
+  "sub:030": "Eastern Asia",
+  "country:VNM": "Vietnam",
+  "sub:035": "South-eastern Asia",
+  "country:KHM": "Cambodia",
+  "country:PRT": "Portugal",
+  "country:LIE": "Liechtenstein",
+  "country:IRN": "Iran",
+  "country:SMR": "San Marino",
+  "country:ITA": "Italy",
+  "country:SYR": "Syria",
+  "country:LBY": "Libya",
+  "sub:015": "Northern Africa",
+  "region:002": "Africa",
+  "country:PSE": "Palestine",
+  "country:DZA": "Algeria",
+  "country:ROU": "Romania",
+  "country:RUS": "Russia",
+  "country:CYP": "Cyprus",
+  "country:GRC": "Greece"
+ },
+ "prior": {
+  "country:AUT": 0.08535031847133757,
+  "country:TUR": 0.2713375796178344,
+  "country:MNE": 0.006369426751592357,
+  "country:DEU": 0.062420382165605096,
+  "country:POL": 0.24585987261146497,
+  "country:GBR": 0.0751592356687898,
+  "country:BGR": 0.011464968152866241,
+  "country:FRA": 0.01910828025477707,
+  "country:CHE": 0.02165605095541401,
+  "country:NOR": 0.011464968152866241,
+  "country:IRL": 0.01910828025477707,
+  "country:XKX": 0.003821656050955414,
+  "country:SWE": 0.024203821656050957,
+  "country:GEO": 0.003821656050955414,
+  "country:LVA": 0.003821656050955414,
+  "country:LTU": 0.003821656050955414,
+  "country:AFG": 0.003821656050955414,
+  "country:HUN": 0.003821656050955414,
+  "country:PAK": 0.003821656050955414,
+  "country:UZB": 0.003821656050955414,
+  "country:ESP": 0.008917197452229299,
+  "country:DNK": 0.008917197452229299,
+  "country:USA": 0.011464968152866241,
+  "country:IMN": 0.003821656050955414,
+  "country:BEL": 0.006369426751592357,
+  "country:HKG": 0.003821656050955414,
+  "country:VNM": 0.003821656050955414,
+  "country:KHM": 0.003821656050955414,
+  "country:PRT": 0.003821656050955414,
+  "country:LIE": 0.003821656050955414,
+  "country:IRN": 0.003821656050955414,
+  "country:SMR": 0.003821656050955414,
+  "country:ITA": 0.003821656050955414,
+  "country:SYR": 0.008917197452229299,
+  "country:LBY": 0.003821656050955414,
+  "country:PSE": 0.003821656050955414,
+  "country:DZA": 0.003821656050955414,
+  "country:ROU": 0.003821656050955414,
+  "country:RUS": 0.003821656050955414,
+  "country:CYP": 0.014012738853503185,
+  "country:GRC": 0.003821656050955414
+ }
+}

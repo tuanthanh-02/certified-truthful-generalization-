@@ -1,0 +1,203 @@
+{
+ "metric": "release",
+ "k": 8,
+ "rows": [
+  {
+   "lam": 1,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 676,
+    "entity not in load_pairs (redacted or unknown node)": 11,
+    "second mention of an entity already counted": 59
+   },
+   "entities_all": 3706,
+   "entities_slots": 956,
+   "docs": 167,
+   "mean_all": 0.17814972353265943,
+   "mean_slots": 0.10234530938123751
+  },
+  {
+   "lam": 2,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 673,
+    "entity not in load_pairs (redacted or unknown node)": 12,
+    "second mention of an entity already counted": 44
+   },
+   "entities_all": 4171,
+   "entities_slots": 964,
+   "docs": 167,
+   "mean_all": 0.17338720007512967,
+   "mean_slots": 0.09324921585400628
+  },
+  {
+   "lam": 3,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 673,
+    "entity not in load_pairs (redacted or unknown node)": 11,
+    "second mention of an entity already counted": 27
+   },
+   "entities_all": 4451,
+   "entities_slots": 972,
+   "docs": 167,
+   "mean_all": 0.17719836091440053,
+   "mean_slots": 0.09704163102366693
+  },
+  {
+   "lam": 4,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 678,
+    "entity not in load_pairs (redacted or unknown node)": 14,
+    "second mention of an entity already counted": 22
+   },
+   "entities_all": 4676,
+   "entities_slots": 975,
+   "docs": 167,
+   "mean_all": 0.16906412062601978,
+   "mean_slots": 0.09099657827202737
+  },
+  {
+   "lam": 5,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 682,
+    "second mention of an entity already counted": 18,
+    "entity not in load_pairs (redacted or unknown node)": 11
+   },
+   "entities_all": 4890,
+   "entities_slots": 979,
+   "docs": 167,
+   "mean_all": 0.16671182992545594,
+   "mean_slots": 0.09681351582549186
+  },
+  {
+   "lam": 6,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 686,
+    "second mention of an entity already counted": 15,
+    "entity not in load_pairs (redacted or unknown node)": 9
+   },
+   "entities_all": 5222,
+   "entities_slots": 978,
+   "docs": 167,
+   "mean_all": 0.16303606896404652,
+   "mean_slots": 0.09553749643570002
+  },
+  {
+   "lam": 7,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 685,
+    "second mention of an entity already counted": 10,
+    "entity not in load_pairs (redacted or unknown node)": 9
+   },
+   "entities_all": 5222,
+   "entities_slots": 981,
+   "docs": 167,
+   "mean_all": 0.06422363695448038,
+   "mean_slots": 0.056900484744796115
+  },
+  {
+   "lam": 8,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 685,
+    "second mention of an entity already counted": 10,
+    "entity not in load_pairs (redacted or unknown node)": 9
+   },
+   "entities_all": 5222,
+   "entities_slots": 981,
+   "docs": 167,
+   "mean_all": 0.01183503936149953,
+   "mean_slots": 0.009894496720844026
+  },
+  {
+   "lam": 9,
+   "slots_dropped": {
+    "slot carries no value (redacted, or a lister span)": 685,
+    "second mention of an entity already counted": 10,
+    "entity not in load_pairs (redacted or unknown node)": 9
+   },
+   "entities_all": 5222,
+   "entities_slots": 981,
+   "docs": 167,
+   "mean_all": 0.0,
+   "mean_slots": 0.0
+  }
+ ],
+ "family_share_lam6": {
+  "all": {
+   "NATIONALITY": 0.036384527001148984,
+   "ORG": 0.13558023745691306,
+   "DATETIME": 0.6417081577939486,
+   "OCCUPATION": 0.07008808885484488,
+   "LOC": 0.08291842206051321,
+   "HEALTH": 0.025852163921869016,
+   "POLITICS": 0.0065109153581003444,
+   "ETHNIC": 0.0009574875526618154
+  },
+  "slots": {
+   "NATIONALITY": 0.16973415132924335,
+   "OCCUPATION": 0.1656441717791411,
+   "LOC": 0.1605316973415133,
+   "ORG": 0.17075664621676892,
+   "DATETIME": 0.26993865030674846,
+   "HEALTH": 0.034764826175869123,
+   "POLITICS": 0.023517382413087935,
+   "ETHNIC": 0.005112474437627812
+  }
+ },
+ "within_family_lam6": {
+  "DATETIME": {
+   "entities_all": 3351,
+   "entities_slots": 264,
+   "docs": 165,
+   "mean_all": 0.17983937099106154,
+   "mean_slots": 0.08636363636363636
+  },
+  "ETHNIC": {
+   "entities_all": 5,
+   "entities_slots": 5,
+   "docs": 5,
+   "mean_all": 0.8,
+   "mean_slots": 0.8
+  },
+  "HEALTH": {
+   "entities_all": 135,
+   "entities_slots": 34,
+   "docs": 34,
+   "mean_all": 0.23840293693234868,
+   "mean_slots": 0.3088235294117647
+  },
+  "LOC": {
+   "entities_all": 433,
+   "entities_slots": 157,
+   "docs": 156,
+   "mean_all": 0.3538741351241351,
+   "mean_slots": 0.2532051282051282
+  },
+  "NATIONALITY": {
+   "entities_all": 190,
+   "entities_slots": 166,
+   "docs": 165,
+   "mean_all": 0.04242424242424243,
+   "mean_slots": 0.04242424242424243
+  },
+  "OCCUPATION": {
+   "entities_all": 366,
+   "entities_slots": 162,
+   "docs": 162,
+   "mean_all": 0.00720164609053498,
+   "mean_slots": 0.0
+  },
+  "ORG": {
+   "entities_all": 708,
+   "entities_slots": 167,
+   "docs": 166,
+   "mean_all": 0.056762765347102694,
+   "mean_slots": 0.05421686746987952
+  },
+  "POLITICS": {
+   "entities_all": 34,
+   "entities_slots": 23,
+   "docs": 23,
+   "mean_all": 0.03260869565217391,
+   "mean_slots": 0.021739130434782608
+  }
+ }
+}

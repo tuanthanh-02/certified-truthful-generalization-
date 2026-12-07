@@ -1,0 +1,42 @@
+[
+ {
+  "family": "education",
+  "nvals": 16,
+  "beta_min": 0.3268984122772102,
+  "room_det": 0.0595703125,
+  "rho_det": 0.366995284202103,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.3268984122772102,
+  "width_room": 0.0595703125
+ },
+ {
+  "family": "marital-status",
+  "nvals": 7,
+  "beta_min": 0.4655919685109018,
+  "room_det": 0.111328125,
+  "rho_det": 0.525086612641524,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.4655919685109018,
+  "width_room": 0.111328125
+ },
+ {
+  "family": "native-country",
+  "nvals": 41,
+  "beta_min": 0.9130953960461722,
+  "room_det": 0.009765625,
+  "rho_det": 0.9139440738191588,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.9130953960461722,
+  "width_room": 0.009765625
+ },
+ {
+  "family": "occupation",
+  "nvals": 14,
+  "beta_min": 0.1331210472778736,
+  "room_det": 0.2998046875,
+  "rho_det": 0.393015420799058,
+  "room_rtg": 0.1357421875,
+  "rho_rtg": 0.25079309261808413,
+  "width_room": 0.1640625
+ }
+]

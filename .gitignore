@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+# fetched by experiments/fetch_data.sh
+data/tab/
+data/spia/
+data/adult/raw/
+data/taxonomies/raw/
+data/dbbio/raw/
+data/geo/raw/cities1000.txt
+data/geo/raw/admin1CodesASCII.txt

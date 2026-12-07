@@ -1,0 +1,540 @@
+{
+ "family": "OCCUPATION",
+ "source": "ISCO-08 sub-major → major (Qwen2.5-32B)",
+ "values": [
+  "isco:26",
+  "isco:11",
+  "isco:12",
+  "isco:22",
+  "isco:34",
+  "isco:33",
+  "isco:24",
+  "isco:54",
+  "isco:01",
+  "isco:21",
+  "isco:83",
+  "isco:44",
+  "isco:13",
+  "isco:35",
+  "isco:14",
+  "isco:23",
+  "isco:02",
+  "isco:NIW",
+  "isco:25",
+  "isco:41",
+  "isco:71",
+  "isco:72",
+  "isco:42",
+  "isco:03",
+  "isco:31",
+  "isco:61",
+  "isco:74"
+ ],
+ "nodes": [
+  "isco:26",
+  "isco:2",
+  "top:occupation",
+  "isco:11",
+  "isco:1",
+  "isco:12",
+  "isco:22",
+  "isco:34",
+  "isco:3",
+  "isco:33",
+  "isco:24",
+  "isco:54",
+  "isco:5",
+  "isco:01",
+  "isco:0",
+  "isco:21",
+  "isco:83",
+  "isco:8",
+  "isco:44",
+  "isco:4",
+  "isco:13",
+  "isco:35",
+  "isco:14",
+  "isco:23",
+  "isco:02",
+  "isco:NIW",
+  "isco:25",
+  "isco:41",
+  "isco:71",
+  "isco:7",
+  "isco:72",
+  "isco:42",
+  "isco:03",
+  "isco:31",
+  "isco:61",
+  "isco:6",
+  "isco:74"
+ ],
+ "parent": {
+  "isco:26": "isco:2",
+  "isco:2": "top:occupation",
+  "top:occupation": null,
+  "isco:11": "isco:1",
+  "isco:1": "top:occupation",
+  "isco:12": "isco:1",
+  "isco:22": "isco:2",
+  "isco:34": "isco:3",
+  "isco:3": "top:occupation",
+  "isco:33": "isco:3",
+  "isco:24": "isco:2",
+  "isco:54": "isco:5",
+  "isco:5": "top:occupation",
+  "isco:01": "isco:0",
+  "isco:0": "top:occupation",
+  "isco:21": "isco:2",
+  "isco:83": "isco:8",
+  "isco:8": "top:occupation",
+  "isco:44": "isco:4",
+  "isco:4": "top:occupation",
+  "isco:13": "isco:1",
+  "isco:35": "isco:3",
+  "isco:14": "isco:1",
+  "isco:23": "isco:2",
+  "isco:02": "isco:0",
+  "isco:NIW": "top:occupation",
+  "isco:25": "isco:2",
+  "isco:41": "isco:4",
+  "isco:71": "isco:7",
+  "isco:7": "top:occupation",
+  "isco:72": "isco:7",
+  "isco:42": "isco:4",
+  "isco:03": "isco:0",
+  "isco:31": "isco:3",
+  "isco:61": "isco:6",
+  "isco:6": "top:occupation",
+  "isco:74": "isco:7"
+ },
+ "valid": [
+  [
+   "isco:0",
+   "isco:01"
+  ],
+  [
+   "isco:0",
+   "isco:02"
+  ],
+  [
+   "isco:0",
+   "isco:03"
+  ],
+  [
+   "isco:01",
+   "isco:01"
+  ],
+  [
+   "isco:02",
+   "isco:02"
+  ],
+  [
+   "isco:03",
+   "isco:03"
+  ],
+  [
+   "isco:1",
+   "isco:11"
+  ],
+  [
+   "isco:1",
+   "isco:12"
+  ],
+  [
+   "isco:1",
+   "isco:13"
+  ],
+  [
+   "isco:1",
+   "isco:14"
+  ],
+  [
+   "isco:11",
+   "isco:11"
+  ],
+  [
+   "isco:12",
+   "isco:12"
+  ],
+  [
+   "isco:13",
+   "isco:13"
+  ],
+  [
+   "isco:14",
+   "isco:14"
+  ],
+  [
+   "isco:2",
+   "isco:21"
+  ],
+  [
+   "isco:2",
+   "isco:22"
+  ],
+  [
+   "isco:2",
+   "isco:23"
+  ],
+  [
+   "isco:2",
+   "isco:24"
+  ],
+  [
+   "isco:2",
+   "isco:25"
+  ],
+  [
+   "isco:2",
+   "isco:26"
+  ],
+  [
+   "isco:21",
+   "isco:21"
+  ],
+  [
+   "isco:22",
+   "isco:22"
+  ],
+  [
+   "isco:23",
+   "isco:23"
+  ],
+  [
+   "isco:24",
+   "isco:24"
+  ],
+  [
+   "isco:25",
+   "isco:25"
+  ],
+  [
+   "isco:26",
+   "isco:26"
+  ],
+  [
+   "isco:3",
+   "isco:31"
+  ],
+  [
+   "isco:3",
+   "isco:33"
+  ],
+  [
+   "isco:3",
+   "isco:34"
+  ],
+  [
+   "isco:3",
+   "isco:35"
+  ],
+  [
+   "isco:31",
+   "isco:31"
+  ],
+  [
+   "isco:33",
+   "isco:33"
+  ],
+  [
+   "isco:34",
+   "isco:34"
+  ],
+  [
+   "isco:35",
+   "isco:35"
+  ],
+  [
+   "isco:4",
+   "isco:41"
+  ],
+  [
+   "isco:4",
+   "isco:42"
+  ],
+  [
+   "isco:4",
+   "isco:44"
+  ],
+  [
+   "isco:41",
+   "isco:41"
+  ],
+  [
+   "isco:42",
+   "isco:42"
+  ],
+  [
+   "isco:44",
+   "isco:44"
+  ],
+  [
+   "isco:5",
+   "isco:54"
+  ],
+  [
+   "isco:54",
+   "isco:54"
+  ],
+  [
+   "isco:6",
+   "isco:61"
+  ],
+  [
+   "isco:61",
+   "isco:61"
+  ],
+  [
+   "isco:7",
+   "isco:71"
+  ],
+  [
+   "isco:7",
+   "isco:72"
+  ],
+  [
+   "isco:7",
+   "isco:74"
+  ],
+  [
+   "isco:71",
+   "isco:71"
+  ],
+  [
+   "isco:72",
+   "isco:72"
+  ],
+  [
+   "isco:74",
+   "isco:74"
+  ],
+  [
+   "isco:8",
+   "isco:83"
+  ],
+  [
+   "isco:83",
+   "isco:83"
+  ],
+  [
+   "isco:NIW",
+   "isco:NIW"
+  ],
+  [
+   "top:occupation",
+   "isco:01"
+  ],
+  [
+   "top:occupation",
+   "isco:02"
+  ],
+  [
+   "top:occupation",
+   "isco:03"
+  ],
+  [
+   "top:occupation",
+   "isco:11"
+  ],
+  [
+   "top:occupation",
+   "isco:12"
+  ],
+  [
+   "top:occupation",
+   "isco:13"
+  ],
+  [
+   "top:occupation",
+   "isco:14"
+  ],
+  [
+   "top:occupation",
+   "isco:21"
+  ],
+  [
+   "top:occupation",
+   "isco:22"
+  ],
+  [
+   "top:occupation",
+   "isco:23"
+  ],
+  [
+   "top:occupation",
+   "isco:24"
+  ],
+  [
+   "top:occupation",
+   "isco:25"
+  ],
+  [
+   "top:occupation",
+   "isco:26"
+  ],
+  [
+   "top:occupation",
+   "isco:31"
+  ],
+  [
+   "top:occupation",
+   "isco:33"
+  ],
+  [
+   "top:occupation",
+   "isco:34"
+  ],
+  [
+   "top:occupation",
+   "isco:35"
+  ],
+  [
+   "top:occupation",
+   "isco:41"
+  ],
+  [
+   "top:occupation",
+   "isco:42"
+  ],
+  [
+   "top:occupation",
+   "isco:44"
+  ],
+  [
+   "top:occupation",
+   "isco:54"
+  ],
+  [
+   "top:occupation",
+   "isco:61"
+  ],
+  [
+   "top:occupation",
+   "isco:71"
+  ],
+  [
+   "top:occupation",
+   "isco:72"
+  ],
+  [
+   "top:occupation",
+   "isco:74"
+  ],
+  [
+   "top:occupation",
+   "isco:83"
+  ],
+  [
+   "top:occupation",
+   "isco:NIW"
+  ]
+ ],
+ "cost": {
+  "isco:1": 1.0,
+  "isco:NIW": 0.0,
+  "isco:03": 0.0,
+  "isco:11": 0.0,
+  "isco:61": 0.0,
+  "isco:71": 0.0,
+  "isco:23": 0.0,
+  "isco:31": 0.0,
+  "isco:35": 0.0,
+  "isco:02": 0.0,
+  "isco:8": 1.0,
+  "isco:25": 0.0,
+  "isco:7": 1.0,
+  "isco:2": 1.0,
+  "isco:83": 0.0,
+  "isco:33": 0.0,
+  "isco:42": 0.0,
+  "isco:14": 0.0,
+  "isco:13": 0.0,
+  "isco:12": 0.0,
+  "isco:01": 0.0,
+  "isco:22": 0.0,
+  "isco:24": 0.0,
+  "isco:72": 0.0,
+  "isco:6": 1.0,
+  "isco:21": 0.0,
+  "isco:34": 0.0,
+  "isco:74": 0.0,
+  "isco:3": 1.0,
+  "isco:44": 0.0,
+  "top:occupation": 2.0,
+  "isco:4": 1.0,
+  "isco:41": 0.0,
+  "isco:0": 1.0,
+  "isco:54": 0.0,
+  "isco:26": 0.0,
+  "isco:5": 1.0
+ },
+ "render": {
+  "isco:26": "a legal, social or cultural professional",
+  "isco:2": "a professional",
+  "top:occupation": "an occupation",
+  "isco:11": "a chief executive, senior official or legislator",
+  "isco:1": "a manager",
+  "isco:12": "an administrative or commercial manager",
+  "isco:22": "a health professional",
+  "isco:34": "a legal, social or cultural associate professional",
+  "isco:3": "a technician or associate professional",
+  "isco:33": "a business or administration associate professional",
+  "isco:24": "a business or administration professional",
+  "isco:54": "a protective services worker",
+  "isco:5": "a service or sales worker",
+  "isco:01": "a commissioned armed forces officer",
+  "isco:0": "a member of the armed forces",
+  "isco:21": "a science or engineering professional",
+  "isco:83": "a driver or mobile plant operator",
+  "isco:8": "a plant or machine operator",
+  "isco:44": "a clerical support worker of another kind",
+  "isco:4": "a clerical support worker",
+  "isco:13": "a production or specialised services manager",
+  "isco:35": "an information and communications technician",
+  "isco:14": "a hospitality, retail or other services manager",
+  "isco:23": "a teaching professional",
+  "isco:02": "a non-commissioned armed forces officer",
+  "isco:NIW": "a person not in work",
+  "isco:25": "an information and communications technology professional",
+  "isco:41": "a general or keyboard clerk",
+  "isco:71": "a building or related trades worker",
+  "isco:7": "a craft or related trades worker",
+  "isco:72": "a metal, machinery or related trades worker",
+  "isco:42": "a customer services clerk",
+  "isco:03": "a member of the armed forces of other rank",
+  "isco:31": "a science or engineering associate professional",
+  "isco:61": "a market-oriented skilled agricultural worker",
+  "isco:6": "a skilled agricultural, forestry or fishery worker",
+  "isco:74": "an electrical or electronics trades worker"
+ },
+ "prior": {
+  "isco:26": 0.4083388484447386,
+  "isco:11": 0.1317008603573792,
+  "isco:12": 0.0827266710787558,
+  "isco:22": 0.04434149569821311,
+  "isco:34": 0.04698874917273329,
+  "isco:33": 0.027134348113831898,
+  "isco:24": 0.025810721376571807,
+  "isco:54": 0.08537392455327597,
+  "isco:01": 0.011250827266710787,
+  "isco:21": 0.015221707478491065,
+  "isco:83": 0.005956320317670417,
+  "isco:44": 0.013898080741230973,
+  "isco:13": 0.005956320317670417,
+  "isco:35": 0.001985440105890139,
+  "isco:14": 0.00727994705493051,
+  "isco:23": 0.00727994705493051,
+  "isco:02": 0.015221707478491065,
+  "isco:NIW": 0.015221707478491065,
+  "isco:25": 0.001985440105890139,
+  "isco:41": 0.02183984116479153,
+  "isco:71": 0.0033090668431502318,
+  "isco:72": 0.001985440105890139,
+  "isco:42": 0.0033090668431502318,
+  "isco:03": 0.008603573792190603,
+  "isco:31": 0.001985440105890139,
+  "isco:61": 0.0033090668431502318,
+  "isco:74": 0.001985440105890139
+ }
+}

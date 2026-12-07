@@ -1,0 +1,78 @@
+{
+ "family": "SEX",
+ "source": "Wikidata P21",
+ "values": [
+  "male",
+  "female",
+  "non-binary",
+  "trans woman"
+ ],
+ "nodes": [
+  "male",
+  "a person",
+  "female",
+  "non-binary",
+  "trans woman"
+ ],
+ "parent": {
+  "male": "a person",
+  "a person": null,
+  "female": "a person",
+  "non-binary": "a person",
+  "trans woman": "a person"
+ },
+ "valid": [
+  [
+   "a person",
+   "female"
+  ],
+  [
+   "a person",
+   "male"
+  ],
+  [
+   "a person",
+   "non-binary"
+  ],
+  [
+   "a person",
+   "trans woman"
+  ],
+  [
+   "female",
+   "female"
+  ],
+  [
+   "male",
+   "male"
+  ],
+  [
+   "non-binary",
+   "non-binary"
+  ],
+  [
+   "trans woman",
+   "trans woman"
+  ]
+ ],
+ "cost": {
+  "trans woman": 0.0,
+  "male": 0.0,
+  "female": 0.0,
+  "a person": 1.0,
+  "non-binary": 0.0
+ },
+ "render": {
+  "male": "male",
+  "a person": "a person",
+  "female": "female",
+  "non-binary": "non-binary",
+  "trans woman": "trans woman"
+ },
+ "prior": {
+  "male": 0.872431506849315,
+  "female": 0.12585616438356165,
+  "non-binary": 0.0008561643835616438,
+  "trans woman": 0.0008561643835616438
+ }
+}

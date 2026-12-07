@@ -1,0 +1,90 @@
+{
+ "instance": "r1-build",
+ "rho": "0.5",
+ "documents": 326,
+ "spans": 24549,
+ "topk": 5,
+ "threshold": 0.5,
+ "embedding": "BAAI/bge-base-en-v1.5",
+ "skipped": {
+  "BASE": 17017,
+  "DATETIME": 145,
+  "LOC": 62,
+  "POLITICS": 37,
+  "SEX": 148,
+  "HEALTH": 132,
+  "BELIEF": 46
+ },
+ "by_eps": {
+  "0.5": {
+   "spans": 24549,
+   "entailed": 6979,
+   "entail_rate": 0.2842885657256915,
+   "identity": 5486,
+   "identity_rate": 0.22347142449794288,
+   "changed": 19063,
+   "entail_rate_when_changed": 0.1347112206892934,
+   "mean_p_entail": 0.28248244789966614
+  },
+  "1.0": {
+   "spans": 24549,
+   "entailed": 7668,
+   "entail_rate": 0.3123548820725895,
+   "identity": 6409,
+   "identity_rate": 0.26106969734001384,
+   "changed": 18140,
+   "entail_rate_when_changed": 0.13792723263506063,
+   "mean_p_entail": 0.31019973977703436
+  },
+  "2.0": {
+   "spans": 24549,
+   "entailed": 8517,
+   "entail_rate": 0.3469387755102041,
+   "identity": 7814,
+   "identity_rate": 0.31830217116786835,
+   "changed": 16735,
+   "entail_rate_when_changed": 0.13313414998506126,
+   "mean_p_entail": 0.3445332392771049
+  },
+  "5.0": {
+   "spans": 24549,
+   "entailed": 12134,
+   "entail_rate": 0.49427675261721454,
+   "identity": 13413,
+   "identity_rate": 0.5463766344861298,
+   "changed": 11136,
+   "entail_rate_when_changed": 0.1263469827586207,
+   "mean_p_entail": 0.48927839512833304
+  },
+  "10.0": {
+   "spans": 24549,
+   "entailed": 16684,
+   "entail_rate": 0.6796203511344657,
+   "identity": 20296,
+   "identity_rate": 0.8267546539573913,
+   "changed": 4253,
+   "entail_rate_when_changed": 0.0940512579355749,
+   "mean_p_entail": 0.672119713370933
+  },
+  "20.0": {
+   "spans": 24549,
+   "entailed": 19399,
+   "entail_rate": 0.7902154873925619,
+   "identity": 23958,
+   "identity_rate": 0.9759256996211658,
+   "changed": 591,
+   "entail_rate_when_changed": 0.05245346869712352,
+   "mean_p_entail": 0.7809746090650208
+  },
+  "50.0": {
+   "spans": 24549,
+   "entailed": 19907,
+   "entail_rate": 0.8109087946555867,
+   "identity": 24548,
+   "identity_rate": 0.999959265143183,
+   "changed": 1,
+   "entail_rate_when_changed": 0.0,
+   "mean_p_entail": 0.8013832097997635
+  }
+ }
+}

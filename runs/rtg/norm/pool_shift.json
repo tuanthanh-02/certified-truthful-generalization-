@@ -1,0 +1,119 @@
+{
+ "rhos": [
+  "0.2",
+  "0.5",
+  "0.8"
+ ],
+ "lattice_source": {
+  "ORG": "external tree",
+  "OCCUPATION": "ISCO-08",
+  "NATIONALITY": "UN M49",
+  "HEALTH": "ICD-10-CM",
+  "DATETIME": "induced + entry rule",
+  "LOC": "induced + entry rule",
+  "POLITICS": "hand-drafted",
+  "ETHNIC": "hand-drafted"
+ },
+ "excluded": [
+  "ETHNIC"
+ ],
+ "oov_share": {
+  "ORG": {
+   "build": 0.0,
+   "pool": 0.0
+  },
+  "DATETIME": {
+   "build": 0.0173,
+   "pool": 0.025
+  },
+  "OCCUPATION": {
+   "build": 0.0,
+   "pool": 0.0038
+  },
+  "LOC": {
+   "build": 0.0292,
+   "pool": 0.0872
+  },
+  "HEALTH": {
+   "build": 0.124,
+   "pool": 0.2339
+  },
+  "NATIONALITY": {
+   "build": 0.0,
+   "pool": 0.0421
+  },
+  "POLITICS": {
+   "build": 0.0989,
+   "pool": 0.547
+  },
+  "ETHNIC": {
+   "build": 0.0,
+   "pool": 0.5137
+  }
+ },
+ "delta_mech": {
+  "ORG": {
+   "0.2": -0.004,
+   "0.5": -0.0112,
+   "0.8": -0.0101
+  },
+  "DATETIME": {
+   "0.2": 0.0044,
+   "0.5": -0.0002,
+   "0.8": 0.0
+  },
+  "OCCUPATION": {
+   "0.2": -0.0227,
+   "0.5": -0.0311,
+   "0.8": -0.0388
+  },
+  "LOC": {
+   "0.2": 0.0234,
+   "0.5": -0.001,
+   "0.8": 0.0
+  },
+  "HEALTH": {
+   "0.2": -0.0243,
+   "0.5": 0.0149,
+   "0.8": 0.0
+  },
+  "NATIONALITY": {
+   "0.2": 0.0642,
+   "0.5": 0.0484,
+   "0.8": -0.0091
+  },
+  "POLITICS": {
+   "0.2": -0.248,
+   "0.5": -0.1858,
+   "0.8": -0.0544
+  },
+  "ETHNIC": {
+   "0.2": 0.0,
+   "0.5": 0.0,
+   "0.8": 0.0
+  }
+ },
+ "oov_move_threshold": 0.2,
+ "comparable": [
+  "DATETIME",
+  "HEALTH",
+  "LOC",
+  "NATIONALITY",
+  "OCCUPATION",
+  "ORG"
+ ],
+ "not_comparable": [
+  "ETHNIC",
+  "POLITICS"
+ ],
+ "delta_mech_bound_over_comparable": 0.0642,
+ "delta_mech_bound_at": {
+  "family": "NATIONALITY",
+  "rho": "0.2"
+ },
+ "entered_above_total": 7313,
+ "documents": {
+  "r1-build": 326,
+  "r1-pool": 780
+ }
+}

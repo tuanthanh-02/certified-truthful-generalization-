@@ -1,0 +1,28 @@
+{
+  "r1-build_documents": 326,
+  "r1-pool_documents": 780,
+  "pool_rendered": 780,
+  "pool_scored": 780,
+  "pool_members": 6,
+  "pool_dropped_incomplete": 0,
+  "pool_unscored": 0,
+  "adult_rows": 45222,
+  "adult_families": 4,
+  "adult_family_values": {
+    "education": 16,
+    "marital-status": 7,
+    "native-country": 41,
+    "occupation": 14
+  },
+  "tab_families": 8,
+  "tab_family_values": {
+    "DATETIME": 4037,
+    "ETHNIC": 7,
+    "HEALTH": 78,
+    "LOC": 458,
+    "NATIONALITY": 41,
+    "OCCUPATION": 27,
+    "ORG": 18,
+    "POLITICS": 52
+  }
+}

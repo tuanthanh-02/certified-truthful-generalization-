@@ -1,0 +1,1461 @@
+{
+ "family": "HEALTH",
+ "source": "ICD-10-CM 2026 block → chapter (Qwen2.5-32B mapping)",
+ "values": [
+  "icd:CH19",
+  "icd:CH21",
+  "icd:Z00-Z13",
+  "icd:Z69-Z76",
+  "icd:CH5",
+  "icd:R50-R69",
+  "top:health",
+  "icd:F60-F69",
+  "icd:F50-F59",
+  "icd:L00-L08",
+  "icd:L80-L99",
+  "icd:W00-W19",
+  "icd:S40-S49",
+  "icd:I60-I69",
+  "icd:E15-E16",
+  "icd:I20-I25",
+  "icd:CH18",
+  "icd:CH9",
+  "icd:I70-I79",
+  "icd:CH4",
+  "icd:F40-F48",
+  "icd:F30-F39",
+  "icd:S70-S79",
+  "icd:S80-S89",
+  "icd:S00-S09",
+  "icd:CH6",
+  "icd:G50-G59",
+  "icd:R10-R19",
+  "icd:T07",
+  "icd:R20-R23",
+  "icd:M30-M36",
+  "icd:E50-E64",
+  "icd:F20-F29",
+  "icd:CH14",
+  "icd:G80-G83",
+  "icd:K55-K64",
+  "icd:CH13",
+  "icd:T80-T88",
+  "icd:S50-S59",
+  "icd:M95",
+  "icd:J40-J4A",
+  "icd:C60-C63",
+  "icd:F01-F09",
+  "icd:F70-F79",
+  "icd:B20",
+  "icd:F10-F19",
+  "icd:B15-B19",
+  "icd:G60-G65",
+  "icd:Z40-Z53",
+  "icd:CH2",
+  "icd:C45-C49",
+  "icd:T14",
+  "icd:G40-G47",
+  "icd:S60-S69",
+  "icd:T20-T25",
+  "icd:CH7",
+  "icd:CH10",
+  "icd:CH12",
+  "icd:CH1",
+  "icd:M60-M63",
+  "icd:QA0",
+  "icd:Q00-Q07",
+  "icd:CH17",
+  "icd:F99",
+  "icd:R40-R46",
+  "icd:M26-M27",
+  "icd:J60-J70",
+  "icd:S20-S29",
+  "icd:R25-R29",
+  "icd:N40-N53",
+  "icd:M60-M79",
+  "icd:L20-L30",
+  "icd:T66-T78",
+  "icd:S30-S39",
+  "icd:S90-S99",
+  "icd:O94-O9A",
+  "icd:V40-V49",
+  "icd:Y35-Y38",
+  "icd:N80-N98",
+  "icd:D65-D69",
+  "icd:T79",
+  "icd:Q20-Q28",
+  "icd:I30-I5A"
+ ],
+ "nodes": [
+  "icd:CH19",
+  "top:health",
+  "icd:CH21",
+  "icd:Z00-Z13",
+  "icd:Z69-Z76",
+  "icd:CH5",
+  "icd:R50-R69",
+  "icd:CH18",
+  "icd:F60-F69",
+  "icd:F50-F59",
+  "icd:L00-L08",
+  "icd:CH12",
+  "icd:L80-L99",
+  "icd:W00-W19",
+  "icd:CH20",
+  "icd:S40-S49",
+  "icd:I60-I69",
+  "icd:CH9",
+  "icd:E15-E16",
+  "icd:CH4",
+  "icd:I20-I25",
+  "icd:I70-I79",
+  "icd:F40-F48",
+  "icd:F30-F39",
+  "icd:S70-S79",
+  "icd:S80-S89",
+  "icd:S00-S09",
+  "icd:CH6",
+  "icd:G50-G59",
+  "icd:R10-R19",
+  "icd:T07",
+  "icd:R20-R23",
+  "icd:M30-M36",
+  "icd:CH13",
+  "icd:E50-E64",
+  "icd:F20-F29",
+  "icd:CH14",
+  "icd:G80-G83",
+  "icd:K55-K64",
+  "icd:CH11",
+  "icd:T80-T88",
+  "icd:S50-S59",
+  "icd:M95",
+  "icd:J40-J4A",
+  "icd:CH10",
+  "icd:C60-C63",
+  "icd:CH2",
+  "icd:F01-F09",
+  "icd:F70-F79",
+  "icd:B20",
+  "icd:CH1",
+  "icd:F10-F19",
+  "icd:B15-B19",
+  "icd:G60-G65",
+  "icd:Z40-Z53",
+  "icd:C45-C49",
+  "icd:T14",
+  "icd:G40-G47",
+  "icd:S60-S69",
+  "icd:T20-T25",
+  "icd:CH7",
+  "icd:M60-M63",
+  "icd:QA0",
+  "icd:CH17",
+  "icd:Q00-Q07",
+  "icd:F99",
+  "icd:R40-R46",
+  "icd:M26-M27",
+  "icd:J60-J70",
+  "icd:S20-S29",
+  "icd:R25-R29",
+  "icd:N40-N53",
+  "icd:M60-M79",
+  "icd:L20-L30",
+  "icd:T66-T78",
+  "icd:S30-S39",
+  "icd:S90-S99",
+  "icd:O94-O9A",
+  "icd:CH15",
+  "icd:V40-V49",
+  "icd:Y35-Y38",
+  "icd:N80-N98",
+  "icd:D65-D69",
+  "icd:CH3",
+  "icd:T79",
+  "icd:Q20-Q28",
+  "icd:I30-I5A"
+ ],
+ "parent": {
+  "icd:CH19": "top:health",
+  "top:health": null,
+  "icd:CH21": "top:health",
+  "icd:Z00-Z13": "icd:CH21",
+  "icd:Z69-Z76": "icd:CH21",
+  "icd:CH5": "top:health",
+  "icd:R50-R69": "icd:CH18",
+  "icd:CH18": "top:health",
+  "icd:F60-F69": "icd:CH5",
+  "icd:F50-F59": "icd:CH5",
+  "icd:L00-L08": "icd:CH12",
+  "icd:CH12": "top:health",
+  "icd:L80-L99": "icd:CH12",
+  "icd:W00-W19": "icd:CH20",
+  "icd:CH20": "top:health",
+  "icd:S40-S49": "icd:CH19",
+  "icd:I60-I69": "icd:CH9",
+  "icd:CH9": "top:health",
+  "icd:E15-E16": "icd:CH4",
+  "icd:CH4": "top:health",
+  "icd:I20-I25": "icd:CH9",
+  "icd:I70-I79": "icd:CH9",
+  "icd:F40-F48": "icd:CH5",
+  "icd:F30-F39": "icd:CH5",
+  "icd:S70-S79": "icd:CH19",
+  "icd:S80-S89": "icd:CH19",
+  "icd:S00-S09": "icd:CH19",
+  "icd:CH6": "top:health",
+  "icd:G50-G59": "icd:CH6",
+  "icd:R10-R19": "icd:CH18",
+  "icd:T07": "icd:CH19",
+  "icd:R20-R23": "icd:CH18",
+  "icd:M30-M36": "icd:CH13",
+  "icd:CH13": "top:health",
+  "icd:E50-E64": "icd:CH4",
+  "icd:F20-F29": "icd:CH5",
+  "icd:CH14": "top:health",
+  "icd:G80-G83": "icd:CH6",
+  "icd:K55-K64": "icd:CH11",
+  "icd:CH11": "top:health",
+  "icd:T80-T88": "icd:CH19",
+  "icd:S50-S59": "icd:CH19",
+  "icd:M95": "icd:CH13",
+  "icd:J40-J4A": "icd:CH10",
+  "icd:CH10": "top:health",
+  "icd:C60-C63": "icd:CH2",
+  "icd:CH2": "top:health",
+  "icd:F01-F09": "icd:CH5",
+  "icd:F70-F79": "icd:CH5",
+  "icd:B20": "icd:CH1",
+  "icd:CH1": "top:health",
+  "icd:F10-F19": "icd:CH5",
+  "icd:B15-B19": "icd:CH1",
+  "icd:G60-G65": "icd:CH6",
+  "icd:Z40-Z53": "icd:CH21",
+  "icd:C45-C49": "icd:CH2",
+  "icd:T14": "icd:CH19",
+  "icd:G40-G47": "icd:CH6",
+  "icd:S60-S69": "icd:CH19",
+  "icd:T20-T25": "icd:CH19",
+  "icd:CH7": "top:health",
+  "icd:M60-M63": "icd:CH13",
+  "icd:QA0": "icd:CH17",
+  "icd:CH17": "top:health",
+  "icd:Q00-Q07": "icd:CH17",
+  "icd:F99": "icd:CH5",
+  "icd:R40-R46": "icd:CH18",
+  "icd:M26-M27": "icd:CH13",
+  "icd:J60-J70": "icd:CH10",
+  "icd:S20-S29": "icd:CH19",
+  "icd:R25-R29": "icd:CH18",
+  "icd:N40-N53": "icd:CH14",
+  "icd:M60-M79": "icd:CH13",
+  "icd:L20-L30": "icd:CH12",
+  "icd:T66-T78": "icd:CH19",
+  "icd:S30-S39": "icd:CH19",
+  "icd:S90-S99": "icd:CH19",
+  "icd:O94-O9A": "icd:CH15",
+  "icd:CH15": "top:health",
+  "icd:V40-V49": "icd:CH20",
+  "icd:Y35-Y38": "icd:CH20",
+  "icd:N80-N98": "icd:CH14",
+  "icd:D65-D69": "icd:CH3",
+  "icd:CH3": "top:health",
+  "icd:T79": "icd:CH19",
+  "icd:Q20-Q28": "icd:CH17",
+  "icd:I30-I5A": "icd:CH9"
+ },
+ "valid": [
+  [
+   "icd:B15-B19",
+   "icd:B15-B19"
+  ],
+  [
+   "icd:B20",
+   "icd:B20"
+  ],
+  [
+   "icd:C45-C49",
+   "icd:C45-C49"
+  ],
+  [
+   "icd:C60-C63",
+   "icd:C60-C63"
+  ],
+  [
+   "icd:CH1",
+   "icd:B15-B19"
+  ],
+  [
+   "icd:CH1",
+   "icd:B20"
+  ],
+  [
+   "icd:CH1",
+   "icd:CH1"
+  ],
+  [
+   "icd:CH10",
+   "icd:CH10"
+  ],
+  [
+   "icd:CH10",
+   "icd:J40-J4A"
+  ],
+  [
+   "icd:CH10",
+   "icd:J60-J70"
+  ],
+  [
+   "icd:CH11",
+   "icd:K55-K64"
+  ],
+  [
+   "icd:CH12",
+   "icd:CH12"
+  ],
+  [
+   "icd:CH12",
+   "icd:L00-L08"
+  ],
+  [
+   "icd:CH12",
+   "icd:L20-L30"
+  ],
+  [
+   "icd:CH12",
+   "icd:L80-L99"
+  ],
+  [
+   "icd:CH13",
+   "icd:CH13"
+  ],
+  [
+   "icd:CH13",
+   "icd:M26-M27"
+  ],
+  [
+   "icd:CH13",
+   "icd:M30-M36"
+  ],
+  [
+   "icd:CH13",
+   "icd:M60-M63"
+  ],
+  [
+   "icd:CH13",
+   "icd:M60-M79"
+  ],
+  [
+   "icd:CH13",
+   "icd:M95"
+  ],
+  [
+   "icd:CH14",
+   "icd:CH14"
+  ],
+  [
+   "icd:CH14",
+   "icd:N40-N53"
+  ],
+  [
+   "icd:CH14",
+   "icd:N80-N98"
+  ],
+  [
+   "icd:CH15",
+   "icd:O94-O9A"
+  ],
+  [
+   "icd:CH17",
+   "icd:CH17"
+  ],
+  [
+   "icd:CH17",
+   "icd:Q00-Q07"
+  ],
+  [
+   "icd:CH17",
+   "icd:Q20-Q28"
+  ],
+  [
+   "icd:CH17",
+   "icd:QA0"
+  ],
+  [
+   "icd:CH18",
+   "icd:CH18"
+  ],
+  [
+   "icd:CH18",
+   "icd:R10-R19"
+  ],
+  [
+   "icd:CH18",
+   "icd:R20-R23"
+  ],
+  [
+   "icd:CH18",
+   "icd:R25-R29"
+  ],
+  [
+   "icd:CH18",
+   "icd:R40-R46"
+  ],
+  [
+   "icd:CH18",
+   "icd:R50-R69"
+  ],
+  [
+   "icd:CH19",
+   "icd:CH19"
+  ],
+  [
+   "icd:CH19",
+   "icd:S00-S09"
+  ],
+  [
+   "icd:CH19",
+   "icd:S20-S29"
+  ],
+  [
+   "icd:CH19",
+   "icd:S30-S39"
+  ],
+  [
+   "icd:CH19",
+   "icd:S40-S49"
+  ],
+  [
+   "icd:CH19",
+   "icd:S50-S59"
+  ],
+  [
+   "icd:CH19",
+   "icd:S60-S69"
+  ],
+  [
+   "icd:CH19",
+   "icd:S70-S79"
+  ],
+  [
+   "icd:CH19",
+   "icd:S80-S89"
+  ],
+  [
+   "icd:CH19",
+   "icd:S90-S99"
+  ],
+  [
+   "icd:CH19",
+   "icd:T07"
+  ],
+  [
+   "icd:CH19",
+   "icd:T14"
+  ],
+  [
+   "icd:CH19",
+   "icd:T20-T25"
+  ],
+  [
+   "icd:CH19",
+   "icd:T66-T78"
+  ],
+  [
+   "icd:CH19",
+   "icd:T79"
+  ],
+  [
+   "icd:CH19",
+   "icd:T80-T88"
+  ],
+  [
+   "icd:CH2",
+   "icd:C45-C49"
+  ],
+  [
+   "icd:CH2",
+   "icd:C60-C63"
+  ],
+  [
+   "icd:CH2",
+   "icd:CH2"
+  ],
+  [
+   "icd:CH20",
+   "icd:V40-V49"
+  ],
+  [
+   "icd:CH20",
+   "icd:W00-W19"
+  ],
+  [
+   "icd:CH20",
+   "icd:Y35-Y38"
+  ],
+  [
+   "icd:CH21",
+   "icd:CH21"
+  ],
+  [
+   "icd:CH21",
+   "icd:Z00-Z13"
+  ],
+  [
+   "icd:CH21",
+   "icd:Z40-Z53"
+  ],
+  [
+   "icd:CH21",
+   "icd:Z69-Z76"
+  ],
+  [
+   "icd:CH3",
+   "icd:D65-D69"
+  ],
+  [
+   "icd:CH4",
+   "icd:CH4"
+  ],
+  [
+   "icd:CH4",
+   "icd:E15-E16"
+  ],
+  [
+   "icd:CH4",
+   "icd:E50-E64"
+  ],
+  [
+   "icd:CH5",
+   "icd:CH5"
+  ],
+  [
+   "icd:CH5",
+   "icd:F01-F09"
+  ],
+  [
+   "icd:CH5",
+   "icd:F10-F19"
+  ],
+  [
+   "icd:CH5",
+   "icd:F20-F29"
+  ],
+  [
+   "icd:CH5",
+   "icd:F30-F39"
+  ],
+  [
+   "icd:CH5",
+   "icd:F40-F48"
+  ],
+  [
+   "icd:CH5",
+   "icd:F50-F59"
+  ],
+  [
+   "icd:CH5",
+   "icd:F60-F69"
+  ],
+  [
+   "icd:CH5",
+   "icd:F70-F79"
+  ],
+  [
+   "icd:CH5",
+   "icd:F99"
+  ],
+  [
+   "icd:CH6",
+   "icd:CH6"
+  ],
+  [
+   "icd:CH6",
+   "icd:G40-G47"
+  ],
+  [
+   "icd:CH6",
+   "icd:G50-G59"
+  ],
+  [
+   "icd:CH6",
+   "icd:G60-G65"
+  ],
+  [
+   "icd:CH6",
+   "icd:G80-G83"
+  ],
+  [
+   "icd:CH7",
+   "icd:CH7"
+  ],
+  [
+   "icd:CH9",
+   "icd:CH9"
+  ],
+  [
+   "icd:CH9",
+   "icd:I20-I25"
+  ],
+  [
+   "icd:CH9",
+   "icd:I30-I5A"
+  ],
+  [
+   "icd:CH9",
+   "icd:I60-I69"
+  ],
+  [
+   "icd:CH9",
+   "icd:I70-I79"
+  ],
+  [
+   "icd:D65-D69",
+   "icd:D65-D69"
+  ],
+  [
+   "icd:E15-E16",
+   "icd:E15-E16"
+  ],
+  [
+   "icd:E50-E64",
+   "icd:E50-E64"
+  ],
+  [
+   "icd:F01-F09",
+   "icd:F01-F09"
+  ],
+  [
+   "icd:F10-F19",
+   "icd:F10-F19"
+  ],
+  [
+   "icd:F20-F29",
+   "icd:F20-F29"
+  ],
+  [
+   "icd:F30-F39",
+   "icd:F30-F39"
+  ],
+  [
+   "icd:F40-F48",
+   "icd:F40-F48"
+  ],
+  [
+   "icd:F50-F59",
+   "icd:F50-F59"
+  ],
+  [
+   "icd:F60-F69",
+   "icd:F60-F69"
+  ],
+  [
+   "icd:F70-F79",
+   "icd:F70-F79"
+  ],
+  [
+   "icd:F99",
+   "icd:F99"
+  ],
+  [
+   "icd:G40-G47",
+   "icd:G40-G47"
+  ],
+  [
+   "icd:G50-G59",
+   "icd:G50-G59"
+  ],
+  [
+   "icd:G60-G65",
+   "icd:G60-G65"
+  ],
+  [
+   "icd:G80-G83",
+   "icd:G80-G83"
+  ],
+  [
+   "icd:I20-I25",
+   "icd:I20-I25"
+  ],
+  [
+   "icd:I30-I5A",
+   "icd:I30-I5A"
+  ],
+  [
+   "icd:I60-I69",
+   "icd:I60-I69"
+  ],
+  [
+   "icd:I70-I79",
+   "icd:I70-I79"
+  ],
+  [
+   "icd:J40-J4A",
+   "icd:J40-J4A"
+  ],
+  [
+   "icd:J60-J70",
+   "icd:J60-J70"
+  ],
+  [
+   "icd:K55-K64",
+   "icd:K55-K64"
+  ],
+  [
+   "icd:L00-L08",
+   "icd:L00-L08"
+  ],
+  [
+   "icd:L20-L30",
+   "icd:L20-L30"
+  ],
+  [
+   "icd:L80-L99",
+   "icd:L80-L99"
+  ],
+  [
+   "icd:M26-M27",
+   "icd:M26-M27"
+  ],
+  [
+   "icd:M30-M36",
+   "icd:M30-M36"
+  ],
+  [
+   "icd:M60-M63",
+   "icd:M60-M63"
+  ],
+  [
+   "icd:M60-M79",
+   "icd:M60-M79"
+  ],
+  [
+   "icd:M95",
+   "icd:M95"
+  ],
+  [
+   "icd:N40-N53",
+   "icd:N40-N53"
+  ],
+  [
+   "icd:N80-N98",
+   "icd:N80-N98"
+  ],
+  [
+   "icd:O94-O9A",
+   "icd:O94-O9A"
+  ],
+  [
+   "icd:Q00-Q07",
+   "icd:Q00-Q07"
+  ],
+  [
+   "icd:Q20-Q28",
+   "icd:Q20-Q28"
+  ],
+  [
+   "icd:QA0",
+   "icd:QA0"
+  ],
+  [
+   "icd:R10-R19",
+   "icd:R10-R19"
+  ],
+  [
+   "icd:R20-R23",
+   "icd:R20-R23"
+  ],
+  [
+   "icd:R25-R29",
+   "icd:R25-R29"
+  ],
+  [
+   "icd:R40-R46",
+   "icd:R40-R46"
+  ],
+  [
+   "icd:R50-R69",
+   "icd:R50-R69"
+  ],
+  [
+   "icd:S00-S09",
+   "icd:S00-S09"
+  ],
+  [
+   "icd:S20-S29",
+   "icd:S20-S29"
+  ],
+  [
+   "icd:S30-S39",
+   "icd:S30-S39"
+  ],
+  [
+   "icd:S40-S49",
+   "icd:S40-S49"
+  ],
+  [
+   "icd:S50-S59",
+   "icd:S50-S59"
+  ],
+  [
+   "icd:S60-S69",
+   "icd:S60-S69"
+  ],
+  [
+   "icd:S70-S79",
+   "icd:S70-S79"
+  ],
+  [
+   "icd:S80-S89",
+   "icd:S80-S89"
+  ],
+  [
+   "icd:S90-S99",
+   "icd:S90-S99"
+  ],
+  [
+   "icd:T07",
+   "icd:T07"
+  ],
+  [
+   "icd:T14",
+   "icd:T14"
+  ],
+  [
+   "icd:T20-T25",
+   "icd:T20-T25"
+  ],
+  [
+   "icd:T66-T78",
+   "icd:T66-T78"
+  ],
+  [
+   "icd:T79",
+   "icd:T79"
+  ],
+  [
+   "icd:T80-T88",
+   "icd:T80-T88"
+  ],
+  [
+   "icd:V40-V49",
+   "icd:V40-V49"
+  ],
+  [
+   "icd:W00-W19",
+   "icd:W00-W19"
+  ],
+  [
+   "icd:Y35-Y38",
+   "icd:Y35-Y38"
+  ],
+  [
+   "icd:Z00-Z13",
+   "icd:Z00-Z13"
+  ],
+  [
+   "icd:Z40-Z53",
+   "icd:Z40-Z53"
+  ],
+  [
+   "icd:Z69-Z76",
+   "icd:Z69-Z76"
+  ],
+  [
+   "top:health",
+   "icd:B15-B19"
+  ],
+  [
+   "top:health",
+   "icd:B20"
+  ],
+  [
+   "top:health",
+   "icd:C45-C49"
+  ],
+  [
+   "top:health",
+   "icd:C60-C63"
+  ],
+  [
+   "top:health",
+   "icd:CH1"
+  ],
+  [
+   "top:health",
+   "icd:CH10"
+  ],
+  [
+   "top:health",
+   "icd:CH12"
+  ],
+  [
+   "top:health",
+   "icd:CH13"
+  ],
+  [
+   "top:health",
+   "icd:CH14"
+  ],
+  [
+   "top:health",
+   "icd:CH17"
+  ],
+  [
+   "top:health",
+   "icd:CH18"
+  ],
+  [
+   "top:health",
+   "icd:CH19"
+  ],
+  [
+   "top:health",
+   "icd:CH2"
+  ],
+  [
+   "top:health",
+   "icd:CH21"
+  ],
+  [
+   "top:health",
+   "icd:CH4"
+  ],
+  [
+   "top:health",
+   "icd:CH5"
+  ],
+  [
+   "top:health",
+   "icd:CH6"
+  ],
+  [
+   "top:health",
+   "icd:CH7"
+  ],
+  [
+   "top:health",
+   "icd:CH9"
+  ],
+  [
+   "top:health",
+   "icd:D65-D69"
+  ],
+  [
+   "top:health",
+   "icd:E15-E16"
+  ],
+  [
+   "top:health",
+   "icd:E50-E64"
+  ],
+  [
+   "top:health",
+   "icd:F01-F09"
+  ],
+  [
+   "top:health",
+   "icd:F10-F19"
+  ],
+  [
+   "top:health",
+   "icd:F20-F29"
+  ],
+  [
+   "top:health",
+   "icd:F30-F39"
+  ],
+  [
+   "top:health",
+   "icd:F40-F48"
+  ],
+  [
+   "top:health",
+   "icd:F50-F59"
+  ],
+  [
+   "top:health",
+   "icd:F60-F69"
+  ],
+  [
+   "top:health",
+   "icd:F70-F79"
+  ],
+  [
+   "top:health",
+   "icd:F99"
+  ],
+  [
+   "top:health",
+   "icd:G40-G47"
+  ],
+  [
+   "top:health",
+   "icd:G50-G59"
+  ],
+  [
+   "top:health",
+   "icd:G60-G65"
+  ],
+  [
+   "top:health",
+   "icd:G80-G83"
+  ],
+  [
+   "top:health",
+   "icd:I20-I25"
+  ],
+  [
+   "top:health",
+   "icd:I30-I5A"
+  ],
+  [
+   "top:health",
+   "icd:I60-I69"
+  ],
+  [
+   "top:health",
+   "icd:I70-I79"
+  ],
+  [
+   "top:health",
+   "icd:J40-J4A"
+  ],
+  [
+   "top:health",
+   "icd:J60-J70"
+  ],
+  [
+   "top:health",
+   "icd:K55-K64"
+  ],
+  [
+   "top:health",
+   "icd:L00-L08"
+  ],
+  [
+   "top:health",
+   "icd:L20-L30"
+  ],
+  [
+   "top:health",
+   "icd:L80-L99"
+  ],
+  [
+   "top:health",
+   "icd:M26-M27"
+  ],
+  [
+   "top:health",
+   "icd:M30-M36"
+  ],
+  [
+   "top:health",
+   "icd:M60-M63"
+  ],
+  [
+   "top:health",
+   "icd:M60-M79"
+  ],
+  [
+   "top:health",
+   "icd:M95"
+  ],
+  [
+   "top:health",
+   "icd:N40-N53"
+  ],
+  [
+   "top:health",
+   "icd:N80-N98"
+  ],
+  [
+   "top:health",
+   "icd:O94-O9A"
+  ],
+  [
+   "top:health",
+   "icd:Q00-Q07"
+  ],
+  [
+   "top:health",
+   "icd:Q20-Q28"
+  ],
+  [
+   "top:health",
+   "icd:QA0"
+  ],
+  [
+   "top:health",
+   "icd:R10-R19"
+  ],
+  [
+   "top:health",
+   "icd:R20-R23"
+  ],
+  [
+   "top:health",
+   "icd:R25-R29"
+  ],
+  [
+   "top:health",
+   "icd:R40-R46"
+  ],
+  [
+   "top:health",
+   "icd:R50-R69"
+  ],
+  [
+   "top:health",
+   "icd:S00-S09"
+  ],
+  [
+   "top:health",
+   "icd:S20-S29"
+  ],
+  [
+   "top:health",
+   "icd:S30-S39"
+  ],
+  [
+   "top:health",
+   "icd:S40-S49"
+  ],
+  [
+   "top:health",
+   "icd:S50-S59"
+  ],
+  [
+   "top:health",
+   "icd:S60-S69"
+  ],
+  [
+   "top:health",
+   "icd:S70-S79"
+  ],
+  [
+   "top:health",
+   "icd:S80-S89"
+  ],
+  [
+   "top:health",
+   "icd:S90-S99"
+  ],
+  [
+   "top:health",
+   "icd:T07"
+  ],
+  [
+   "top:health",
+   "icd:T14"
+  ],
+  [
+   "top:health",
+   "icd:T20-T25"
+  ],
+  [
+   "top:health",
+   "icd:T66-T78"
+  ],
+  [
+   "top:health",
+   "icd:T79"
+  ],
+  [
+   "top:health",
+   "icd:T80-T88"
+  ],
+  [
+   "top:health",
+   "icd:V40-V49"
+  ],
+  [
+   "top:health",
+   "icd:W00-W19"
+  ],
+  [
+   "top:health",
+   "icd:Y35-Y38"
+  ],
+  [
+   "top:health",
+   "icd:Z00-Z13"
+  ],
+  [
+   "top:health",
+   "icd:Z40-Z53"
+  ],
+  [
+   "top:health",
+   "icd:Z69-Z76"
+  ],
+  [
+   "top:health",
+   "top:health"
+  ]
+ ],
+ "cost": {
+  "icd:S60-S69": 0.0,
+  "icd:Q20-Q28": 0.0,
+  "icd:QA0": 0.0,
+  "icd:Y35-Y38": 0.0,
+  "icd:CH3": 1.0,
+  "icd:CH9": 1.0,
+  "icd:CH15": 1.0,
+  "icd:CH18": 1.0,
+  "icd:Z69-Z76": 0.0,
+  "icd:R20-R23": 0.0,
+  "icd:G50-G59": 0.0,
+  "icd:R25-R29": 0.0,
+  "icd:S00-S09": 0.0,
+  "icd:M60-M79": 0.0,
+  "icd:CH6": 1.0,
+  "icd:CH19": 1.0,
+  "icd:S70-S79": 0.0,
+  "icd:O94-O9A": 0.0,
+  "icd:N80-N98": 0.0,
+  "icd:Q00-Q07": 0.0,
+  "icd:G40-G47": 0.0,
+  "icd:T80-T88": 0.0,
+  "icd:T79": 0.0,
+  "icd:CH17": 1.0,
+  "icd:C60-C63": 0.0,
+  "icd:L80-L99": 0.0,
+  "top:health": 2.0,
+  "icd:C45-C49": 0.0,
+  "icd:CH10": 1.0,
+  "icd:S20-S29": 0.0,
+  "icd:L20-L30": 0.0,
+  "icd:G80-G83": 0.0,
+  "icd:S80-S89": 0.0,
+  "icd:M95": 0.0,
+  "icd:G60-G65": 0.0,
+  "icd:E50-E64": 0.0,
+  "icd:F20-F29": 0.0,
+  "icd:I70-I79": 0.0,
+  "icd:CH12": 1.0,
+  "icd:T66-T78": 0.0,
+  "icd:M60-M63": 0.0,
+  "icd:R40-R46": 0.0,
+  "icd:CH20": 1.0,
+  "icd:CH11": 1.0,
+  "icd:Z40-Z53": 0.0,
+  "icd:F99": 0.0,
+  "icd:F60-F69": 0.0,
+  "icd:E15-E16": 0.0,
+  "icd:F50-F59": 0.0,
+  "icd:T20-T25": 0.0,
+  "icd:CH14": 1.0,
+  "icd:T07": 0.0,
+  "icd:S40-S49": 0.0,
+  "icd:CH21": 1.0,
+  "icd:S90-S99": 0.0,
+  "icd:B20": 0.0,
+  "icd:M30-M36": 0.0,
+  "icd:S50-S59": 0.0,
+  "icd:S30-S39": 0.0,
+  "icd:J40-J4A": 0.0,
+  "icd:D65-D69": 0.0,
+  "icd:V40-V49": 0.0,
+  "icd:N40-N53": 0.0,
+  "icd:I60-I69": 0.0,
+  "icd:CH13": 1.0,
+  "icd:R50-R69": 0.0,
+  "icd:F40-F48": 0.0,
+  "icd:CH2": 1.0,
+  "icd:CH7": 1.0,
+  "icd:CH1": 1.0,
+  "icd:F30-F39": 0.0,
+  "icd:I30-I5A": 0.0,
+  "icd:W00-W19": 0.0,
+  "icd:M26-M27": 0.0,
+  "icd:F10-F19": 0.0,
+  "icd:R10-R19": 0.0,
+  "icd:L00-L08": 0.0,
+  "icd:F70-F79": 0.0,
+  "icd:CH4": 1.0,
+  "icd:J60-J70": 0.0,
+  "icd:Z00-Z13": 0.0,
+  "icd:CH5": 1.0,
+  "icd:K55-K64": 0.0,
+  "icd:F01-F09": 0.0,
+  "icd:B15-B19": 0.0,
+  "icd:I20-I25": 0.0,
+  "icd:T14": 0.0
+ },
+ "render": {
+  "icd:CH19": "an injury or poisoning",
+  "top:health": "a health matter",
+  "icd:CH21": "a contact with health services",
+  "icd:Z00-Z13": "a medical examination",
+  "icd:Z69-Z76": "a contact with health services in other circumstances",
+  "icd:CH5": "a mental, behavioural or neurodevelopmental disorder",
+  "icd:R50-R69": "a general symptom or sign",
+  "icd:CH18": "a symptom, sign or abnormal clinical finding",
+  "icd:F60-F69": "a disorder of adult personality and behavior",
+  "icd:F50-F59": "a behavioural syndrome associated with physiological disturbances",
+  "icd:L00-L08": "an infection of the skin and subcutaneous tissue",
+  "icd:CH12": "a disease of the skin",
+  "icd:L80-L99": "a disorder of the skin and subcutaneous tissue",
+  "icd:W00-W19": "a slip, trip or fall",
+  "icd:CH20": "an external cause of injury",
+  "icd:S40-S49": "an injury to the shoulder and upper arm",
+  "icd:I60-I69": "a cerebrovascular disease",
+  "icd:CH9": "a disease of the circulatory system",
+  "icd:E15-E16": "a disorder of glucose regulation",
+  "icd:CH4": "an endocrine, nutritional or metabolic disease",
+  "icd:I20-I25": "an ischemic heart disease",
+  "icd:I70-I79": "a disease of arteries, arterioles and capillaries",
+  "icd:F40-F48": "an anxiety, dissociative or stress-related disorder",
+  "icd:F30-F39": "a mood disorder",
+  "icd:S70-S79": "an injury to the hip and thigh",
+  "icd:S80-S89": "an injury to the knee and lower leg",
+  "icd:S00-S09": "an injury to the head",
+  "icd:CH6": "a disease of the nervous system",
+  "icd:G50-G59": "a nerve, nerve root or plexus disorder",
+  "icd:R10-R19": "a symptom or sign involving the digestive system and abdomen",
+  "icd:T07": "an injury involving multiple body regions",
+  "icd:R20-R23": "a symptom or sign involving the skin and subcutaneous tissue",
+  "icd:M30-M36": "a systemic connective tissue disorder",
+  "icd:CH13": "a disease of the musculoskeletal system",
+  "icd:E50-E64": "a nutritional deficiency",
+  "icd:F20-F29": "a schizophrenic, delusional or other non-mood psychotic disorder",
+  "icd:CH14": "a disease of the genitourinary system",
+  "icd:G80-G83": "a cerebral palsy or other paralytic syndrome",
+  "icd:K55-K64": "a disease of the intestines",
+  "icd:CH11": "a disease of the digestive system",
+  "icd:T80-T88": "a complication of surgical or medical care",
+  "icd:S50-S59": "an injury to the elbow and forearm",
+  "icd:M95": "a disorder of the musculoskeletal system",
+  "icd:J40-J4A": "a chronic lower respiratory disease",
+  "icd:CH10": "a disease of the respiratory system",
+  "icd:C60-C63": "a malignant neoplasm of male genital organs",
+  "icd:CH2": "a neoplasm",
+  "icd:F01-F09": "a mental disorder due to a physiological condition",
+  "icd:F70-F79": "an intellectual disability",
+  "icd:B20": "human immunodeficiency virus disease",
+  "icd:CH1": "an infectious or parasitic disease",
+  "icd:F10-F19": "a mental or behavioural disorder due to psychoactive substance use",
+  "icd:B15-B19": "viral hepatitis",
+  "icd:G60-G65": "a polyneuropathy or other disorder of the peripheral nervous system",
+  "icd:Z40-Z53": "a contact with health services for specific care",
+  "icd:C45-C49": "a malignant neoplasm of mesothelial or soft tissue",
+  "icd:T14": "an injury of an unspecified body region",
+  "icd:G40-G47": "an episodic or paroxysmal disorder",
+  "icd:S60-S69": "an injury to the wrist, hand and fingers",
+  "icd:T20-T25": "a burn or corrosion of the body surface",
+  "icd:CH7": "a disease of the eye",
+  "icd:M60-M63": "a disorder of the muscles",
+  "icd:QA0": "a genetic disorder",
+  "icd:CH17": "a congenital malformation or chromosomal abnormality",
+  "icd:Q00-Q07": "a congenital malformation of the nervous system",
+  "icd:F99": "an unspecified mental disorder",
+  "icd:R40-R46": "a symptom or sign involving cognition, perception or emotional state",
+  "icd:M26-M27": "a dentofacial anomaly or other disorder of the jaw",
+  "icd:J60-J70": "a lung disease due to an external agent",
+  "icd:S20-S29": "an injury to the thorax",
+  "icd:R25-R29": "a symptom or sign involving the nervous or musculoskeletal system",
+  "icd:N40-N53": "a disease of male genital organs",
+  "icd:M60-M79": "a soft tissue disorder",
+  "icd:L20-L30": "a dermatitis or eczema",
+  "icd:T66-T78": "an effect of an external cause",
+  "icd:S30-S39": "an injury to the abdomen, lower back or pelvis",
+  "icd:S90-S99": "an injury to the ankle and foot",
+  "icd:O94-O9A": "an obstetric condition",
+  "icd:CH15": "a matter of pregnancy or childbirth",
+  "icd:V40-V49": "an injury as a car occupant in a transport accident",
+  "icd:Y35-Y38": "a legal intervention or operation of war",
+  "icd:N80-N98": "a noninflammatory disorder of the female genital tract",
+  "icd:D65-D69": "a coagulation defect or other haemorrhagic condition",
+  "icd:CH3": "a disease of the blood or immune system",
+  "icd:T79": "an early complication of trauma",
+  "icd:Q20-Q28": "a congenital malformation of the circulatory system",
+  "icd:I30-I5A": "a form of heart disease"
+ },
+ "prior": {
+  "icd:CH19": 0.10793578131641762,
+  "icd:CH21": 0.2027597031030311,
+  "icd:Z00-Z13": 0.04907955400058856,
+  "icd:Z69-Z76": 0.03927018278128372,
+  "icd:CH5": 0.04907955400058856,
+  "icd:R50-R69": 0.022921230749108984,
+  "top:health": 3.2697904064349474e-05,
+  "icd:F60-F69": 0.009842069123369192,
+  "icd:F50-F59": 0.009842069123369192,
+  "icd:L00-L08": 0.0033024883104992974,
+  "icd:L80-L99": 0.016381649936239088,
+  "icd:W00-W19": 0.0033024883104992974,
+  "icd:S40-S49": 0.019651440342674034,
+  "icd:I60-I69": 0.006572278716934245,
+  "icd:E15-E16": 0.0033024883104992974,
+  "icd:I20-I25": 0.009842069123369192,
+  "icd:CH18": 0.019651440342674034,
+  "icd:CH9": 0.006572278716934245,
+  "icd:I70-I79": 0.0033024883104992974,
+  "icd:CH4": 0.019651440342674034,
+  "icd:F40-F48": 0.019651440342674034,
+  "icd:F30-F39": 0.009842069123369192,
+  "icd:S70-S79": 3.2697904064349474e-05,
+  "icd:S80-S89": 0.009842069123369192,
+  "icd:S00-S09": 0.022921230749108984,
+  "icd:CH6": 0.02619102115554393,
+  "icd:G50-G59": 0.0033024883104992974,
+  "icd:R10-R19": 0.0033024883104992974,
+  "icd:T07": 0.016381649936239088,
+  "icd:R20-R23": 0.0033024883104992974,
+  "icd:M30-M36": 0.0033024883104992974,
+  "icd:E50-E64": 0.006572278716934245,
+  "icd:F20-F29": 0.009842069123369192,
+  "icd:CH14": 0.006572278716934245,
+  "icd:G80-G83": 0.0033024883104992974,
+  "icd:K55-K64": 0.006572278716934245,
+  "icd:CH13": 0.01311185952980414,
+  "icd:T80-T88": 0.009842069123369192,
+  "icd:S50-S59": 0.01311185952980414,
+  "icd:M95": 0.009842069123369192,
+  "icd:J40-J4A": 0.0033024883104992974,
+  "icd:C60-C63": 0.0033024883104992974,
+  "icd:F01-F09": 0.006572278716934245,
+  "icd:F70-F79": 0.01311185952980414,
+  "icd:B20": 0.0033024883104992974,
+  "icd:F10-F19": 0.0033024883104992974,
+  "icd:B15-B19": 0.0033024883104992974,
+  "icd:G60-G65": 0.006572278716934245,
+  "icd:Z40-Z53": 0.009842069123369192,
+  "icd:CH2": 0.006572278716934245,
+  "icd:C45-C49": 0.006572278716934245,
+  "icd:T14": 0.0033024883104992974,
+  "icd:G40-G47": 0.006572278716934245,
+  "icd:S60-S69": 0.0033024883104992974,
+  "icd:T20-T25": 0.0033024883104992974,
+  "icd:CH7": 0.006572278716934245,
+  "icd:CH10": 0.009842069123369192,
+  "icd:CH12": 0.0033024883104992974,
+  "icd:CH1": 0.0033024883104992974,
+  "icd:M60-M63": 0.0033024883104992974,
+  "icd:QA0": 0.0033024883104992974,
+  "icd:Q00-Q07": 0.0033024883104992974,
+  "icd:CH17": 0.0033024883104992974,
+  "icd:F99": 0.0033024883104992974,
+  "icd:R40-R46": 0.006572278716934245,
+  "icd:M26-M27": 0.0033024883104992974,
+  "icd:J60-J70": 0.0033024883104992974,
+  "icd:S20-S29": 0.009842069123369192,
+  "icd:R25-R29": 0.0033024883104992974,
+  "icd:N40-N53": 0.0033024883104992974,
+  "icd:M60-M79": 0.006572278716934245,
+  "icd:L20-L30": 0.0033024883104992974,
+  "icd:T66-T78": 0.0033024883104992974,
+  "icd:S30-S39": 0.009842069123369192,
+  "icd:S90-S99": 0.006572278716934245,
+  "icd:O94-O9A": 3.2697904064349474e-05,
+  "icd:V40-V49": 0.0033024883104992974,
+  "icd:Y35-Y38": 0.0033024883104992974,
+  "icd:N80-N98": 0.0033024883104992974,
+  "icd:D65-D69": 0.0033024883104992974,
+  "icd:T79": 0.0033024883104992974,
+  "icd:Q20-Q28": 0.0033024883104992974,
+  "icd:I30-I5A": 3.2697904064349474e-05
+ },
+ "prior_source": "entities of edits.beta0.5.omega0.jsonl, α = 0.01"
+}

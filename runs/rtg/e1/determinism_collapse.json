@@ -1,0 +1,72 @@
+[
+ {
+  "family": "DATETIME",
+  "nvals": 4037,
+  "beta_min": 0.00798680888339259,
+  "room_det": 0.0009765625,
+  "rho_det": 0.008955571765342401,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.00798680888339259,
+  "width_room": 0.0009765625
+ },
+ {
+  "family": "HEALTH",
+  "nvals": 78,
+  "beta_min": 0.09391534391534391,
+  "room_det": 0.0048828125,
+  "rho_det": 0.09833958540013227,
+  "room_rtg": 0.0009765625,
+  "rho_rtg": 0.09480019221230158,
+  "width_room": 0.00390625
+ },
+ {
+  "family": "LOC",
+  "nvals": 458,
+  "beta_min": 0.06764106050305914,
+  "room_det": 0.001953125,
+  "rho_det": 0.0694620740567641,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.06764106050305914,
+  "width_room": 0.001953125
+ },
+ {
+  "family": "NATIONALITY",
+  "nvals": 41,
+  "beta_min": 0.2713375796178344,
+  "room_det": 0.005859375,
+  "rho_det": 0.27560708598726114,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.2713375796178344,
+  "width_room": 0.005859375
+ },
+ {
+  "family": "OCCUPATION",
+  "nvals": 27,
+  "beta_min": 0.4083388484447386,
+  "room_det": 0.0439453125,
+  "rho_det": 0.43433958264394446,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.4083388484447386,
+  "width_room": 0.0439453125
+ },
+ {
+  "family": "ORG",
+  "nvals": 18,
+  "beta_min": 0.22494816862474085,
+  "room_det": 0.083984375,
+  "rho_det": 0.29004041227539734,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.22494816862474085,
+  "width_room": 0.083984375
+ },
+ {
+  "family": "POLITICS",
+  "nvals": 52,
+  "beta_min": 0.1821705426356589,
+  "room_det": 0.017578125,
+  "rho_det": 0.19654645106589147,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.1821705426356589,
+  "width_room": 0.017578125
+ }
+]

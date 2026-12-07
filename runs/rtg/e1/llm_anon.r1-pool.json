@@ -1,0 +1,78 @@
+{
+ "instance": "r1-pool",
+ "model": "qwen36-27b",
+ "rounds": 2,
+ "documents": 780,
+ "sentences": 28569,
+ "spans": 56120,
+ "entail_rate": 0.9197381777451084,
+ "unchanged_rate": 0.10619902691728797,
+ "surface_recovery": 0.11329294369208838,
+ "rounds_used": {
+  "1": 17027,
+  "2": 11542
+ },
+ "per_family": {
+  "LOC": {
+   "spans": 3981,
+   "recovered": 217,
+   "entailed": 3301,
+   "changed": 3919,
+   "entailed_changed": 3239
+  },
+  "NATIONALITY": {
+   "spans": 1972,
+   "recovered": 433,
+   "entailed": 1330,
+   "changed": 1958,
+   "entailed_changed": 1316
+  },
+  "DATETIME": {
+   "spans": 19334,
+   "recovered": 1464,
+   "entailed": 17696,
+   "changed": 19117,
+   "entailed_changed": 17479
+  },
+  "ORG": {
+   "spans": 21544,
+   "recovered": 2408,
+   "entailed": 19681,
+   "changed": 18884,
+   "entailed_changed": 17021
+  },
+  "OCCUPATION": {
+   "spans": 6246,
+   "recovered": 1633,
+   "entailed": 5806,
+   "changed": 5470,
+   "entailed_changed": 5030
+  },
+  "HEALTH": {
+   "spans": 2179,
+   "recovered": 145,
+   "entailed": 2096,
+   "changed": 1824,
+   "entailed_changed": 1741
+  },
+  "POLITICS": {
+   "spans": 609,
+   "recovered": 34,
+   "entailed": 548,
+   "changed": 559,
+   "entailed_changed": 498
+  },
+  "ETHNIC": {
+   "spans": 255,
+   "recovered": 24,
+   "entailed": 231,
+   "changed": 237,
+   "entailed_changed": 213
+  }
+ },
+ "skipped": {
+  "BASE": 38202,
+  "SEX": 402,
+  "BELIEF": 98
+ }
+}

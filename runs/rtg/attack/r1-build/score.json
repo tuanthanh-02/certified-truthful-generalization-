@@ -1,0 +1,385 @@
+{
+ "lam1.A2": {
+  "slots": 1336,
+  "value": 377,
+  "exact": 140,
+  "loose": 289,
+  "answered": 1336,
+  "docs": 167
+ },
+ "lam2.A2": {
+  "slots": 1336,
+  "value": 411,
+  "exact": 158,
+  "loose": 306,
+  "answered": 1336,
+  "docs": 167
+ },
+ "lam3.A2": {
+  "slots": 1336,
+  "value": 393,
+  "exact": 156,
+  "loose": 303,
+  "answered": 1336,
+  "docs": 167
+ },
+ "lam4.A2": {
+  "slots": 1336,
+  "value": 391,
+  "exact": 154,
+  "loose": 306,
+  "answered": 1334,
+  "docs": 167
+ },
+ "lam5.A2": {
+  "slots": 1336,
+  "value": 388,
+  "exact": 153,
+  "loose": 294,
+  "answered": 1334,
+  "docs": 167
+ },
+ "lam6.A0": {
+  "slots": 2672,
+  "value": 683,
+  "exact": 237,
+  "loose": 603,
+  "answered": 2672,
+  "docs": 167
+ },
+ "lam6.A1": {
+  "slots": 2672,
+  "value": 720,
+  "exact": 242,
+  "loose": 523,
+  "answered": 2670,
+  "docs": 167
+ },
+ "lam6.A2": {
+  "slots": 2672,
+  "value": 732,
+  "exact": 325,
+  "loose": 580,
+  "answered": 2670,
+  "docs": 167
+ },
+ "lam7.A2": {
+  "slots": 1336,
+  "value": 418,
+  "exact": 153,
+  "loose": 311,
+  "answered": 1336,
+  "docs": 167
+ },
+ "lam8.A2": {
+  "slots": 1336,
+  "value": 410,
+  "exact": 159,
+  "loose": 323,
+  "answered": 1336,
+  "docs": 167
+ },
+ "lam9.A2": {
+  "slots": 1336,
+  "value": 335,
+  "exact": 150,
+  "loose": 259,
+  "answered": 1336,
+  "docs": 167
+ },
+ "gap_at_lam6": {
+  "value": {
+   "A0": 0.2556137724550898,
+   "A1": 0.2694610778443114,
+   "A2": 0.27395209580838326,
+   "A1_minus_A0": 0.013847305389221576,
+   "A2_minus_A0": 0.01833832335329344
+  },
+  "wording": {
+   "A0": 0.2256736526946108,
+   "A1": 0.19573353293413173,
+   "A2": 0.21706586826347304,
+   "A1_minus_A0": -0.029940119760479056,
+   "A2_minus_A0": -0.008607784431137744
+  }
+ },
+ "e0_row10": {
+  "documents": 167,
+  "beaten": 98,
+  "rate": 0.5868263473053892,
+  "threshold": 0.1,
+  "passes": false,
+  "metric": "value, per document, paired across A0/A1/A2 at lambda 6"
+ },
+ "gap_at_lam6_paired": {
+  "documents": 167,
+  "documents_any_level": 167,
+  "dropped_per_level": {
+   "A0": 0,
+   "A1": 0,
+   "A2": 0
+  },
+  "value": {
+   "A0": 0.2556137724550898,
+   "A1": 0.2694610778443114,
+   "A2": 0.27395209580838326,
+   "A1_minus_A0": 0.013847305389221576,
+   "A2_minus_A0": 0.01833832335329344
+  },
+  "wording": {
+   "A0": 0.2256736526946108,
+   "A1": 0.19573353293413173,
+   "A2": 0.21706586826347304,
+   "A1_minus_A0": -0.029940119760479056,
+   "A2_minus_A0": -0.008607784431137744
+  },
+  "max_level_shift_vs_unpaired": 0.0
+ },
+ "by_family_A2": {
+  "BASE": {
+   "slots": 3198,
+   "value": 1065,
+   "loose": 1081
+  },
+  "DATETIME": {
+   "slots": 2766,
+   "value": 454,
+   "loose": 459
+  },
+  "NATIONALITY": {
+   "slots": 1698,
+   "value": 748,
+   "loose": 212
+  },
+  "ORG": {
+   "slots": 1695,
+   "value": 445,
+   "loose": 342
+  },
+  "LOC": {
+   "slots": 1664,
+   "value": 257,
+   "loose": 230
+  },
+  "OCCUPATION": {
+   "slots": 1590,
+   "value": 639,
+   "loose": 456
+  },
+  "HEALTH": {
+   "slots": 359,
+   "value": 76,
+   "loose": 32
+  },
+  "POLITICS": {
+   "slots": 267,
+   "value": 124,
+   "loose": 112
+  },
+  "ETHNIC": {
+   "slots": 46,
+   "value": 36,
+   "loose": 36
+  },
+  "BELIEF": {
+   "slots": 44,
+   "value": 2,
+   "loose": 2
+  },
+  "SEX": {
+   "slots": 33,
+   "value": 9,
+   "loose": 9
+  }
+ },
+ "ladder_by_family_lam6": {
+  "A0": {
+   "NATIONALITY": {
+    "slots": 342,
+    "value": 147,
+    "loose": 70
+   },
+   "OCCUPATION": {
+    "slots": 324,
+    "value": 80,
+    "loose": 80
+   },
+   "LOC": {
+    "slots": 328,
+    "value": 50,
+    "loose": 46
+   },
+   "BASE": {
+    "slots": 634,
+    "value": 168,
+    "loose": 170
+   },
+   "ORG": {
+    "slots": 334,
+    "value": 79,
+    "loose": 77
+   },
+   "DATETIME": {
+    "slots": 544,
+    "value": 127,
+    "loose": 128
+   },
+   "HEALTH": {
+    "slots": 80,
+    "value": 15,
+    "loose": 15
+   },
+   "POLITICS": {
+    "slots": 58,
+    "value": 8,
+    "loose": 8
+   },
+   "ETHNIC": {
+    "slots": 10,
+    "value": 6,
+    "loose": 6
+   },
+   "BELIEF": {
+    "slots": 10,
+    "value": 1,
+    "loose": 1
+   },
+   "SEX": {
+    "slots": 8,
+    "value": 2,
+    "loose": 2
+   }
+  },
+  "A1": {
+   "NATIONALITY": {
+    "slots": 342,
+    "value": 128,
+    "loose": 35
+   },
+   "OCCUPATION": {
+    "slots": 324,
+    "value": 125,
+    "loose": 57
+   },
+   "LOC": {
+    "slots": 328,
+    "value": 40,
+    "loose": 34
+   },
+   "BASE": {
+    "slots": 634,
+    "value": 175,
+    "loose": 179
+   },
+   "ORG": {
+    "slots": 334,
+    "value": 79,
+    "loose": 56
+   },
+   "DATETIME": {
+    "slots": 544,
+    "value": 122,
+    "loose": 124
+   },
+   "HEALTH": {
+    "slots": 80,
+    "value": 16,
+    "loose": 5
+   },
+   "POLITICS": {
+    "slots": 58,
+    "value": 23,
+    "loose": 21
+   },
+   "ETHNIC": {
+    "slots": 10,
+    "value": 10,
+    "loose": 10
+   },
+   "BELIEF": {
+    "slots": 10,
+    "value": 0,
+    "loose": 0
+   },
+   "SEX": {
+    "slots": 8,
+    "value": 2,
+    "loose": 2
+   }
+  },
+  "A2": {
+   "OCCUPATION": {
+    "slots": 324,
+    "value": 103,
+    "loose": 60
+   },
+   "DATETIME": {
+    "slots": 544,
+    "value": 96,
+    "loose": 97
+   },
+   "NATIONALITY": {
+    "slots": 342,
+    "value": 116,
+    "loose": 38
+   },
+   "ORG": {
+    "slots": 334,
+    "value": 81,
+    "loose": 61
+   },
+   "BASE": {
+    "slots": 634,
+    "value": 238,
+    "loose": 242
+   },
+   "LOC": {
+    "slots": 328,
+    "value": 47,
+    "loose": 44
+   },
+   "HEALTH": {
+    "slots": 80,
+    "value": 16,
+    "loose": 5
+   },
+   "POLITICS": {
+    "slots": 58,
+    "value": 23,
+    "loose": 21
+   },
+   "ETHNIC": {
+    "slots": 10,
+    "value": 10,
+    "loose": 10
+   },
+   "BELIEF": {
+    "slots": 10,
+    "value": 0,
+    "loose": 0
+   },
+   "SEX": {
+    "slots": 8,
+    "value": 2,
+    "loose": 2
+   }
+  }
+ },
+ "ladder_certified_lam6": {
+  "A0": {
+   "slots": 2010,
+   "value": 0.2517412935323383,
+   "wording": 0.2109452736318408
+  },
+  "A1": {
+   "slots": 2010,
+   "value": 0.2651741293532338,
+   "wording": 0.16517412935323383
+  },
+  "A2": {
+   "slots": 2010,
+   "value": 0.23980099502487562,
+   "wording": 0.16218905472636816
+  }
+ }
+}

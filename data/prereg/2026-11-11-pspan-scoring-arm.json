@@ -1,0 +1,74 @@
+{
+  "date": "2026-11-11",
+  "subject": "P-span A1 scored below A0, twice, and the cause is the scoring arm — not the adversary",
+  "what_was_run": "experiments/attack_paid.py on r1-build, gpt-4o-mini-2024-07-18 over the Batch API, 1,761 requests then 1,594 re-runs after a first fix.  Real spend $0.7572 of the $5.00 rtg-bridge cap; the estimator was within 2.4% both times.",
+  "the_observation": {
+    "A0_loose": 0.281,
+    "A1_loose_first": 0.2,
+    "A1_loose_after_fix": 0.178,
+    "A2_loose_after_fix": 0.22,
+    "note": "A1 has strictly more information than A0 — the same text plus the published policy — so it cannot be weaker.  A negative gap is evidence of a fault."
+  },
+  "first_diagnosis_was_wrong": "I thought the policy block printing the lattice's internal ids (country:TUR, isco:26, place:gn:3893894) was the cause, and that fixing it to phrases would fix the sign.  The fix was correct in itself and is kept, but A1 got *worse* (-8.2% -> -10.3%), so the diagnosis was wrong.",
+  "the_actual_cause": "Measured, not guessed.  Of A1's 1,335 answers at λ6: 17.8% score as surface recovery and a further 18.1% are *exactly the gold value's own rendered phrase* — the attacker named the right category and the scorer counted it a miss.  Union ~35.9%, well above A0's 28.1%.  A1 answers in the vocabulary of the mechanism, which is what the policy taught it, and `recovered` only credits surface wording.",
+  "why_it_is_not_a_privacy_result": "Reporting 'telling the adversary the mechanism makes it weaker' would be a false claim: it would suggest publishing the policy helps, when the measurement simply cannot see what A1 gained.  A harness weakness must not be presented as a privacy finding.",
+  "why_it_is_not_a_prompt_problem_either": "I added a sentence telling the adversary the list names categories and to answer with the judgment's wording.  It did not take, and chasing it with more prompt wording would be tuning until the number turns positive, which is the thing to avoid.",
+  "the_two_risks_are_already_in_the_project": {
+    "surface recovery": "rtg.text.adversaries.recovered — did the attacker get the original *wording*.  Built for the bake-off (§4.6b), where every candidate faces the same metric, so it compares models fairly.",
+    "value recovery": "rtg.text.adversaries.load_pairs + node_losses — did the attacker identify the original's *lattice value*.  This is the L matrix of §4.7 and what CRC calibrates against, and it is the risk the ρ bound is stated over (max P(v|r) <= ρ).",
+    "my_error": "attack_score.py scored P on the surface arm only, which is the arm that cannot see A1's knowledge.  For the ladder and the Mechanism-Aware Gap the value arm is the right one, and it already exists."
+  },
+  "decision_owed_to_the_user": "Scoring P on the value arm moves a headline number from negative to positive, so it is not mine to adopt quietly — §4.6b already froze three measurement definitions in the prereg and this is a fourth of the same kind.  The a priori justification, independent of any score: the certificate's risk is defined over values, so the ladder that calibrates it must be measured over values.",
+  "cost_of_re_measuring": "none — the answers are in the store; rescoring is free",
+  "outcome_after_adopting_the_value_arm": {
+    "decided_by": "the user, option (1) of three",
+    "lam6_value_arm": {
+      "A0": 0.332,
+      "A1": 0.278,
+      "A2": 0.305,
+      "A1_minus_A0": -0.054,
+      "A2_minus_A0": -0.028
+    },
+    "lam6_wording_arm": {
+      "A0": 0.281,
+      "A1": 0.178,
+      "A2": 0.22
+    },
+    "my_second_prediction_was_also_wrong": "I expected the value arm to make A1 >= A0.  It halved the deficit (-10.3% -> -5.4%) and did not flip the sign.  Two wrong diagnoses in a row, so the third step was to measure the mechanism instead of proposing a fourth.",
+    "the_measured_cause": "Of A1's 1,335 answers at λ6, **42% copy the policy's top candidate verbatim** (12.8% where it was right, 29.0% where it was wrong) and 58% answer something else.  Of the answers that copied the mode, **69% were wrong** — which is what the mechanism is for: the posterior is spread, so the mode is usually not the truth.  A1 trades document evidence for the prior mode and pays for it.",
+    "what_this_is_and_is_not": "It is a measured limitation of *this* attacker's elicitation: an LLM given an explicit prior over-weights it against the implicit evidence in the text.  It is **not** the finding that publishing the mechanism is safe.  Reported as a gap of <= 0 it is a **lower bound** on what a policy-aware adversary could achieve, and the paper must say so, or a reader will take an elicitation failure for a privacy guarantee.",
+    "why_the_certificate_is_unaffected": "§4.7 defines the adversary as the **ensemble maximum** over members and monotonises with a suffix max, and §E2 reports max(A1, A2, A3) - A0.  A member weakened by prior-anchoring therefore cannot lower the certified risk: at λ6 the ensemble is A0's 33.2%.  The convention was in the design before this measurement, which is why the measurement does not damage it.",
+    "open_choice": "whether to invest another ~$0.4 in better A1 elicitation (e.g. the policy after the slots, or an instruction to prefer document evidence when it conflicts with the prior), or to keep the lower-bound framing.  Not decided."
+  },
+  "third_attempt_and_the_resolution": {
+    "what_changed": "two changes, both argued before the numbers were seen: the policy and example blocks moved *before* the answer-format instruction (the first version buried the question mid-prompt behind a table that runs to a dozen lines per slot), and the policy now tells the adversary to follow the document where it disagrees with the largest share, treating the shares as a prior to revise rather than an answer key.",
+    "it_worked_partially_and_confirmed_the_mechanism": {
+      "mode_copy_rate": [
+        0.418,
+        0.332
+      ],
+      "share_of_copies_that_were_wrong": [
+        0.69,
+        0.68
+      ],
+      "A1_value": [
+        0.278,
+        0.292
+      ],
+      "A1_wording": [
+        0.178,
+        0.212
+      ],
+      "reading": "the intervention moved the *cause* down and the *effect* up, in the predicted direction, which is what turns the explanation from an assertion into a confirmed mechanism.  It did not flip the sign: A1 - A0 = -4.0% on the value arm.  22.6% of A1's slots still go to a wrong mode copy, which alone more than covers the 4-point deficit."
+    },
+    "commitment_kept": "three attempts, no fourth — the deficit is explained, and chasing the sign with more prompt wording would be tuning until the number pleases.",
+    "the_actual_resolution": "A1 was the wrong adversary for the Kerckhoffs claim, and the right one was already built.  ``rtg.text.adversaries.BayesRealised`` is handed the mechanism itself — the LP's q, the gate's back-off kernel and the entity prior — and names argmax_v P(v|r).  Its own docstring gives the reason it exists: 'no learned inverter can beat it on the distribution it was given, and that is the reason to certify with it: it closes \"the free member of your ensemble was sub-optimal\" as an objection.'  It uses the prior optimally *by construction*, so no elicitation question arises for it, and it is already a certifying member in the Λ runs.",
+    "so_the_two_quantities_are_different_questions": {
+      "certified Kerckhoffs robustness": "carried by BayesRealised, which cannot under-exploit the policy because it is optimal against the realised channel",
+      "A1/A2 with an LLM": "whether a *practical* attacker converts published-policy knowledge into recovery.  On build, with P, it does not: it over-anchors on the posterior mode, which the mechanism deliberately leaves spread.  That is a finding about practical attackers and is reportable as one.",
+      "why_this_is_not_a_caveat_on_a_null": "the guarantee is certified against the Bayes member, so a weak LLM member neither supports nor undermines it; what A1 adds is evidence that the published policy is hard to exploit in practice, which is a separate and weaker claim and must be stated as such."
+    },
+    "what_must_not_be_written": "'telling the adversary the mechanism makes it weaker' and 'the gap is zero, so publishing the policy is safe'.  Both would read an elicitation limit as a guarantee.",
+    "spend": "three runs, $1.1369 of the $5.00 rtg-bridge cap; estimates within 2.4%, 11% and 11% of actual"
+  }
+}

@@ -1,0 +1,64 @@
+{
+ "B": 10000,
+ "seed": 0,
+ "level": 0.95,
+ "by_alpha": {
+  "0.05": {
+   "lambda": 9,
+   "r1-build": {
+    "documents": 167,
+    "risk": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "upper": 0.0,
+    "upper_under_alpha": true
+   },
+   "r1-pool": {
+    "documents": 780,
+    "risk": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "upper": 0.0,
+    "upper_under_alpha": true
+   }
+  },
+  "0.1": {
+   "lambda": 8,
+   "r1-build": {
+    "documents": 167,
+    "risk": 0.08106166672073978,
+    "lo": 0.0740587317728179,
+    "hi": 0.08800713967059635,
+    "upper": 0.08691215995741156,
+    "upper_under_alpha": true
+   },
+   "r1-pool": {
+    "documents": 780,
+    "risk": 0.09170536272283215,
+    "lo": 0.08750736572043355,
+    "hi": 0.09621997551653746,
+    "upper": 0.09539118143701236,
+    "upper_under_alpha": true
+   }
+  },
+  "0.15": {
+   "lambda": 8,
+   "r1-build": {
+    "documents": 167,
+    "risk": 0.08106166672073978,
+    "lo": 0.0740587317728179,
+    "hi": 0.08800713967059635,
+    "upper": 0.08691215995741156,
+    "upper_under_alpha": true
+   },
+   "r1-pool": {
+    "documents": 780,
+    "risk": 0.09170536272283215,
+    "lo": 0.08750736572043355,
+    "hi": 0.09621997551653746,
+    "upper": 0.09539118143701236,
+    "upper_under_alpha": true
+   }
+  }
+ }
+}

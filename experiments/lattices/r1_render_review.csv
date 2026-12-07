@@ -1,0 +1,61 @@
+node,ICD-10-CM title,render phrase,source
+icd:B15-B19,Viral hepatitis,viral hepatitis,hand
+icd:B20,Human immunodeficiency virus [HIV] disease,human immunodeficiency virus disease,hand
+icd:C45-C49,Malignant neoplasms of mesothelial and soft tissue,a malignant neoplasm of mesothelial or soft tissue,hand
+icd:C60-C63,Malignant neoplasms of male genital organs,a malignant neoplasm of male genital organs,rule
+icd:D65-D69,"Coagulation defects, purpura and other hemorrhagic conditions",a coagulation defect or other haemorrhagic condition,hand
+icd:E50-E64,Other nutritional deficiencies,a nutritional deficiency,hand
+icd:F01-F09,Mental disorders due to known physiological conditions,a mental disorder due to a physiological condition,hand
+icd:F10-F19,Mental and behavioral disorders due to psychoactive substance use,a mental or behavioural disorder due to psychoactive substance use,hand
+icd:F20-F29,"Schizophrenia, schizotypal, delusional, and other non-mood psychotic disorders","a schizophrenic, delusional or other non-mood psychotic disorder",hand
+icd:F30-F39,Mood [affective] disorders,a mood disorder,hand
+icd:F40-F48,"Anxiety, dissociative, stress-related, somatoform and other nonpsychotic mental disorders",a neurotic or stress-related disorder,hand
+icd:F50-F59,Behavioral syndromes associated with physiological disturbances and physical factors,a behavioural syndrome associated with physiological disturbances,hand
+icd:F60-F69,Disorders of adult personality and behavior,a disorder of adult personality and behavior,rule
+icd:F70-F79,Intellectual Disabilities,an intellectual disability,hand
+icd:F99,Unspecified mental disorder,an unspecified mental disorder,hand
+icd:G40-G47,Episodic and paroxysmal disorders,an episodic or paroxysmal disorder,hand
+icd:G50-G59,"Nerve, nerve root and plexus disorders","a nerve, nerve root or plexus disorder",hand
+icd:G60-G65,Polyneuropathies and other disorders of the peripheral nervous system,a polyneuropathy or other disorder of the peripheral nervous system,hand
+icd:G80-G83,Cerebral palsy and other paralytic syndromes,a cerebral palsy or other paralytic syndrome,hand
+icd:I10-I1A,Hypertensive diseases,a hypertensive disease,rule
+icd:I20-I25,Ischemic heart diseases,an ischemic heart disease,hand
+icd:I30-I5A,Other forms of heart disease,a form of heart disease,hand
+icd:I60-I69,Cerebrovascular diseases,a cerebrovascular disease,hand
+icd:I70-I79,"Diseases of arteries, arterioles and capillaries","a disease of arteries, arterioles and capillaries",rule
+icd:J40-J4A,Chronic lower respiratory diseases,a chronic lower respiratory disease,hand
+icd:J60-J70,Lung diseases due to external agents,a lung disease due to an external agent,hand
+icd:L00-L08,Infections of the skin and subcutaneous tissue,an infection of the skin and subcutaneous tissue,rule
+icd:L20-L30,Dermatitis and eczema,a dermatitis or eczema,hand
+icd:L80-L99,Other disorders of the skin and subcutaneous tissue,a disorder of the skin and subcutaneous tissue,rule
+icd:M26-M27,Dentofacial anomalies [including malocclusion] and other disorders of jaw,a dentofacial anomaly or other disorder of the jaw,hand
+icd:M30-M36,Systemic connective tissue disorders,a systemic connective tissue disorder,hand
+icd:M60-M79,Soft tissue disorders,a soft tissue disorder,hand
+icd:M95,Other disorders of the musculoskeletal system and connective tissue,a disorder of the musculoskeletal system,hand
+icd:N40-N53,Diseases of male genital organs,a disease of male genital organs,rule
+icd:O94-O9A,"Other obstetric conditions, not elsewhere classified",an obstetric condition,hand
+icd:Q00-Q07,Congenital malformations of the nervous system,a congenital malformation of the nervous system,rule
+icd:Q20-Q28,Congenital malformations of the circulatory system,a congenital malformation of the circulatory system,rule
+icd:R25-R29,Symptoms and signs involving the nervous and musculoskeletal systems,a symptom or sign involving the nervous or musculoskeletal system,hand
+icd:R40-R46,"Symptoms and signs involving cognition, perception, emotional state and behavior","a symptom or sign involving cognition, perception or emotional state",hand
+icd:R50-R69,General symptoms and signs,a general symptom or sign,hand
+icd:S00-S09,Injuries to the head,an injury to the head,rule
+icd:S20-S29,Injuries to the thorax,an injury to the thorax,rule
+icd:S30-S39,"Injuries to the abdomen, lower back, lumbar spine, pelvis and external genitals","an injury to the abdomen, lower back or pelvis",hand
+icd:S40-S49,Injuries to the shoulder and upper arm,an injury to the shoulder and upper arm,rule
+icd:S50-S59,Injuries to the elbow and forearm,an injury to the elbow and forearm,rule
+icd:S60-S69,"Injuries to the wrist, hand and fingers","an injury to the wrist, hand and fingers",rule
+icd:S80-S89,Injuries to the knee and lower leg,an injury to the knee and lower leg,rule
+icd:S90-S99,Injuries to the ankle and foot,an injury to the ankle and foot,rule
+icd:T07,Injuries involving multiple body regions,an injury involving multiple body regions,rule
+icd:T14,Injury of unspecified body region,an injury of an unspecified body region,hand
+icd:T20-T25,"Burns and corrosions of external body surface, specified by site",a burn or corrosion of the body surface,hand
+icd:T66-T78,Other and unspecified effects of external causes,an effect of an external cause,hand
+icd:T79,Certain early complications of trauma,an early complication of trauma,hand
+icd:T80-T88,"Complications of surgical and medical care, not elsewhere classified",a complication of surgical or medical care,hand
+icd:V40-V49,Car occupant injured in transport accident,an injury as a car occupant in a transport accident,hand
+icd:W00-W19,"Slipping, tripping, stumbling and falls","a slip, trip or fall",hand
+icd:Y35-Y38,"Legal intervention, operations of war, military operations, and terrorism",a legal intervention or operation of war,hand
+icd:Z00-Z13,Persons encountering health services for examinations,a medical examination,hand
+icd:Z40-Z53,Encounters for other specific health care,a contact with health services for specific care,rule
+icd:Z69-Z76,Persons encountering health services in other circumstances,a contact with health services in other circumstances,rule

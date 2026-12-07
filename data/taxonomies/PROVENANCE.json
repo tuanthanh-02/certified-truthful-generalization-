@@ -1,0 +1,14 @@
+{
+  "icd10cm": {
+    "source": "CDC / NCHS, ICD-10-CM FY2026, https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2026/ (icd10cm-table and index-2026.zip)",
+    "license": "public domain (U.S. Government work)",
+    "downloaded": "2026-10-29",
+    "files": {"raw/icd10cm-tabular-2026.xml": {"sha256": "81f928efebb8f83d89e7265d6ba9fb72c9f853c80b92723021a9bfdde000d266", "chapters": 22, "blocks": 297}}
+  },
+  "isco08": {
+    "source": "ILO, ISCO-08 structure and definitions (English), https://www.ilo.org/ilostat-files/ISCO/newdocs-08-2021/ISCO-08/ISCO-08%20EN%20Structure%20and%20definitions.xlsx",
+    "downloaded": "2026-10-29",
+    "files": {"raw/isco08_structure_en.xlsx": {"sha256": "df10744491b4216ed3580e8263b6324502e774c16667a1d7ecdbee50e85505e7", "major": 10, "sub_major": 43, "minor": 130, "unit": 436}}
+  },
+  "use": "Value mapping of HEALTH and R1 OCCUPATION (rtg/text/taxonomies.py, rtg/text/normalize.py; docs/experiments.md §4.2–4.3)."
+}

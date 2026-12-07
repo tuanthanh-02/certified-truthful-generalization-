@@ -1,0 +1,64 @@
+{
+ "question": "Is the pre-registered ensemble's P-at-A2 the strongest prompt for P, and does using A0 instead move the certificate?",
+ "answer": "A0 is stronger at lambda 6, lambda 7; lambda-hat does not move at any alpha of the frozen grid.",
+ "instance": "r1-build",
+ "documents": 167,
+ "points": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "levels": {
+  "A2": "A2",
+  "A0": "A0"
+ },
+ "alphas": [
+  0.05,
+  0.1,
+  0.15
+ ],
+ "lambda_hat": {
+  "0.05": {
+   "current": 9,
+   "with_A0": 9
+  },
+  "0.1": {
+   "current": 8,
+   "with_A0": 8
+  },
+  "0.15": {
+   "current": 8,
+   "with_A0": 8
+  }
+ },
+ "L_current": [
+  0.3790681514461241,
+  0.3080857560713556,
+  0.08106166672073976,
+  0.0
+ ],
+ "L_with_A0": [
+  0.3790681514461241,
+  0.3080857560713556,
+  0.08106166672073976,
+  0.0
+ ],
+ "P_at_A2_release": [
+  0.16297502853067738,
+  0.11106821569636215,
+  0.03423981857281648,
+  0.0
+ ],
+ "P_at_A0_release": [
+  0.2828415700404962,
+  0.2213823645169151,
+  0.031074801850669326,
+  0.0
+ ],
+ "sources": [
+  "p_losses.json",
+  "p_losses.P_A0.json",
+  "lambda/l_matrix.release.json"
+ ]
+}

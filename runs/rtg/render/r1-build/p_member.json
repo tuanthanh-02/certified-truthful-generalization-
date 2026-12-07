@@ -1,0 +1,71 @@
+{
+ "rows": [
+  {
+   "lam": 6,
+   "docs": 167,
+   "entities": 5214,
+   "unmapped_guesses": 945,
+   "placed_how": {
+    "normaliser": 4089,
+    "unplaced": 945,
+    "node phrase": 180
+   },
+   "P_release": 0.16297502853067738,
+   "P_echo_guarded": 0.19861799581133446,
+   "a3plus_same_slots": 0.16253223061028343,
+   "raw_score": 0.20845274666936886,
+   "top_baseline": 0.07873828348517982
+  },
+  {
+   "lam": 7,
+   "docs": 167,
+   "entities": 5214,
+   "unmapped_guesses": 968,
+   "placed_how": {
+    "normaliser": 4045,
+    "unplaced": 968,
+    "node phrase": 201
+   },
+   "P_release": 0.11106821569636215,
+   "P_echo_guarded": 0.17986952360932493,
+   "a3plus_same_slots": 0.06356545113824275,
+   "raw_score": 0.15565577189380322,
+   "top_baseline": 0.07873828348517982
+  },
+  {
+   "lam": 8,
+   "docs": 167,
+   "entities": 5214,
+   "unmapped_guesses": 1112,
+   "placed_how": {
+    "normaliser": 4008,
+    "unplaced": 1112,
+    "node phrase": 94
+   },
+   "P_release": 0.03423981857281648,
+   "P_echo_guarded": 0.21395115677656476,
+   "a3plus_same_slots": 0.011842762844607448,
+   "raw_score": 0.08588804433987073,
+   "top_baseline": 0.07873828348517982
+  },
+  {
+   "lam": 9,
+   "docs": 167,
+   "entities": 5214,
+   "unmapped_guesses": 2604,
+   "placed_how": {
+    "normaliser": 2554,
+    "unplaced": 2604,
+    "node phrase": 56
+   },
+   "P_release": 0.0,
+   "P_echo_guarded": 0.07398656203208494,
+   "a3plus_same_slots": 0.0,
+   "raw_score": 0.07873828348517982,
+   "top_baseline": 0.07873828348517982
+  }
+ ],
+ "level": "A2",
+ "sampler": "lmatrix",
+ "k": 64
+}

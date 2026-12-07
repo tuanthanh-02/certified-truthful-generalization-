@@ -1,0 +1,93 @@
+{
+ "instance": "r1-pool",
+ "rho": "0.5",
+ "documents": 780,
+ "spans": 46887,
+ "topk": 0,
+ "threshold": 0.5,
+ "embedding": "BAAI/bge-base-en-v1.5",
+ "skipped": {
+  "BASE": 38202,
+  "DATETIME": 7053,
+  "LOC": 1090,
+  "OCCUPATION": 24,
+  "HEALTH": 518,
+  "SEX": 402,
+  "POLITICS": 334,
+  "NATIONALITY": 83,
+  "ETHNIC": 131,
+  "BELIEF": 98
+ },
+ "by_eps": {
+  "0.5": {
+   "spans": 46887,
+   "entailed": 4112,
+   "entail_rate": 0.08770021541152132,
+   "identity": 1838,
+   "identity_rate": 0.03920063130505257,
+   "changed": 45049,
+   "entail_rate_when_changed": 0.06168838375990588,
+   "mean_p_entail": 0.08805072867028796
+  },
+  "1.0": {
+   "spans": 46887,
+   "entailed": 4337,
+   "entail_rate": 0.0924989869260136,
+   "identity": 2286,
+   "identity_rate": 0.04875551858724166,
+   "changed": 44601,
+   "entail_rate_when_changed": 0.05993139167283245,
+   "mean_p_entail": 0.0931718674632043
+  },
+  "2.0": {
+   "spans": 46887,
+   "entailed": 5202,
+   "entail_rate": 0.11094759741506174,
+   "identity": 3336,
+   "identity_rate": 0.07114978565487236,
+   "changed": 43551,
+   "entail_rate_when_changed": 0.06268512778122201,
+   "mean_p_entail": 0.11092769216802116
+  },
+  "5.0": {
+   "spans": 46887,
+   "entailed": 8882,
+   "entail_rate": 0.18943417151875785,
+   "identity": 8881,
+   "identity_rate": 0.18941284364536012,
+   "changed": 38006,
+   "entail_rate_when_changed": 0.062437509866863125,
+   "mean_p_entail": 0.1881953179039241
+  },
+  "10.0": {
+   "spans": 46887,
+   "entailed": 19106,
+   "entail_rate": 0.40749034913728754,
+   "identity": 24191,
+   "identity_rate": 0.5159425853648133,
+   "changed": 22696,
+   "entail_rate_when_changed": 0.06340324286217836,
+   "mean_p_entail": 0.40217450108474495
+  },
+  "20.0": {
+   "spans": 46887,
+   "entailed": 31195,
+   "entail_rate": 0.6653230106426088,
+   "identity": 40488,
+   "identity_rate": 0.8635229381278393,
+   "changed": 6399,
+   "entail_rate_when_changed": 0.043913111423659945,
+   "mean_p_entail": 0.655977455710468
+  },
+  "50.0": {
+   "spans": 46887,
+   "entailed": 37105,
+   "entail_rate": 0.791370742423273,
+   "identity": 46882,
+   "identity_rate": 0.9998933606330113,
+   "changed": 5,
+   "entail_rate_when_changed": 0.0,
+   "mean_p_entail": 0.780229853458756
+  }
+ }
+}

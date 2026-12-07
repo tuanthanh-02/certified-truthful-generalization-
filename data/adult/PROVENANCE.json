@@ -1,0 +1,12 @@
+{
+  "dataset": "UCI Adult (Census Income)",
+  "url": "https://archive.ics.uci.edu/static/public/2/adult.zip",
+  "doi": "10.24432/C5XW20",
+  "license": "CC BY 4.0",
+  "downloaded": "2026-10-28",
+  "files": {
+    "raw/adult.data": {"sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d", "rows": 32561},
+    "raw/adult.test": {"sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05", "rows": 16281}
+  },
+  "use": "E1 (docs/experiments.md §5). Loader: rtg/data/adult.py — train ∪ test, rows with '?' in workclass / occupation / native-country dropped → 45 222 rows; empirical priors on those rows."
+}

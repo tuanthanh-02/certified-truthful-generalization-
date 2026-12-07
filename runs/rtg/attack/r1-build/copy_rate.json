@@ -1,0 +1,55 @@
+{
+ "instance": "r1-build",
+ "lambda": 6,
+ "rho": "0.5",
+ "levels": {
+  "A0": {
+   "slots": 2672,
+   "scorable": 836,
+   "copied": 219,
+   "copied_mode_wrong": 146,
+   "mode_wrong": 608,
+   "docs": 167
+  },
+  "A1": {
+   "slots": 2672,
+   "scorable": 836,
+   "copied": 354,
+   "copied_mode_wrong": 240,
+   "mode_wrong": 608,
+   "docs": 167
+  },
+  "A2": {
+   "slots": 2672,
+   "scorable": 836,
+   "copied": 330,
+   "copied_mode_wrong": 212,
+   "mode_wrong": 608,
+   "docs": 167
+  }
+ },
+ "copy_rate": {
+  "A0": 0.2619617224880383,
+  "A1": 0.423444976076555,
+  "A2": 0.39473684210526316
+ },
+ "copy_rate_minus_a0": {
+  "A1": 0.16148325358851673,
+  "A2": 0.13277511961722488
+ },
+ "mode_wrong_rate": 0.7272727272727273,
+ "copied_and_mode_wrong": {
+  "A0": 0.6666666666666666,
+  "A1": 0.6779661016949152,
+  "A2": 0.6424242424242425
+ },
+ "not_scorable_slots": 5508,
+ "paired": {
+  "documents": 165,
+  "copy_rate": {
+   "A0": 0.2619617224880383,
+   "A1": 0.423444976076555,
+   "A2": 0.39473684210526316
+  }
+ }
+}

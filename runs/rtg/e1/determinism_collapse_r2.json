@@ -1,0 +1,52 @@
+[
+ {
+  "family": "BIRTHPLACE",
+  "nvals": 665,
+  "beta_min": 0.014118596208148447,
+  "room_det": 0.001953125,
+  "rho_det": 0.016044145824929405,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.014118596208148447,
+  "width_room": 0.001953125
+ },
+ {
+  "family": "BIRTH_DECADE",
+  "nvals": 48,
+  "beta_min": 0.1308381317978247,
+  "room_det": 0.0390625,
+  "rho_det": 0.16478976727447217,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.1308381317978247,
+  "width_room": 0.0390625
+ },
+ {
+  "family": "CITIZENSHIP",
+  "nvals": 106,
+  "beta_min": 0.41455912508544085,
+  "room_det": 0.0029296875,
+  "rho_det": 0.4162742838986671,
+  "room_rtg": 0.0,
+  "rho_rtg": 0.41455912508544085,
+  "width_room": 0.0029296875
+ },
+ {
+  "family": "OCCUPATION",
+  "nvals": 24,
+  "beta_min": 0.055098684210526314,
+  "room_det": 0.080078125,
+  "rho_det": 0.13076460988898025,
+  "room_rtg": 0.0595703125,
+  "rho_rtg": 0.11138675087376645,
+  "width_room": 0.0205078125
+ },
+ {
+  "family": "SEX",
+  "nvals": 4,
+  "beta_min": 0.872431506849315,
+  "room_det": null,
+  "rho_det": null,
+  "room_rtg": null,
+  "rho_rtg": null,
+  "width_room": null
+ }
+]

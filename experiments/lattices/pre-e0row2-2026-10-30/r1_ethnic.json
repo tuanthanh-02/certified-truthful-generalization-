@@ -1,0 +1,153 @@
+{
+ "family": "ETHNIC",
+ "source": "hand table of rtg/text/art9_values.py (build expressions)",
+ "values": [
+  "Kurdish",
+  "Roma",
+  "Basque",
+  "Chechen",
+  "Black",
+  "Yugoslav",
+  "Alevi"
+ ],
+ "nodes": [
+  "Kurdish",
+  "an ethnic minority",
+  "an ethnic or national origin",
+  "Roma",
+  "Basque",
+  "Chechen",
+  "Black",
+  "Yugoslav",
+  "Alevi"
+ ],
+ "parent": {
+  "Kurdish": "an ethnic minority",
+  "an ethnic minority": "an ethnic or national origin",
+  "an ethnic or national origin": null,
+  "Roma": "an ethnic minority",
+  "Basque": "an ethnic minority",
+  "Chechen": "an ethnic minority",
+  "Black": "an ethnic minority",
+  "Yugoslav": "an ethnic minority",
+  "Alevi": "an ethnic minority"
+ },
+ "valid": [
+  [
+   "Alevi",
+   "Alevi"
+  ],
+  [
+   "Basque",
+   "Basque"
+  ],
+  [
+   "Black",
+   "Black"
+  ],
+  [
+   "Chechen",
+   "Chechen"
+  ],
+  [
+   "Kurdish",
+   "Kurdish"
+  ],
+  [
+   "Roma",
+   "Roma"
+  ],
+  [
+   "Yugoslav",
+   "Yugoslav"
+  ],
+  [
+   "an ethnic minority",
+   "Alevi"
+  ],
+  [
+   "an ethnic minority",
+   "Basque"
+  ],
+  [
+   "an ethnic minority",
+   "Black"
+  ],
+  [
+   "an ethnic minority",
+   "Chechen"
+  ],
+  [
+   "an ethnic minority",
+   "Kurdish"
+  ],
+  [
+   "an ethnic minority",
+   "Roma"
+  ],
+  [
+   "an ethnic minority",
+   "Yugoslav"
+  ],
+  [
+   "an ethnic or national origin",
+   "Alevi"
+  ],
+  [
+   "an ethnic or national origin",
+   "Basque"
+  ],
+  [
+   "an ethnic or national origin",
+   "Black"
+  ],
+  [
+   "an ethnic or national origin",
+   "Chechen"
+  ],
+  [
+   "an ethnic or national origin",
+   "Kurdish"
+  ],
+  [
+   "an ethnic or national origin",
+   "Roma"
+  ],
+  [
+   "an ethnic or national origin",
+   "Yugoslav"
+  ]
+ ],
+ "cost": {
+  "Roma": 0.0,
+  "Yugoslav": 0.0,
+  "Chechen": 0.0,
+  "an ethnic minority": 1.0,
+  "Basque": 0.0,
+  "Black": 0.0,
+  "Alevi": 0.0,
+  "an ethnic or national origin": 2.0,
+  "Kurdish": 0.0
+ },
+ "render": {
+  "Kurdish": "Kurdish",
+  "an ethnic minority": "an ethnic minority",
+  "an ethnic or national origin": "an ethnic or national origin",
+  "Roma": "Roma",
+  "Basque": "Basque",
+  "Chechen": "Chechen",
+  "Black": "Black",
+  "Yugoslav": "Yugoslav",
+  "Alevi": "Alevi"
+ },
+ "prior": {
+  "Kurdish": 0.6332429990966576,
+  "Roma": 0.09123757904245709,
+  "Basque": 0.0009033423667570009,
+  "Chechen": 0.09123757904245709,
+  "Black": 0.0009033423667570009,
+  "Yugoslav": 0.09123757904245709,
+  "Alevi": 0.09123757904245709
+ },
+ "prior_source": "entities of edits.beta0.5.omega0.jsonl, α = 0.01"
+}

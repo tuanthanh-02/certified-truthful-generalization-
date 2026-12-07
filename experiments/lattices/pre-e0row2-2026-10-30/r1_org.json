@@ -1,0 +1,371 @@
+{
+ "family": "ORG",
+ "source": "organisation types of rtg/text/taxonomies.py (Qwen2.5-32B)",
+ "values": [
+  "orgtype:court",
+  "orgtype:local or regional government",
+  "orgtype:ministry or central government",
+  "orgtype:other public body",
+  "orgtype:company",
+  "orgtype:prison or detention facility",
+  "orgtype:prosecution service",
+  "orgtype:international organisation",
+  "orgtype:media outlet",
+  "orgtype:police or gendarmerie",
+  "orgtype:school or university",
+  "orgtype:non-governmental organisation",
+  "orgtype:parliament",
+  "orgtype:hospital or health institution",
+  "orgtype:political party or movement",
+  "orgtype:armed forces",
+  "orgtype:religious organisation",
+  "orgtype:trade union"
+ ],
+ "nodes": [
+  "orgtype:court",
+  "group:a public authority",
+  "top:org",
+  "orgtype:local or regional government",
+  "orgtype:ministry or central government",
+  "orgtype:other public body",
+  "orgtype:company",
+  "group:a private company",
+  "orgtype:prison or detention facility",
+  "orgtype:prosecution service",
+  "orgtype:international organisation",
+  "group:an intergovernmental body",
+  "orgtype:media outlet",
+  "group:a media organisation",
+  "orgtype:police or gendarmerie",
+  "orgtype:school or university",
+  "group:an education or health institution",
+  "orgtype:non-governmental organisation",
+  "group:a civil-society organisation",
+  "orgtype:parliament",
+  "orgtype:hospital or health institution",
+  "orgtype:political party or movement",
+  "orgtype:armed forces",
+  "orgtype:religious organisation",
+  "orgtype:trade union"
+ ],
+ "parent": {
+  "orgtype:court": "group:a public authority",
+  "group:a public authority": "top:org",
+  "top:org": null,
+  "orgtype:local or regional government": "group:a public authority",
+  "orgtype:ministry or central government": "group:a public authority",
+  "orgtype:other public body": "group:a public authority",
+  "orgtype:company": "group:a private company",
+  "group:a private company": "top:org",
+  "orgtype:prison or detention facility": "group:a public authority",
+  "orgtype:prosecution service": "group:a public authority",
+  "orgtype:international organisation": "group:an intergovernmental body",
+  "group:an intergovernmental body": "top:org",
+  "orgtype:media outlet": "group:a media organisation",
+  "group:a media organisation": "top:org",
+  "orgtype:police or gendarmerie": "group:a public authority",
+  "orgtype:school or university": "group:an education or health institution",
+  "group:an education or health institution": "top:org",
+  "orgtype:non-governmental organisation": "group:a civil-society organisation",
+  "group:a civil-society organisation": "top:org",
+  "orgtype:parliament": "group:a public authority",
+  "orgtype:hospital or health institution": "group:an education or health institution",
+  "orgtype:political party or movement": "group:a civil-society organisation",
+  "orgtype:armed forces": "group:a public authority",
+  "orgtype:religious organisation": "group:a civil-society organisation",
+  "orgtype:trade union": "group:a civil-society organisation"
+ },
+ "valid": [
+  [
+   "group:a civil-society organisation",
+   "orgtype:non-governmental organisation"
+  ],
+  [
+   "group:a civil-society organisation",
+   "orgtype:political party or movement"
+  ],
+  [
+   "group:a civil-society organisation",
+   "orgtype:religious organisation"
+  ],
+  [
+   "group:a civil-society organisation",
+   "orgtype:trade union"
+  ],
+  [
+   "group:a media organisation",
+   "orgtype:media outlet"
+  ],
+  [
+   "group:a private company",
+   "orgtype:company"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:armed forces"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:court"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:local or regional government"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:ministry or central government"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:other public body"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:parliament"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:police or gendarmerie"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:prison or detention facility"
+  ],
+  [
+   "group:a public authority",
+   "orgtype:prosecution service"
+  ],
+  [
+   "group:an education or health institution",
+   "orgtype:hospital or health institution"
+  ],
+  [
+   "group:an education or health institution",
+   "orgtype:school or university"
+  ],
+  [
+   "group:an intergovernmental body",
+   "orgtype:international organisation"
+  ],
+  [
+   "orgtype:armed forces",
+   "orgtype:armed forces"
+  ],
+  [
+   "orgtype:company",
+   "orgtype:company"
+  ],
+  [
+   "orgtype:court",
+   "orgtype:court"
+  ],
+  [
+   "orgtype:hospital or health institution",
+   "orgtype:hospital or health institution"
+  ],
+  [
+   "orgtype:international organisation",
+   "orgtype:international organisation"
+  ],
+  [
+   "orgtype:local or regional government",
+   "orgtype:local or regional government"
+  ],
+  [
+   "orgtype:media outlet",
+   "orgtype:media outlet"
+  ],
+  [
+   "orgtype:ministry or central government",
+   "orgtype:ministry or central government"
+  ],
+  [
+   "orgtype:non-governmental organisation",
+   "orgtype:non-governmental organisation"
+  ],
+  [
+   "orgtype:other public body",
+   "orgtype:other public body"
+  ],
+  [
+   "orgtype:parliament",
+   "orgtype:parliament"
+  ],
+  [
+   "orgtype:police or gendarmerie",
+   "orgtype:police or gendarmerie"
+  ],
+  [
+   "orgtype:political party or movement",
+   "orgtype:political party or movement"
+  ],
+  [
+   "orgtype:prison or detention facility",
+   "orgtype:prison or detention facility"
+  ],
+  [
+   "orgtype:prosecution service",
+   "orgtype:prosecution service"
+  ],
+  [
+   "orgtype:religious organisation",
+   "orgtype:religious organisation"
+  ],
+  [
+   "orgtype:school or university",
+   "orgtype:school or university"
+  ],
+  [
+   "orgtype:trade union",
+   "orgtype:trade union"
+  ],
+  [
+   "top:org",
+   "orgtype:armed forces"
+  ],
+  [
+   "top:org",
+   "orgtype:company"
+  ],
+  [
+   "top:org",
+   "orgtype:court"
+  ],
+  [
+   "top:org",
+   "orgtype:hospital or health institution"
+  ],
+  [
+   "top:org",
+   "orgtype:international organisation"
+  ],
+  [
+   "top:org",
+   "orgtype:local or regional government"
+  ],
+  [
+   "top:org",
+   "orgtype:media outlet"
+  ],
+  [
+   "top:org",
+   "orgtype:ministry or central government"
+  ],
+  [
+   "top:org",
+   "orgtype:non-governmental organisation"
+  ],
+  [
+   "top:org",
+   "orgtype:other public body"
+  ],
+  [
+   "top:org",
+   "orgtype:parliament"
+  ],
+  [
+   "top:org",
+   "orgtype:police or gendarmerie"
+  ],
+  [
+   "top:org",
+   "orgtype:political party or movement"
+  ],
+  [
+   "top:org",
+   "orgtype:prison or detention facility"
+  ],
+  [
+   "top:org",
+   "orgtype:prosecution service"
+  ],
+  [
+   "top:org",
+   "orgtype:religious organisation"
+  ],
+  [
+   "top:org",
+   "orgtype:school or university"
+  ],
+  [
+   "top:org",
+   "orgtype:trade union"
+  ]
+ ],
+ "cost": {
+  "group:an intergovernmental body": 1.0,
+  "orgtype:ministry or central government": 0.0,
+  "orgtype:political party or movement": 0.0,
+  "orgtype:school or university": 0.0,
+  "orgtype:media outlet": 0.0,
+  "group:a private company": 1.0,
+  "orgtype:trade union": 0.0,
+  "group:a media organisation": 1.0,
+  "orgtype:prison or detention facility": 0.0,
+  "orgtype:armed forces": 0.0,
+  "orgtype:religious organisation": 0.0,
+  "orgtype:non-governmental organisation": 0.0,
+  "orgtype:prosecution service": 0.0,
+  "group:an education or health institution": 1.0,
+  "group:a public authority": 1.0,
+  "orgtype:parliament": 0.0,
+  "orgtype:international organisation": 0.0,
+  "orgtype:company": 0.0,
+  "group:a civil-society organisation": 1.0,
+  "orgtype:other public body": 0.0,
+  "top:org": 2.0,
+  "orgtype:hospital or health institution": 0.0,
+  "orgtype:local or regional government": 0.0,
+  "orgtype:court": 0.0,
+  "orgtype:police or gendarmerie": 0.0
+ },
+ "render": {
+  "orgtype:court": "a court",
+  "group:a public authority": "a public authority",
+  "top:org": "an organisation",
+  "orgtype:local or regional government": "a local or regional authority",
+  "orgtype:ministry or central government": "a ministry or central government body",
+  "orgtype:other public body": "a public body",
+  "orgtype:company": "a company",
+  "group:a private company": "a private company",
+  "orgtype:prison or detention facility": "a prison or detention facility",
+  "orgtype:prosecution service": "a prosecution service",
+  "orgtype:international organisation": "an international organisation",
+  "group:an intergovernmental body": "an intergovernmental body",
+  "orgtype:media outlet": "a media outlet",
+  "group:a media organisation": "a media organisation",
+  "orgtype:police or gendarmerie": "a police or gendarmerie force",
+  "orgtype:school or university": "a school or university",
+  "group:an education or health institution": "an education or health institution",
+  "orgtype:non-governmental organisation": "a non-governmental organisation",
+  "group:a civil-society organisation": "a civil-society organisation",
+  "orgtype:parliament": "a parliament",
+  "orgtype:hospital or health institution": "a hospital or health institution",
+  "orgtype:political party or movement": "a political party or movement",
+  "orgtype:armed forces": "an armed force",
+  "orgtype:religious organisation": "a religious organisation",
+  "orgtype:trade union": "a trade union"
+ },
+ "prior": {
+  "orgtype:court": 0.24227274408512,
+  "orgtype:local or regional government": 0.04254151820389846,
+  "orgtype:ministry or central government": 0.23919047208078018,
+  "orgtype:other public body": 0.08692623506639213,
+  "orgtype:company": 0.03760988299695471,
+  "orgtype:prison or detention facility": 0.029595975785671132,
+  "orgtype:prosecution service": 0.08692623506639213,
+  "orgtype:international organisation": 0.07213132944556092,
+  "orgtype:media outlet": 0.012951706962236003,
+  "orgtype:police or gendarmerie": 0.06103515022993749,
+  "orgtype:school or university": 0.006170708552688357,
+  "orgtype:non-governmental organisation": 0.024047886177859423,
+  "orgtype:parliament": 0.024047886177859423,
+  "orgtype:hospital or health institution": 0.013568161363103971,
+  "orgtype:political party or movement": 0.003704890949216486,
+  "orgtype:armed forces": 0.012951706962236003,
+  "orgtype:religious organisation": 0.0024719821474805505,
+  "orgtype:trade union": 0.0018555277466125828
+ },
+ "prior_source": "entities of edits.beta0.5.omega0.jsonl, α = 0.01"
+}

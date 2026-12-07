@@ -1,0 +1,36 @@
+{
+ "member": "L",
+ "metric": "release",
+ "quantiles": [
+  0.25,
+  0.5,
+  0.75
+ ],
+ "readings": {
+  "lift family (\u039b as decided): R_hi at \u03bb6, R_lo at \u03bb9": {
+   "r_hi": 0.19625968895502027,
+   "r_lo": 0.0,
+   "grid": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  },
+  "nine-point grid (the rule as written): R_hi at \u03bb1, R_lo at \u03bb9": {
+   "r_hi": 0.20620647209888113,
+   "r_lo": 0.0,
+   "grid": [
+    0.05,
+    0.1,
+    0.15
+   ]
+  }
+ },
+ "readings_agree": true,
+ "grid": [
+  0.05,
+  0.1,
+  0.15
+ ],
+ "art9_extra_alpha": 0.05
+}

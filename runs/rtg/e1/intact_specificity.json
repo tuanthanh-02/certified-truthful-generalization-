@@ -1,0 +1,242 @@
+{
+  "instance": "r1-pool",
+  "df_max": 0.02,
+  "spans": 28524,
+  "generalized": 26855,
+  "fallback": 1669,
+  "identifying": 3963,
+  "loose": 10559,
+  "no_op": 1050,
+  "pct_identifying": 14.757028486315397,
+  "pct_loose": 39.318562651275364,
+  "pct_no_op": 3.909886427108546,
+  "pct_fallback": 5.85121301360258,
+  "per_family": {
+    "LOC": {
+      "spans": 2129,
+      "generalized": 1995,
+      "loose": 215,
+      "identifying": 163,
+      "no_op": 67,
+      "fallback": 134
+    },
+    "NATIONALITY": {
+      "spans": 1043,
+      "generalized": 979,
+      "loose": 349,
+      "fallback": 64,
+      "identifying": 60,
+      "no_op": 11
+    },
+    "DATETIME": {
+      "spans": 9888,
+      "generalized": 9246,
+      "loose": 4596,
+      "fallback": 642,
+      "identifying": 630,
+      "no_op": 1
+    },
+    "ORG": {
+      "spans": 11187,
+      "generalized": 10556,
+      "loose": 4599,
+      "identifying": 2490,
+      "no_op": 885,
+      "fallback": 631
+    },
+    "OCCUPATION": {
+      "spans": 3235,
+      "generalized": 3106,
+      "loose": 737,
+      "identifying": 561,
+      "fallback": 129,
+      "no_op": 72
+    },
+    "HEALTH": {
+      "spans": 697,
+      "generalized": 649,
+      "loose": 33,
+      "identifying": 33,
+      "fallback": 48,
+      "no_op": 4
+    },
+    "POLITICS": {
+      "spans": 345,
+      "generalized": 324,
+      "fallback": 21,
+      "loose": 30,
+      "identifying": 26,
+      "no_op": 10
+    }
+  },
+  "examples": {
+    "ORG": [
+      {
+        "original": "The Turkish Government",
+        "released": "The Turkish State",
+        "kept": [
+          "turkish"
+        ]
+      },
+      {
+        "original": "the G\u00f6nen Civil Court",
+        "released": "G\u00f6nen Local Court",
+        "kept": [
+          "g\u00f6nen"
+        ]
+      },
+      {
+        "original": "the G\u00f6nen Civil Court",
+        "released": "G\u00f6nen Local Court",
+        "kept": [
+          "g\u00f6nen"
+        ]
+      }
+    ],
+    "LOC": [
+      {
+        "original": "the Pa\u015fa\u00e7iftlik",
+        "released": "Pa\u015fa\u00e7iftlik village",
+        "kept": [
+          "pa\u015fa\u00e7iftlik"
+        ]
+      },
+      {
+        "original": "the Federal Republic of Germany",
+        "released": "Federal Republic of Germany",
+        "kept": [
+          "federal"
+        ]
+      },
+      {
+        "original": "HMP Lowdham Grange, Nottingham",
+        "released": "Nottingham",
+        "kept": [
+          "nottingham"
+        ]
+      }
+    ],
+    "DATETIME": [
+      {
+        "original": "in June 2009",
+        "released": "in the summer of 2009",
+        "kept": [
+          "2009"
+        ]
+      },
+      {
+        "original": "On 13 May 2009",
+        "released": "In the year 2009",
+        "kept": [
+          "2009"
+        ]
+      },
+      {
+        "original": "On 1 September 2009",
+        "released": "During the early months of 2009",
+        "kept": [
+          "2009"
+        ]
+      }
+    ],
+    "OCCUPATION": [
+      {
+        "original": "a lawyer practising in Ankara",
+        "released": "a legal professional working in Ankara",
+        "kept": [
+          "ankara"
+        ]
+      },
+      {
+        "original": "a lawyer practising in Berlin",
+        "released": "a legal professional working in Berlin",
+        "kept": [
+          "berlin"
+        ]
+      },
+      {
+        "original": "a lawyer practising in Lochau",
+        "released": "a legal professional working in Lochau",
+        "kept": [
+          "lochau"
+        ]
+      }
+    ],
+    "HEALTH": [
+      {
+        "original": "the Lower Austrian Health Insurance Board",
+        "released": "Lower Austrian Health Insurance Agency",
+        "kept": [
+          "austrian",
+          "health",
+          "insurance",
+          "lower"
+        ]
+      },
+      {
+        "original": "the Lower Austrian Health Insurance Board",
+        "released": "Public Health Insurance Organization",
+        "kept": [
+          "health",
+          "insurance"
+        ]
+      },
+      {
+        "original": "the Lower Austrian Health Insurance Board",
+        "released": "Austrian Health Insurance Authority",
+        "kept": [
+          "austrian",
+          "health",
+          "insurance"
+        ]
+      }
+    ],
+    "NATIONALITY": [
+      {
+        "original": "the King of Spain",
+        "released": "the head of state of Spain",
+        "kept": [
+          "spain"
+        ]
+      },
+      {
+        "original": "the King of Spain",
+        "released": "the monarch of Spain",
+        "kept": [
+          "spain"
+        ]
+      },
+      {
+        "original": "the King of Spain",
+        "released": "the monarch of Spain",
+        "kept": [
+          "spain"
+        ]
+      }
+    ],
+    "POLITICS": [
+      {
+        "original": "the Self\u2011defence party",
+        "released": "Self\u2011defence party",
+        "kept": [
+          "self\u2011defence"
+        ]
+      },
+      {
+        "original": "Nearly 500 demonstrators took part in the demonstration",
+        "released": "Nearly 500 people participated in the protest",
+        "kept": [
+          "500",
+          "nearly"
+        ]
+      },
+      {
+        "original": "the Austrian Liberal Party (FP\u00d6)",
+        "released": "Austrian political party",
+        "kept": [
+          "austrian"
+        ]
+      }
+    ]
+  }
+}

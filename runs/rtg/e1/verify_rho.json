@@ -1,0 +1,491 @@
+{
+ "dirs": [
+  "r1-build",
+  "r1-pool"
+ ],
+ "omega": 0,
+ "alpha": 0.05,
+ "test": "one-sided binomial per (node, value) pair, Bonferroni over the pairs of a family",
+ "rows": [
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "DATETIME",
+   "render": "r1-build",
+   "entities": 6781,
+   "pairs": 4103,
+   "share_above": 43,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "DATETIME",
+   "render": "r1-pool",
+   "entities": 9747,
+   "pairs": 3089,
+   "share_above": 86,
+   "significant": 7
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "LOC",
+   "render": "r1-build",
+   "entities": 887,
+   "pairs": 404,
+   "share_above": 7,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "LOC",
+   "render": "r1-pool",
+   "entities": 1455,
+   "pairs": 281,
+   "share_above": 11,
+   "significant": 6
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "HEALTH",
+   "render": "r1-build",
+   "entities": 284,
+   "pairs": 89,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "HEALTH",
+   "render": "r1-pool",
+   "entities": 604,
+   "pairs": 92,
+   "share_above": 3,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "POLITICS",
+   "render": "r1-build",
+   "entities": 98,
+   "pairs": 54,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2,
+   "family": "POLITICS",
+   "render": "r1-pool",
+   "entities": 136,
+   "pairs": 25,
+   "share_above": 1,
+   "significant": 1
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2713375796178344,
+   "family": "NATIONALITY",
+   "render": "r1-build",
+   "entities": 365,
+   "pairs": 44,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.2713375796178344,
+   "family": "NATIONALITY",
+   "render": "r1-pool",
+   "entities": 826,
+   "pairs": 29,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.4083388484447386,
+   "family": "OCCUPATION",
+   "render": "r1-build",
+   "entities": 710,
+   "pairs": 32,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.4083388484447386,
+   "family": "OCCUPATION",
+   "render": "r1-pool",
+   "entities": 1644,
+   "pairs": 37,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.22494816862474085,
+   "family": "ORG",
+   "render": "r1-build",
+   "entities": 1387,
+   "pairs": 23,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.22494816862474085,
+   "family": "ORG",
+   "render": "r1-pool",
+   "entities": 3400,
+   "pairs": 25,
+   "share_above": 2,
+   "significant": 1
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.4857142857142857,
+   "family": "ETHNIC",
+   "render": "r1-build",
+   "entities": 11,
+   "pairs": 5,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.2,
+   "rho_used": 0.4857142857142857,
+   "family": "ETHNIC",
+   "render": "r1-pool",
+   "entities": 17,
+   "pairs": 6,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "DATETIME",
+   "render": "r1-build",
+   "entities": 6781,
+   "pairs": 4077,
+   "share_above": 5,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "DATETIME",
+   "render": "r1-pool",
+   "entities": 9747,
+   "pairs": 3066,
+   "share_above": 24,
+   "significant": 9
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "LOC",
+   "render": "r1-build",
+   "entities": 887,
+   "pairs": 397,
+   "share_above": 5,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "LOC",
+   "render": "r1-pool",
+   "entities": 1455,
+   "pairs": 270,
+   "share_above": 10,
+   "significant": 2
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "HEALTH",
+   "render": "r1-build",
+   "entities": 284,
+   "pairs": 98,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "HEALTH",
+   "render": "r1-pool",
+   "entities": 604,
+   "pairs": 99,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "POLITICS",
+   "render": "r1-build",
+   "entities": 98,
+   "pairs": 56,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "POLITICS",
+   "render": "r1-pool",
+   "entities": 136,
+   "pairs": 27,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "NATIONALITY",
+   "render": "r1-build",
+   "entities": 365,
+   "pairs": 56,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "NATIONALITY",
+   "render": "r1-pool",
+   "entities": 826,
+   "pairs": 45,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "OCCUPATION",
+   "render": "r1-build",
+   "entities": 710,
+   "pairs": 39,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "OCCUPATION",
+   "render": "r1-pool",
+   "entities": 1644,
+   "pairs": 41,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "ORG",
+   "render": "r1-build",
+   "entities": 1387,
+   "pairs": 29,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "ORG",
+   "render": "r1-pool",
+   "entities": 3400,
+   "pairs": 32,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "ETHNIC",
+   "render": "r1-build",
+   "entities": 11,
+   "pairs": 5,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.5,
+   "rho_used": 0.5,
+   "family": "ETHNIC",
+   "render": "r1-pool",
+   "entities": 17,
+   "pairs": 6,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "DATETIME",
+   "render": "r1-build",
+   "entities": 6781,
+   "pairs": 4068,
+   "share_above": 12,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "DATETIME",
+   "render": "r1-pool",
+   "entities": 9747,
+   "pairs": 3053,
+   "share_above": 38,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "LOC",
+   "render": "r1-build",
+   "entities": 887,
+   "pairs": 395,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "LOC",
+   "render": "r1-pool",
+   "entities": 1455,
+   "pairs": 270,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "HEALTH",
+   "render": "r1-build",
+   "entities": 284,
+   "pairs": 98,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "HEALTH",
+   "render": "r1-pool",
+   "entities": 604,
+   "pairs": 98,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "POLITICS",
+   "render": "r1-build",
+   "entities": 98,
+   "pairs": 57,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "POLITICS",
+   "render": "r1-pool",
+   "entities": 136,
+   "pairs": 28,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "NATIONALITY",
+   "render": "r1-build",
+   "entities": 365,
+   "pairs": 57,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "NATIONALITY",
+   "render": "r1-pool",
+   "entities": 826,
+   "pairs": 46,
+   "share_above": 3,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "OCCUPATION",
+   "render": "r1-build",
+   "entities": 710,
+   "pairs": 40,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "OCCUPATION",
+   "render": "r1-pool",
+   "entities": 1644,
+   "pairs": 42,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "ORG",
+   "render": "r1-build",
+   "entities": 1387,
+   "pairs": 30,
+   "share_above": 1,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "ORG",
+   "render": "r1-pool",
+   "entities": 3400,
+   "pairs": 32,
+   "share_above": 2,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "ETHNIC",
+   "render": "r1-build",
+   "entities": 11,
+   "pairs": 6,
+   "share_above": 0,
+   "significant": 0
+  },
+  {
+   "rho": 0.8,
+   "rho_used": 0.8,
+   "family": "ETHNIC",
+   "render": "r1-pool",
+   "entities": 17,
+   "pairs": 6,
+   "share_above": 0,
+   "significant": 0
+  }
+ ]
+}

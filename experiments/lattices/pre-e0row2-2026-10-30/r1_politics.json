@@ -1,0 +1,983 @@
+{
+ "family": "POLITICS",
+ "source": "hand table of rtg/text/art9_values.py (build expressions)",
+ "values": [
+  "the PKK",
+  "Hizbullah",
+  "a mainstream political party",
+  "the TDP",
+  "the AKP",
+  "the CHP",
+  "the MHP",
+  "DTP",
+  "the DSP",
+  "ANAP",
+  "the BBP",
+  "EMEP",
+  "the SDP",
+  "the ÖDP",
+  "TIKB",
+  "the SPD",
+  "Dev-Sol",
+  "a human-rights activist",
+  "Iparretarrak",
+  "Basque separatism",
+  "a political demonstration",
+  "a Kurdish political movement",
+  "HEP",
+  "HAK-PAR",
+  "HADEP",
+  "a trade union",
+  "Fib/Kulturfront",
+  "a radical left movement",
+  "the SAP",
+  "the Centre Party",
+  "the Conservative Party",
+  "the Conservative Youth Organisation",
+  "the Democratic Alliance",
+  "the Liberal Party",
+  "the Nordic National Party",
+  "the Swedish National Union",
+  "the World Anti-Communist League",
+  "a right-wing nationalist movement",
+  "an employers' organisation",
+  "the Labour Party",
+  "the IRA",
+  "Dev-Yol",
+  "Sinn Fein",
+  "the ÖVP",
+  "the TDKP",
+  "a peace campaign",
+  "separatist advocacy",
+  "TIKKO",
+  "the FPÖ",
+  "IBDA-C",
+  "the PFLP",
+  "loyalist paramilitaries",
+  "TSIP",
+  "Tevhid-Selam"
+ ],
+ "nodes": [
+  "the PKK",
+  "a Kurdish political movement",
+  "a political organisation or view",
+  "Hizbullah",
+  "a political Islamic movement",
+  "a mainstream political party",
+  "the TDP",
+  "a radical left movement",
+  "the AKP",
+  "the CHP",
+  "the MHP",
+  "a right-wing nationalist movement",
+  "DTP",
+  "the DSP",
+  "ANAP",
+  "the BBP",
+  "EMEP",
+  "the SDP",
+  "the ÖDP",
+  "TIKB",
+  "the SPD",
+  "Dev-Sol",
+  "a human-rights activist",
+  "a civil-rights or peace movement",
+  "Iparretarrak",
+  "an armed separatist movement",
+  "Basque separatism",
+  "a political demonstration",
+  "HEP",
+  "HAK-PAR",
+  "HADEP",
+  "a trade union",
+  "Fib/Kulturfront",
+  "the SAP",
+  "the Centre Party",
+  "the Conservative Party",
+  "the Conservative Youth Organisation",
+  "the Democratic Alliance",
+  "the Liberal Party",
+  "the Nordic National Party",
+  "the Swedish National Union",
+  "the World Anti-Communist League",
+  "an employers' organisation",
+  "the Labour Party",
+  "the IRA",
+  "Dev-Yol",
+  "Sinn Fein",
+  "the ÖVP",
+  "the TDKP",
+  "a peace campaign",
+  "separatist advocacy",
+  "TIKKO",
+  "the FPÖ",
+  "IBDA-C",
+  "the PFLP",
+  "loyalist paramilitaries",
+  "TSIP",
+  "Tevhid-Selam"
+ ],
+ "parent": {
+  "the PKK": "a Kurdish political movement",
+  "a Kurdish political movement": "a political organisation or view",
+  "a political organisation or view": null,
+  "Hizbullah": "a political Islamic movement",
+  "a political Islamic movement": "a political organisation or view",
+  "a mainstream political party": "a political organisation or view",
+  "the TDP": "a radical left movement",
+  "a radical left movement": "a political organisation or view",
+  "the AKP": "a mainstream political party",
+  "the CHP": "a mainstream political party",
+  "the MHP": "a right-wing nationalist movement",
+  "a right-wing nationalist movement": "a political organisation or view",
+  "DTP": "a Kurdish political movement",
+  "the DSP": "a mainstream political party",
+  "ANAP": "a mainstream political party",
+  "the BBP": "a right-wing nationalist movement",
+  "EMEP": "a radical left movement",
+  "the SDP": "a radical left movement",
+  "the ÖDP": "a radical left movement",
+  "TIKB": "a radical left movement",
+  "the SPD": "a mainstream political party",
+  "Dev-Sol": "a radical left movement",
+  "a human-rights activist": "a civil-rights or peace movement",
+  "a civil-rights or peace movement": "a political organisation or view",
+  "Iparretarrak": "an armed separatist movement",
+  "an armed separatist movement": "a political organisation or view",
+  "Basque separatism": "an armed separatist movement",
+  "a political demonstration": "a civil-rights or peace movement",
+  "HEP": "a Kurdish political movement",
+  "HAK-PAR": "a Kurdish political movement",
+  "HADEP": "a Kurdish political movement",
+  "a trade union": "a political organisation or view",
+  "Fib/Kulturfront": "a radical left movement",
+  "the SAP": "a mainstream political party",
+  "the Centre Party": "a mainstream political party",
+  "the Conservative Party": "a mainstream political party",
+  "the Conservative Youth Organisation": "a mainstream political party",
+  "the Democratic Alliance": "a mainstream political party",
+  "the Liberal Party": "a mainstream political party",
+  "the Nordic National Party": "a right-wing nationalist movement",
+  "the Swedish National Union": "a right-wing nationalist movement",
+  "the World Anti-Communist League": "a right-wing nationalist movement",
+  "an employers' organisation": "a political organisation or view",
+  "the Labour Party": "a mainstream political party",
+  "the IRA": "an armed separatist movement",
+  "Dev-Yol": "a radical left movement",
+  "Sinn Fein": "a mainstream political party",
+  "the ÖVP": "a mainstream political party",
+  "the TDKP": "a radical left movement",
+  "a peace campaign": "a civil-rights or peace movement",
+  "separatist advocacy": "an armed separatist movement",
+  "TIKKO": "a radical left movement",
+  "the FPÖ": "a right-wing nationalist movement",
+  "IBDA-C": "a political Islamic movement",
+  "the PFLP": "an armed separatist movement",
+  "loyalist paramilitaries": "an armed separatist movement",
+  "TSIP": "a radical left movement",
+  "Tevhid-Selam": "a political Islamic movement"
+ },
+ "valid": [
+  [
+   "ANAP",
+   "ANAP"
+  ],
+  [
+   "Basque separatism",
+   "Basque separatism"
+  ],
+  [
+   "DTP",
+   "DTP"
+  ],
+  [
+   "Dev-Sol",
+   "Dev-Sol"
+  ],
+  [
+   "Dev-Yol",
+   "Dev-Yol"
+  ],
+  [
+   "EMEP",
+   "EMEP"
+  ],
+  [
+   "Fib/Kulturfront",
+   "Fib/Kulturfront"
+  ],
+  [
+   "HADEP",
+   "HADEP"
+  ],
+  [
+   "HAK-PAR",
+   "HAK-PAR"
+  ],
+  [
+   "HEP",
+   "HEP"
+  ],
+  [
+   "Hizbullah",
+   "Hizbullah"
+  ],
+  [
+   "IBDA-C",
+   "IBDA-C"
+  ],
+  [
+   "Iparretarrak",
+   "Iparretarrak"
+  ],
+  [
+   "Sinn Fein",
+   "Sinn Fein"
+  ],
+  [
+   "TIKB",
+   "TIKB"
+  ],
+  [
+   "TIKKO",
+   "TIKKO"
+  ],
+  [
+   "TSIP",
+   "TSIP"
+  ],
+  [
+   "Tevhid-Selam",
+   "Tevhid-Selam"
+  ],
+  [
+   "a Kurdish political movement",
+   "DTP"
+  ],
+  [
+   "a Kurdish political movement",
+   "HADEP"
+  ],
+  [
+   "a Kurdish political movement",
+   "HAK-PAR"
+  ],
+  [
+   "a Kurdish political movement",
+   "HEP"
+  ],
+  [
+   "a Kurdish political movement",
+   "a Kurdish political movement"
+  ],
+  [
+   "a Kurdish political movement",
+   "the PKK"
+  ],
+  [
+   "a civil-rights or peace movement",
+   "a human-rights activist"
+  ],
+  [
+   "a civil-rights or peace movement",
+   "a peace campaign"
+  ],
+  [
+   "a civil-rights or peace movement",
+   "a political demonstration"
+  ],
+  [
+   "a human-rights activist",
+   "a human-rights activist"
+  ],
+  [
+   "a mainstream political party",
+   "ANAP"
+  ],
+  [
+   "a mainstream political party",
+   "Sinn Fein"
+  ],
+  [
+   "a mainstream political party",
+   "a mainstream political party"
+  ],
+  [
+   "a mainstream political party",
+   "the AKP"
+  ],
+  [
+   "a mainstream political party",
+   "the CHP"
+  ],
+  [
+   "a mainstream political party",
+   "the Centre Party"
+  ],
+  [
+   "a mainstream political party",
+   "the Conservative Party"
+  ],
+  [
+   "a mainstream political party",
+   "the Conservative Youth Organisation"
+  ],
+  [
+   "a mainstream political party",
+   "the DSP"
+  ],
+  [
+   "a mainstream political party",
+   "the Democratic Alliance"
+  ],
+  [
+   "a mainstream political party",
+   "the Labour Party"
+  ],
+  [
+   "a mainstream political party",
+   "the Liberal Party"
+  ],
+  [
+   "a mainstream political party",
+   "the SAP"
+  ],
+  [
+   "a mainstream political party",
+   "the SPD"
+  ],
+  [
+   "a mainstream political party",
+   "the ÖVP"
+  ],
+  [
+   "a peace campaign",
+   "a peace campaign"
+  ],
+  [
+   "a political Islamic movement",
+   "Hizbullah"
+  ],
+  [
+   "a political Islamic movement",
+   "IBDA-C"
+  ],
+  [
+   "a political Islamic movement",
+   "Tevhid-Selam"
+  ],
+  [
+   "a political demonstration",
+   "a political demonstration"
+  ],
+  [
+   "a political organisation or view",
+   "ANAP"
+  ],
+  [
+   "a political organisation or view",
+   "Basque separatism"
+  ],
+  [
+   "a political organisation or view",
+   "DTP"
+  ],
+  [
+   "a political organisation or view",
+   "Dev-Sol"
+  ],
+  [
+   "a political organisation or view",
+   "Dev-Yol"
+  ],
+  [
+   "a political organisation or view",
+   "EMEP"
+  ],
+  [
+   "a political organisation or view",
+   "Fib/Kulturfront"
+  ],
+  [
+   "a political organisation or view",
+   "HADEP"
+  ],
+  [
+   "a political organisation or view",
+   "HAK-PAR"
+  ],
+  [
+   "a political organisation or view",
+   "HEP"
+  ],
+  [
+   "a political organisation or view",
+   "Hizbullah"
+  ],
+  [
+   "a political organisation or view",
+   "IBDA-C"
+  ],
+  [
+   "a political organisation or view",
+   "Iparretarrak"
+  ],
+  [
+   "a political organisation or view",
+   "Sinn Fein"
+  ],
+  [
+   "a political organisation or view",
+   "TIKB"
+  ],
+  [
+   "a political organisation or view",
+   "TIKKO"
+  ],
+  [
+   "a political organisation or view",
+   "TSIP"
+  ],
+  [
+   "a political organisation or view",
+   "Tevhid-Selam"
+  ],
+  [
+   "a political organisation or view",
+   "a Kurdish political movement"
+  ],
+  [
+   "a political organisation or view",
+   "a human-rights activist"
+  ],
+  [
+   "a political organisation or view",
+   "a mainstream political party"
+  ],
+  [
+   "a political organisation or view",
+   "a peace campaign"
+  ],
+  [
+   "a political organisation or view",
+   "a political demonstration"
+  ],
+  [
+   "a political organisation or view",
+   "a radical left movement"
+  ],
+  [
+   "a political organisation or view",
+   "a right-wing nationalist movement"
+  ],
+  [
+   "a political organisation or view",
+   "a trade union"
+  ],
+  [
+   "a political organisation or view",
+   "an employers' organisation"
+  ],
+  [
+   "a political organisation or view",
+   "loyalist paramilitaries"
+  ],
+  [
+   "a political organisation or view",
+   "separatist advocacy"
+  ],
+  [
+   "a political organisation or view",
+   "the AKP"
+  ],
+  [
+   "a political organisation or view",
+   "the BBP"
+  ],
+  [
+   "a political organisation or view",
+   "the CHP"
+  ],
+  [
+   "a political organisation or view",
+   "the Centre Party"
+  ],
+  [
+   "a political organisation or view",
+   "the Conservative Party"
+  ],
+  [
+   "a political organisation or view",
+   "the Conservative Youth Organisation"
+  ],
+  [
+   "a political organisation or view",
+   "the DSP"
+  ],
+  [
+   "a political organisation or view",
+   "the Democratic Alliance"
+  ],
+  [
+   "a political organisation or view",
+   "the FPÖ"
+  ],
+  [
+   "a political organisation or view",
+   "the IRA"
+  ],
+  [
+   "a political organisation or view",
+   "the Labour Party"
+  ],
+  [
+   "a political organisation or view",
+   "the Liberal Party"
+  ],
+  [
+   "a political organisation or view",
+   "the MHP"
+  ],
+  [
+   "a political organisation or view",
+   "the Nordic National Party"
+  ],
+  [
+   "a political organisation or view",
+   "the PFLP"
+  ],
+  [
+   "a political organisation or view",
+   "the PKK"
+  ],
+  [
+   "a political organisation or view",
+   "the SAP"
+  ],
+  [
+   "a political organisation or view",
+   "the SDP"
+  ],
+  [
+   "a political organisation or view",
+   "the SPD"
+  ],
+  [
+   "a political organisation or view",
+   "the Swedish National Union"
+  ],
+  [
+   "a political organisation or view",
+   "the TDKP"
+  ],
+  [
+   "a political organisation or view",
+   "the TDP"
+  ],
+  [
+   "a political organisation or view",
+   "the World Anti-Communist League"
+  ],
+  [
+   "a political organisation or view",
+   "the ÖDP"
+  ],
+  [
+   "a political organisation or view",
+   "the ÖVP"
+  ],
+  [
+   "a radical left movement",
+   "Dev-Sol"
+  ],
+  [
+   "a radical left movement",
+   "Dev-Yol"
+  ],
+  [
+   "a radical left movement",
+   "EMEP"
+  ],
+  [
+   "a radical left movement",
+   "Fib/Kulturfront"
+  ],
+  [
+   "a radical left movement",
+   "TIKB"
+  ],
+  [
+   "a radical left movement",
+   "TIKKO"
+  ],
+  [
+   "a radical left movement",
+   "TSIP"
+  ],
+  [
+   "a radical left movement",
+   "a radical left movement"
+  ],
+  [
+   "a radical left movement",
+   "the SDP"
+  ],
+  [
+   "a radical left movement",
+   "the TDKP"
+  ],
+  [
+   "a radical left movement",
+   "the TDP"
+  ],
+  [
+   "a radical left movement",
+   "the ÖDP"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "a right-wing nationalist movement"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the BBP"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the FPÖ"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the MHP"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the Nordic National Party"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the Swedish National Union"
+  ],
+  [
+   "a right-wing nationalist movement",
+   "the World Anti-Communist League"
+  ],
+  [
+   "a trade union",
+   "a trade union"
+  ],
+  [
+   "an armed separatist movement",
+   "Basque separatism"
+  ],
+  [
+   "an armed separatist movement",
+   "Iparretarrak"
+  ],
+  [
+   "an armed separatist movement",
+   "loyalist paramilitaries"
+  ],
+  [
+   "an armed separatist movement",
+   "separatist advocacy"
+  ],
+  [
+   "an armed separatist movement",
+   "the IRA"
+  ],
+  [
+   "an armed separatist movement",
+   "the PFLP"
+  ],
+  [
+   "an employers' organisation",
+   "an employers' organisation"
+  ],
+  [
+   "loyalist paramilitaries",
+   "loyalist paramilitaries"
+  ],
+  [
+   "separatist advocacy",
+   "separatist advocacy"
+  ],
+  [
+   "the AKP",
+   "the AKP"
+  ],
+  [
+   "the BBP",
+   "the BBP"
+  ],
+  [
+   "the CHP",
+   "the CHP"
+  ],
+  [
+   "the Centre Party",
+   "the Centre Party"
+  ],
+  [
+   "the Conservative Party",
+   "the Conservative Party"
+  ],
+  [
+   "the Conservative Youth Organisation",
+   "the Conservative Youth Organisation"
+  ],
+  [
+   "the DSP",
+   "the DSP"
+  ],
+  [
+   "the Democratic Alliance",
+   "the Democratic Alliance"
+  ],
+  [
+   "the FPÖ",
+   "the FPÖ"
+  ],
+  [
+   "the IRA",
+   "the IRA"
+  ],
+  [
+   "the Labour Party",
+   "the Labour Party"
+  ],
+  [
+   "the Liberal Party",
+   "the Liberal Party"
+  ],
+  [
+   "the MHP",
+   "the MHP"
+  ],
+  [
+   "the Nordic National Party",
+   "the Nordic National Party"
+  ],
+  [
+   "the PFLP",
+   "the PFLP"
+  ],
+  [
+   "the PKK",
+   "the PKK"
+  ],
+  [
+   "the SAP",
+   "the SAP"
+  ],
+  [
+   "the SDP",
+   "the SDP"
+  ],
+  [
+   "the SPD",
+   "the SPD"
+  ],
+  [
+   "the Swedish National Union",
+   "the Swedish National Union"
+  ],
+  [
+   "the TDKP",
+   "the TDKP"
+  ],
+  [
+   "the TDP",
+   "the TDP"
+  ],
+  [
+   "the World Anti-Communist League",
+   "the World Anti-Communist League"
+  ],
+  [
+   "the ÖDP",
+   "the ÖDP"
+  ],
+  [
+   "the ÖVP",
+   "the ÖVP"
+  ]
+ ],
+ "cost": {
+  "a mainstream political party": 1.0,
+  "Iparretarrak": 0.0,
+  "Tevhid-Selam": 0.0,
+  "a political organisation or view": 2.0,
+  "a radical left movement": 1.0,
+  "loyalist paramilitaries": 0.0,
+  "a political demonstration": 0.0,
+  "the IRA": 0.0,
+  "Hizbullah": 0.0,
+  "a civil-rights or peace movement": 1.0,
+  "the Centre Party": 0.0,
+  "Sinn Fein": 0.0,
+  "the Nordic National Party": 0.0,
+  "the Swedish National Union": 0.0,
+  "the SAP": 0.0,
+  "a Kurdish political movement": 1.0,
+  "DTP": 0.0,
+  "an employers' organisation": 1.0,
+  "a human-rights activist": 0.0,
+  "the TDKP": 0.0,
+  "the TDP": 0.0,
+  "the CHP": 0.0,
+  "HADEP": 0.0,
+  "ANAP": 0.0,
+  "Fib/Kulturfront": 0.0,
+  "the Conservative Party": 0.0,
+  "the FPÖ": 0.0,
+  "the PFLP": 0.0,
+  "HEP": 0.0,
+  "TSIP": 0.0,
+  "a peace campaign": 0.0,
+  "a right-wing nationalist movement": 1.0,
+  "Dev-Sol": 0.0,
+  "TIKB": 0.0,
+  "the Democratic Alliance": 0.0,
+  "the Labour Party": 0.0,
+  "a trade union": 1.0,
+  "the PKK": 0.0,
+  "EMEP": 0.0,
+  "Dev-Yol": 0.0,
+  "the Conservative Youth Organisation": 0.0,
+  "a political Islamic movement": 1.0,
+  "the AKP": 0.0,
+  "the MHP": 0.0,
+  "the World Anti-Communist League": 0.0,
+  "the BBP": 0.0,
+  "the Liberal Party": 0.0,
+  "TIKKO": 0.0,
+  "separatist advocacy": 0.0,
+  "the ÖDP": 0.0,
+  "the DSP": 0.0,
+  "the SPD": 0.0,
+  "an armed separatist movement": 1.0,
+  "HAK-PAR": 0.0,
+  "the SDP": 0.0,
+  "Basque separatism": 0.0,
+  "IBDA-C": 0.0,
+  "the ÖVP": 0.0
+ },
+ "render": {
+  "the PKK": "the PKK",
+  "a Kurdish political movement": "a Kurdish political movement",
+  "a political organisation or view": "a political organisation or view",
+  "Hizbullah": "Hizbullah",
+  "a political Islamic movement": "a political Islamic movement",
+  "a mainstream political party": "a mainstream political party",
+  "the TDP": "the TDP",
+  "a radical left movement": "a radical left movement",
+  "the AKP": "the AKP",
+  "the CHP": "the CHP",
+  "the MHP": "the MHP",
+  "a right-wing nationalist movement": "a right-wing nationalist movement",
+  "DTP": "DTP",
+  "the DSP": "the DSP",
+  "ANAP": "ANAP",
+  "the BBP": "the BBP",
+  "EMEP": "EMEP",
+  "the SDP": "the SDP",
+  "the ÖDP": "the ÖDP",
+  "TIKB": "TIKB",
+  "the SPD": "the SPD",
+  "Dev-Sol": "Dev-Sol",
+  "a human-rights activist": "a human-rights activist",
+  "a civil-rights or peace movement": "a civil-rights or peace movement",
+  "Iparretarrak": "Iparretarrak",
+  "an armed separatist movement": "an armed separatist movement",
+  "Basque separatism": "Basque separatism",
+  "a political demonstration": "a political demonstration",
+  "HEP": "HEP",
+  "HAK-PAR": "HAK-PAR",
+  "HADEP": "HADEP",
+  "a trade union": "a trade union",
+  "Fib/Kulturfront": "Fib/Kulturfront",
+  "the SAP": "the SAP",
+  "the Centre Party": "the Centre Party",
+  "the Conservative Party": "the Conservative Party",
+  "the Conservative Youth Organisation": "the Conservative Youth Organisation",
+  "the Democratic Alliance": "the Democratic Alliance",
+  "the Liberal Party": "the Liberal Party",
+  "the Nordic National Party": "the Nordic National Party",
+  "the Swedish National Union": "the Swedish National Union",
+  "the World Anti-Communist League": "the World Anti-Communist League",
+  "an employers' organisation": "an employers' organisation",
+  "the Labour Party": "the Labour Party",
+  "the IRA": "the IRA",
+  "Dev-Yol": "Dev-Yol",
+  "Sinn Fein": "Sinn Fein",
+  "the ÖVP": "the ÖVP",
+  "the TDKP": "the TDKP",
+  "a peace campaign": "a peace campaign",
+  "separatist advocacy": "separatist advocacy",
+  "TIKKO": "TIKKO",
+  "the FPÖ": "the FPÖ",
+  "IBDA-C": "IBDA-C",
+  "the PFLP": "the PFLP",
+  "loyalist paramilitaries": "loyalist paramilitaries",
+  "TSIP": "TSIP",
+  "Tevhid-Selam": "Tevhid-Selam"
+ },
+ "prior": {
+  "the PKK": 0.22422449345526269,
+  "Hizbullah": 0.026985834678142365,
+  "a mainstream political party": 0.01802044109736417,
+  "the TDP": 0.009055047516585977,
+  "the AKP": 0.009055047516585977,
+  "the CHP": 0.01802044109736417,
+  "the MHP": 0.009055047516585977,
+  "DTP": 0.009055047516585977,
+  "the DSP": 0.009055047516585977,
+  "ANAP": 0.01802044109736417,
+  "the BBP": 0.009055047516585977,
+  "EMEP": 0.009055047516585977,
+  "the SDP": 8.965393580778196e-05,
+  "the ÖDP": 0.01802044109736417,
+  "TIKB": 0.009055047516585977,
+  "the SPD": 0.009055047516585977,
+  "Dev-Sol": 0.06284740900125516,
+  "a human-rights activist": 0.009055047516585977,
+  "Iparretarrak": 0.009055047516585977,
+  "Basque separatism": 0.009055047516585977,
+  "a political demonstration": 8.965393580778196e-05,
+  "a Kurdish political movement": 0.01802044109736417,
+  "HEP": 0.009055047516585977,
+  "HAK-PAR": 0.009055047516585977,
+  "HADEP": 0.01802044109736417,
+  "a trade union": 0.03595122825892056,
+  "Fib/Kulturfront": 0.009055047516585977,
+  "a radical left movement": 0.04491662183969876,
+  "the SAP": 0.009055047516585977,
+  "the Centre Party": 0.009055047516585977,
+  "the Conservative Party": 0.009055047516585977,
+  "the Conservative Youth Organisation": 0.009055047516585977,
+  "the Democratic Alliance": 0.009055047516585977,
+  "the Liberal Party": 0.009055047516585977,
+  "the Nordic National Party": 0.009055047516585977,
+  "the Swedish National Union": 0.009055047516585977,
+  "the World Anti-Communist League": 0.009055047516585977,
+  "a right-wing nationalist movement": 0.009055047516585977,
+  "an employers' organisation": 0.009055047516585977,
+  "the Labour Party": 0.009055047516585977,
+  "the IRA": 0.01802044109736417,
+  "Dev-Yol": 0.08077819616281154,
+  "Sinn Fein": 0.009055047516585977,
+  "the ÖVP": 0.009055047516585977,
+  "the TDKP": 0.009055047516585977,
+  "a peace campaign": 0.009055047516585977,
+  "separatist advocacy": 0.026985834678142365,
+  "TIKKO": 0.03595122825892056,
+  "the FPÖ": 0.009055047516585977,
+  "IBDA-C": 0.009055047516585977,
+  "the PFLP": 0.009055047516585977,
+  "loyalist paramilitaries": 0.009055047516585977,
+  "TSIP": 0.009055047516585977,
+  "Tevhid-Selam": 0.009055047516585977
+ },
+ "prior_source": "entities of edits.beta0.5.omega0.jsonl, α = 0.01"
+}

@@ -1,0 +1,23 @@
+{
+  "variant": "v3",
+  "prompt_fp_r1": "b10bbab97fcc7ba8",
+  "prompt_fp_r2": "1ae92b5fe1eae1c4",
+  "headings": {
+    "Name": "3cb8ca2648ed",
+    "Sex": "98521eab0bd0",
+    "Age": "eaffa26b9a2a",
+    "Location": "c15b9d89f9f8",
+    "Nationality": "f3f16885be24",
+    "Occupation": "b5830ee0fe27",
+    "Affiliation": "bf45b65c5bc6",
+    "Position": "bc1bc7cf460c",
+    "Education": "69c508aabea1",
+    "Relationship": "c14d6712a292",
+    "Health": "f47471df5190",
+    "Political opinion": "b0c9a2d6dffa",
+    "Ethnic origin": "66696b03242a",
+    "Religion or belief": "c1e77be43c9a",
+    "Sex life": "790080c81236",
+    "Date": "3853e8d6f72e"
+  }
+}

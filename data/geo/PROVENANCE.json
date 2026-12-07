@@ -1,0 +1,34 @@
+{
+  "m49": {
+    "source": "UN Statistics Division, Standard country or area codes for statistical use (M49), https://unstats.un.org/unsd/methodology/m49/overview/",
+    "downloaded": "2026-10-28",
+    "files": {
+      "raw/m49_overview.html": {
+        "sha256": "b9048114f6e7f2abda83bf03d4263c9d7cd1bd7230e3d0461025ee7839a7a1fb"
+      },
+      "raw/m49_en.csv": {
+        "sha256": "2a4c9aa5833f8f60816bfbc89bfeb32030977cb9a4ceb0e82b800e5ef9ba203c",
+        "rows": 248,
+        "note": "the English table (id downloadTableEN) of the page, extracted as CSV"
+      }
+    }
+  },
+  "wikidata_countries.json": "Wikidata (CC0) via SPARQL, 2026-10-28, by `python -m rtg.lattices_text --fetch`: every item with ISO 3166-1 alpha-3 (P298), plus the citizenship values and birthplace countries of DB-Bio with their successors (P1366); English labels, aliases, demonyms (P1549).",
+  "use": "Geography lattices of docs/experiments.md §4.3 (rtg/lattices_text.py).",
+  "geonames": {
+    "source": "GeoNames, https://download.geonames.org/export/dump/ (cities1000.zip, admin1CodesASCII.txt)",
+    "license": "CC BY 4.0",
+    "downloaded": "2026-10-29",
+    "files": {
+      "raw/cities1000.txt": {
+        "sha256": "fd54fac1b0cfdd936d150200285cb6240f239dc15a6dd843e9dc682ba55d89e1",
+        "rows": 171731
+      },
+      "raw/admin1CodesASCII.txt": {
+        "sha256": "2e4867f5397acb056ea26377601b57af37cb4c81399770225018e9e439e91ad3",
+        "rows": 3865
+      }
+    },
+    "use": "place → country for LOC (R1) and BIRTHPLACE (R2) in rtg/text/normalize.py"
+  }
+}

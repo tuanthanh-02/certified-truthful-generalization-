@@ -1,0 +1,38 @@
+{
+ "row6": {
+  "r1-build": {
+   "a3plus": 0.009000000000000001,
+   "bayes": 0.0,
+   "CPA": 0.0,
+   "P": 0.0359,
+   "P_A0": 0.013999999999999999,
+   "S": 0.021,
+   "L": 0.006
+  },
+  "r1-pool": {
+   "a3plus": 0.0128,
+   "bayes": 0.0002,
+   "CPA": 0.0,
+   "P": 0.0393,
+   "P_A0": 0.0434,
+   "S": 0.031400000000000004,
+   "L": 0.014499999999999999
+  }
+ },
+ "row6_passes": true,
+ "row10": {
+  "r1-build": {
+   "documents": 167,
+   "beaten": 98,
+   "rate": 0.5868263473053892,
+   "threshold": 0.1,
+   "passes": false,
+   "metric": "value, per document, paired across A0/A1/A2 at lambda 6"
+  },
+  "r1-pool": null
+ },
+ "row10_passes": false,
+ "blocked": [
+  "10"
+ ]
+}

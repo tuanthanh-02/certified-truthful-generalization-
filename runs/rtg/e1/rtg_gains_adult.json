@@ -1,0 +1,786 @@
+[
+ {
+  "family": "education",
+  "room": 0.02,
+  "beta": 0.34036044403166604,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.3268984122772102,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 2.0,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": 0.0,
+   "bayes_vulnerability": 0.3268984122772102
+  },
+  "rtg": {
+   "cost": 1.8384309602812183,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.625,
+   "cost_p90": 2.0,
+   "suppressed": 0.625,
+   "mutual_information": 0.4294724795750728,
+   "bayes_vulnerability": 0.32689841227721017
+  },
+  "seconds": 0.01512765884399414
+ },
+ {
+  "family": "education",
+  "room": 0.05,
+  "beta": 0.3605534916633497,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.3268984122772102,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 2.0,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": 0.0,
+   "bayes_vulnerability": 0.3268984122772102
+  },
+  "rtg": {
+   "cost": 1.8384309602812183,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.625,
+   "cost_p90": 2.0,
+   "suppressed": 0.625,
+   "mutual_information": 0.4294724795750728,
+   "bayes_vulnerability": 0.32689841227721017
+  },
+  "seconds": 0.003626585006713867
+ },
+ {
+  "family": "education",
+  "room": 0.1,
+  "beta": 0.3942085710494892,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.38991902513649673,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 1.838375127150502,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.6875,
+   "cost_p90": 2.0,
+   "suppressed": 0.6875,
+   "mutual_information": 0.6381826344326864,
+   "bayes_vulnerability": 0.38249082305072757
+  },
+  "rtg": {
+   "cost": 1.6601162047412426,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.125,
+   "cost_p90": 2.0,
+   "suppressed": 0.125,
+   "mutual_information": 0.8506383625564504,
+   "bayes_vulnerability": 0.38991902513649673
+  },
+  "seconds": 0.008631706237792969
+ },
+ {
+  "family": "education",
+  "room": 0.2,
+  "beta": 0.46151872982176817,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.44803758145173517,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 1.7296227499889434,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.375,
+   "cost_p90": 2.0,
+   "suppressed": 0.375,
+   "mutual_information": 1.1048762195794422,
+   "bayes_vulnerability": 0.41829198177878024
+  },
+  "rtg": {
+   "cost": 1.5325941598041408,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.1875,
+   "cost_p90": 2.0,
+   "suppressed": 0.1875,
+   "mutual_information": 0.8421243433527537,
+   "bayes_vulnerability": 0.44803758145173517
+  },
+  "seconds": 0.007280588150024414
+ },
+ {
+  "family": "education",
+  "room": 0.35,
+  "beta": 0.5624839679801866,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.5594535270965789,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 1.5843173676529123,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.75,
+   "cost_p90": 2.0,
+   "suppressed": 0.75,
+   "mutual_information": 0.9793882055255968,
+   "bayes_vulnerability": 0.5457962938392817
+  },
+  "rtg": {
+   "cost": 1.3374594676342695,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.25,
+   "cost_p90": 2.0,
+   "suppressed": 0.25,
+   "mutual_information": 1.1299646156963454,
+   "bayes_vulnerability": 0.5182433328910707
+  },
+  "seconds": 0.010331153869628906
+ },
+ {
+  "family": "education",
+  "room": 0.5,
+  "beta": 0.663449206138605,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.6634205448099448,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 1.4927468931051262,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5625,
+   "cost_p90": 2.0,
+   "suppressed": 0.5625,
+   "mutual_information": 1.3079798443730537,
+   "bayes_vulnerability": 0.5815974525673345
+  },
+  "rtg": {
+   "cost": 1.169636330399658,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.0625,
+   "cost_p90": 1.3442666666666665,
+   "suppressed": 0.0625,
+   "mutual_information": 1.2464412760842374,
+   "bayes_vulnerability": 0.55569874989489
+  },
+  "seconds": 0.028408527374267578
+ },
+ {
+  "family": "education",
+  "room": 0.7,
+  "beta": 0.798069523683163,
+  "beta_min": 0.3268984122772102,
+  "posterior": 0.750368001624283,
+  "nvals": 16,
+  "nodes": 20,
+  "det": {
+   "cost": 1.0,
+   "worst_value_cost": 1.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 1.0,
+   "suppressed": 0.0,
+   "mutual_information": 1.09520311646639,
+   "bayes_vulnerability": 0.5557250895581797
+  },
+  "rtg": {
+   "cost": 1.0,
+   "worst_value_cost": 1.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 1.0,
+   "suppressed": 0.0,
+   "mutual_information": 1.09520311646639,
+   "bayes_vulnerability": 0.5557250895581797
+  },
+  "seconds": 0.006459712982177734
+ },
+ {
+  "family": "marital-status",
+  "room": 0.02,
+  "beta": 0.47628012914068374,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.4655919685109018,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 2.0,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": 0.0,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "rtg": {
+   "cost": 1.9897172236503857,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5714285714285714,
+   "cost_p90": 2.0,
+   "suppressed": 0.5714285714285714,
+   "mutual_information": 0.03238117173911466,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "seconds": 0.0023174285888671875
+ },
+ {
+  "family": "marital-status",
+  "room": 0.05,
+  "beta": 0.4923123700853567,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.4655919685109018,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 2.0,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": 0.0,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "rtg": {
+   "cost": 1.9897172236503857,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5714285714285714,
+   "cost_p90": 2.0,
+   "suppressed": 0.5714285714285714,
+   "mutual_information": 0.03238117173911466,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "seconds": 0.002312183380126953
+ },
+ {
+  "family": "marital-status",
+  "room": 0.1,
+  "beta": 0.5190327716598117,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.4655919685109018,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 2.0,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": 0.0,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "rtg": {
+   "cost": 1.9897172236503857,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5714285714285714,
+   "cost_p90": 2.0,
+   "suppressed": 0.5714285714285714,
+   "mutual_information": 0.03238117173911466,
+   "bayes_vulnerability": 0.4655919685109018
+  },
+  "seconds": 0.0023145675659179688
+ },
+ {
+  "family": "marital-status",
+  "room": 0.2,
+  "beta": 0.5724735748087214,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.5249255952380952,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 1.9405599044712754,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.7142857142857143,
+   "cost_p90": 2.0,
+   "suppressed": 0.7142857142857143,
+   "mutual_information": 0.3252182863518285,
+   "bayes_vulnerability": 0.496793596037327
+  },
+  "rtg": {
+   "cost": 1.8597842944630234,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.14285714285714285,
+   "cost_p90": 2.0,
+   "suppressed": 0.14285714285714285,
+   "mutual_information": 0.4583981049166018,
+   "bayes_vulnerability": 0.5191843241818197
+  },
+  "seconds": 0.0024428367614746094
+ },
+ {
+  "family": "marital-status",
+  "room": 0.35,
+  "beta": 0.6526347795320862,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.5249255952380952,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 1.9405599044712754,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.7142857142857143,
+   "cost_p90": 2.0,
+   "suppressed": 0.7142857142857143,
+   "mutual_information": 0.3252182863518285,
+   "bayes_vulnerability": 0.496793596037327
+  },
+  "rtg": {
+   "cost": 1.8597842944630234,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.14285714285714285,
+   "cost_p90": 2.0,
+   "suppressed": 0.14285714285714285,
+   "mutual_information": 0.4583981049166018,
+   "bayes_vulnerability": 0.5191843241818197
+  },
+  "seconds": 0.002377033233642578
+ },
+ {
+  "family": "marital-status",
+  "room": 0.5,
+  "beta": 0.7327959842554509,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.7008347245409016,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 1.8013135199681571,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5714285714285714,
+   "cost_p90": 2.0,
+   "suppressed": 0.5714285714285714,
+   "mutual_information": 0.7192932635969037,
+   "bayes_vulnerability": 0.6048383530140198
+  },
+  "rtg": {
+   "cost": 1.7581465168660009,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.14285714285714285,
+   "cost_p90": 2.0,
+   "suppressed": 0.14285714285714285,
+   "mutual_information": 0.800272094513614,
+   "bayes_vulnerability": 0.6048383530140198
+  },
+  "seconds": 0.0023696422576904297
+ },
+ {
+  "family": "marital-status",
+  "room": 0.7,
+  "beta": 0.8396775905532705,
+  "beta_min": 0.4655919685109018,
+  "posterior": 0.7008347245409016,
+  "nvals": 7,
+  "nodes": 11,
+  "det": {
+   "cost": 1.8013135199681571,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5714285714285714,
+   "cost_p90": 2.0,
+   "suppressed": 0.5714285714285714,
+   "mutual_information": 0.7192932635969037,
+   "bayes_vulnerability": 0.6048383530140198
+  },
+  "rtg": {
+   "cost": 1.7581465168660009,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.14285714285714285,
+   "cost_p90": 2.0,
+   "suppressed": 0.14285714285714285,
+   "mutual_information": 0.800272094513614,
+   "bayes_vulnerability": 0.6048383530140198
+  },
+  "seconds": 0.002356290817260742
+ },
+ {
+  "family": "native-country",
+  "room": 0.02,
+  "beta": 0.9148334881252488,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9147743636323356,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 2.996329220291008,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.9512195121951219,
+   "cost_p90": 3.0,
+   "suppressed": 0.9512195121951219,
+   "mutual_information": 0.01932861540631576,
+   "bayes_vulnerability": 0.9143116182389103
+  },
+  "rtg": {
+   "cost": 2.3876226501320934,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.43902439024390244,
+   "cost_p90": 3.0,
+   "suppressed": 0.43902439024390244,
+   "mutual_information": 0.12311622800012242,
+   "bayes_vulnerability": 0.9147743636323356
+  },
+  "seconds": 0.014558792114257812
+ },
+ {
+  "family": "native-country",
+  "room": 0.05,
+  "beta": 0.9174406262438636,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9173757525938103,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 2.9906682588120823,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.9024390243902439,
+   "cost_p90": 3.0,
+   "suppressed": 0.9024390243902439,
+   "mutual_information": 0.04741934586728866,
+   "bayes_vulnerability": 0.9163018000088452
+  },
+  "rtg": {
+   "cost": 2.3627968235911716,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.3902439024390244,
+   "cost_p90": 3.0,
+   "suppressed": 0.3902439024390244,
+   "mutual_information": 0.1474789614778361,
+   "bayes_vulnerability": 0.9173757525938103
+  },
+  "seconds": 0.02694225311279297
+ },
+ {
+  "family": "native-country",
+  "room": 0.1,
+  "beta": 0.921785856441555,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9217581534477755,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 2.9812038388395026,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.7804878048780488,
+   "cost_p90": 3.0,
+   "suppressed": 0.7804878048780488,
+   "mutual_information": 0.09402532781308141,
+   "bayes_vulnerability": 0.919021715094423
+  },
+  "rtg": {
+   "cost": 2.31816472244614,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.36585365853658536,
+   "cost_p90": 3.0,
+   "suppressed": 0.36585365853658536,
+   "mutual_information": 0.18211920549442498,
+   "bayes_vulnerability": 0.91930149825233
+  },
+  "seconds": 0.04420590400695801
+ },
+ {
+  "family": "native-country",
+  "room": 0.2,
+  "beta": 0.9304763168369378,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9304610392536842,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 2.96267303524833,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.7560975609756098,
+   "cost_p90": 3.0,
+   "suppressed": 0.7560975609756098,
+   "mutual_information": 0.17579392200623883,
+   "bayes_vulnerability": 0.9267170846048384
+  },
+  "rtg": {
+   "cost": 2.2166537642352746,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.1951219512195122,
+   "cost_p90": 3.0,
+   "suppressed": 0.1951219512195122,
+   "mutual_information": 0.24899064047163072,
+   "bayes_vulnerability": 0.9237926522095602
+  },
+  "seconds": 0.01881241798400879
+ },
+ {
+  "family": "native-country",
+  "room": 0.35,
+  "beta": 0.943512007430012,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9434936593168055,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 2.9355623369156603,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.5365853658536586,
+   "cost_p90": 3.0,
+   "suppressed": 0.5365853658536586,
+   "mutual_information": 0.2852372144879689,
+   "bayes_vulnerability": 0.9305205430984919
+  },
+  "rtg": {
+   "cost": 2.0174812122888666,
+   "worst_value_cost": 3.0,
+   "worst_value_share": 0.07317073170731707,
+   "cost_p90": 2.0852217200673193,
+   "suppressed": 0.07317073170731707,
+   "mutual_information": 0.3355402250786035,
+   "bayes_vulnerability": 0.9326089320819617
+  },
+  "seconds": 0.041610002517700195
+ },
+ {
+  "family": "native-country",
+  "room": 0.5,
+  "beta": 0.956547698023086,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9563646470261254,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 1.9547565344301452,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.3170731707317073,
+   "cost_p90": 2.0,
+   "suppressed": 0.0,
+   "mutual_information": 0.40199654863130607,
+   "bayes_vulnerability": 0.940183981248065
+  },
+  "rtg": {
+   "cost": 1.8610039023337674,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.24390243902439024,
+   "cost_p90": 2.0,
+   "suppressed": 0.0,
+   "mutual_information": 0.41733188434083,
+   "bayes_vulnerability": 0.941533222822946
+  },
+  "seconds": 0.03019547462463379
+ },
+ {
+  "family": "native-country",
+  "room": 0.7,
+  "beta": 0.9739286188138516,
+  "beta_min": 0.9130953960461722,
+  "posterior": 0.9737301325284157,
+  "nvals": 41,
+  "nodes": 56,
+  "det": {
+   "cost": 1.9377294237318123,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.12195121951219512,
+   "cost_p90": 2.0,
+   "suppressed": 0.0,
+   "mutual_information": 0.5328820910177199,
+   "bayes_vulnerability": 0.9449383043651319
+  },
+  "rtg": {
+   "cost": 1.782002365033083,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.04878048780487805,
+   "cost_p90": 1.0,
+   "suppressed": 0.0,
+   "mutual_information": 0.5359680316037281,
+   "bayes_vulnerability": 0.9455795851576664
+  },
+  "seconds": 0.026417970657348633
+ },
+ {
+  "family": "occupation",
+  "room": 0.02,
+  "beta": 0.15045862633231613,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.13312104727787358,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "rtg": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "seconds": 0.003193378448486328
+ },
+ {
+  "family": "occupation",
+  "room": 0.05,
+  "beta": 0.17646499491397993,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.13312104727787358,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "rtg": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "seconds": 0.0031435489654541016
+ },
+ {
+  "family": "occupation",
+  "room": 0.1,
+  "beta": 0.21980894255008626,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.13312104727787358,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "rtg": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "seconds": 0.0031838417053222656
+ },
+ {
+  "family": "occupation",
+  "room": 0.2,
+  "beta": 0.30649683782229886,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.13312104727787358,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "rtg": {
+   "cost": 2.0000000000000004,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 1.0,
+   "cost_p90": 2.0,
+   "suppressed": 1.0,
+   "mutual_information": -3.096390604313253e-16,
+   "bayes_vulnerability": 0.1331210472778736
+  },
+  "seconds": 0.003136873245239258
+ },
+ {
+  "family": "occupation",
+  "room": 0.35,
+  "beta": 0.4365286807306178,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.39264939185616077,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 1.8327362788023533,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.7142857142857143,
+   "cost_p90": 2.0,
+   "suppressed": 0.7142857142857143,
+   "mutual_information": 0.6514068896829704,
+   "bayes_vulnerability": 0.1987970456857282
+  },
+  "rtg": {
+   "cost": 1.7322132542402207,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.5,
+   "cost_p90": 2.0,
+   "suppressed": 0.5,
+   "mutual_information": 0.8833346638609361,
+   "bayes_vulnerability": 0.23826735014759154
+  },
+  "seconds": 0.0031478404998779297
+ },
+ {
+  "family": "occupation",
+  "room": 0.5,
+  "beta": 0.5665605236389368,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.5010006671114076,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 1.3200654548671003,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.35714285714285715,
+   "cost_p90": 2.0,
+   "suppressed": 0.35714285714285715,
+   "mutual_information": 1.963946071608998,
+   "bayes_vulnerability": 0.4512405466365928
+  },
+  "rtg": {
+   "cost": 1.2001241925398651,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.07142857142857142,
+   "cost_p90": 1.7531668058343846,
+   "suppressed": 0.07142857142857142,
+   "mutual_information": 2.1443900050108433,
+   "bayes_vulnerability": 0.47847250576645245
+  },
+  "seconds": 0.003316640853881836
+ },
+ {
+  "family": "occupation",
+  "room": 0.7,
+  "beta": 0.7399363141833619,
+  "beta_min": 0.1331210472778736,
+  "posterior": 0.5010006671114076,
+  "nvals": 14,
+  "nodes": 21,
+  "det": {
+   "cost": 1.3200654548671003,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.35714285714285715,
+   "cost_p90": 2.0,
+   "suppressed": 0.35714285714285715,
+   "mutual_information": 1.963946071608998,
+   "bayes_vulnerability": 0.4512405466365928
+  },
+  "rtg": {
+   "cost": 1.2001241925398651,
+   "worst_value_cost": 2.0,
+   "worst_value_share": 0.07142857142857142,
+   "cost_p90": 1.7531668058343846,
+   "suppressed": 0.07142857142857142,
+   "mutual_information": 2.1443900050108433,
+   "bayes_vulnerability": 0.47847250576645245
+  },
+  "seconds": 0.003307819366455078
+ }
+]

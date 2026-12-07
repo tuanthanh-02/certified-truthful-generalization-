@@ -1,0 +1,6401 @@
+{
+"Q1000": {
+"alias": [
+"ga",
+"GAB",
+"Gabonese Republic",
+"Republique Gabonaise",
+"République Gabonaise"
+],
+"demonym": [
+"Gabonese"
+],
+"iso3": "GAB",
+"label": [
+"Gabon"
+]
+},
+"Q1005": {
+"alias": [
+"Gambia",
+"Islamic Republic of the Gambia",
+"Republic of the Gambia"
+],
+"demonym": [
+"Gambian"
+],
+"iso3": "GMB",
+"label": [
+"The Gambia"
+]
+},
+"Q1006": {
+"alias": [
+"gn",
+"GUI",
+"Guinea-Conakry",
+"Republic of Guinea"
+],
+"demonym": [
+"Guinean"
+],
+"iso3": "GIN",
+"label": [
+"Guinea"
+]
+},
+"Q1007": {
+"alias": [
+"GBS",
+"gw",
+"Republic of Guinea-Bissau"
+],
+"demonym": [
+"Guinea-Bissauan",
+"Bissau-Guinean"
+],
+"iso3": "GNB",
+"label": [
+"Guinea-Bissau"
+]
+},
+"Q1008": {
+"alias": [
+"ci",
+"Cote d'Ivoire",
+"Cote d'lvoire",
+"Cote Ivoire",
+"Cote-d'Ivoire",
+"Côte-d'Ivoire",
+"Republic of Cote d'Ivoire",
+"Republic of Côte d'Ivoire",
+"Republic of Ivory Coast",
+"Republic of the Ivory Coast",
+"The Ivory Coast"
+],
+"demonym": [
+"Ivoirian",
+"Ivorian"
+],
+"iso3": "CIV",
+"label": [
+"Ivory Coast"
+]
+},
+"Q1009": {
+"alias": [
+"Republic of Cameroon"
+],
+"demonym": [
+"Cameroonian"
+],
+"iso3": "CMR",
+"label": [
+"Cameroon"
+]
+},
+"Q1011": {
+"alias": [
+"Cape Verde Islands",
+"Republic of Cabo Verde",
+"Republic of Cape Verde"
+],
+"demonym": [
+"Cabo Verdean",
+"Cape Verdean"
+],
+"iso3": "CPV",
+"label": [
+"Cape Verde"
+]
+},
+"Q1013": {
+"alias": [
+"ls",
+"Kingdom of Lesotho",
+"LES",
+"The Mountain Kingdom"
+],
+"demonym": [
+"Basotho",
+"Mosotho"
+],
+"iso3": "LSO",
+"label": [
+"Lesotho"
+]
+},
+"Q1014": {
+"alias": [
+"Liber",
+"lr",
+"Republic of Liberia"
+],
+"demonym": [
+"Liberian"
+],
+"iso3": "LBR",
+"label": [
+"Liberia"
+]
+},
+"Q1016": {
+"alias": [
+"ly",
+"LBA",
+"State of Libya"
+],
+"demonym": [
+"Libyan"
+],
+"iso3": "LBY",
+"label": [
+"Libya"
+]
+},
+"Q1019": {
+"alias": [
+"Malagascar",
+"Malagaskar",
+"mg",
+"Republic of Madagascar"
+],
+"demonym": [
+"Malagasy"
+],
+"iso3": "MDG",
+"label": [
+"Madagascar"
+]
+},
+"Q1020": {
+"alias": [
+"MAW",
+"mw",
+"Republic of Malawi"
+],
+"demonym": [
+"Malawian"
+],
+"iso3": "MWI",
+"label": [
+"Malawi"
+]
+},
+"Q1025": {
+"alias": [
+"Agawej",
+"Gannaar",
+"Gànnaar",
+"Islamic Republic of Mauritania",
+"Mauretania",
+"Moritani",
+"mr",
+"Muritanya",
+"Murutaane"
+],
+"demonym": [
+"Mauritanian"
+],
+"iso3": "MRT",
+"label": [
+"Mauritania"
+]
+},
+"Q1027": {
+"alias": [
+"Maurice",
+"MRI",
+"MU",
+"Moris",
+"Republic of Mauritius"
+],
+"demonym": [
+"Mauritian"
+],
+"iso3": "MUS",
+"label": [
+"Mauritius"
+]
+},
+"Q1028": {
+"alias": [
+"al-Maġrib",
+"Kingdom of Morocco",
+"Lmaġrib",
+"Maroc",
+"Marocco"
+],
+"demonym": [
+"Moroccan"
+],
+"iso3": "MAR",
+"label": [
+"Morocco"
+]
+},
+"Q1029": {
+"alias": [
+"Moçambique",
+"mz",
+"Republic of Mozambique",
+"República de Moçambique"
+],
+"demonym": [
+"Mozambican"
+],
+"iso3": "MOZ",
+"label": [
+"Mozambique"
+]
+},
+"Q1030": {
+"alias": [
+"na",
+"Republic of Namibia"
+],
+"demonym": [
+"Namibian"
+],
+"iso3": "NAM",
+"label": [
+"Namibia"
+]
+},
+"Q1032": {
+"alias": [
+"ne",
+"Republic Niger",
+"Republic of Niger",
+"Republic of the Niger",
+"The Niger"
+],
+"demonym": [
+"Nigerien"
+],
+"iso3": "NER",
+"label": [
+"Niger"
+]
+},
+"Q1033": {
+"alias": [
+"Federal Republic of Nigeria",
+"Naija"
+],
+"demonym": [
+"Nigerian",
+"Nigerians"
+],
+"iso3": "NGA",
+"label": [
+"Nigeria"
+]
+},
+"Q1036": {
+"alias": [
+"+256",
+"Ouganda",
+"Pearl of Africa",
+"Republic of Uganda",
+"The Republic of Uganda",
+"ug",
+"Ugandah"
+],
+"demonym": [
+"Ugandan"
+],
+"iso3": "UGA",
+"label": [
+"Uganda"
+]
+},
+"Q1037": {
+"alias": [
+"Republic of Rwanda",
+"The Land of a Thousand Hills"
+],
+"demonym": [
+"Rwandan",
+"Rwandese"
+],
+"iso3": "RWA",
+"label": [
+"Rwanda"
+]
+},
+"Q10372207": {
+"alias": [
+"ATA",
+"🇦🇶",
+"AQ",
+"Antarctica treaty area"
+],
+"iso3": "ATA",
+"label": [
+"Antarctic Treaty area"
+]
+},
+"Q1039": {
+"alias": [
+"Sao Tome and Principe",
+"Democratic Republic of São Tomé and Príncipe",
+"Sao Tome & Principe",
+"São Tomé og Príncipe",
+"st"
+],
+"demonym": [
+"Santomean",
+"Sao Tomean",
+"São Toméan",
+"Sao Tomeans",
+"São Toméans"
+],
+"iso3": "STP",
+"label": [
+"São Tomé and Príncipe"
+]
+},
+"Q1041": {
+"alias": [
+"Republic of Senegal"
+],
+"demonym": [
+"Senegalese"
+],
+"iso3": "SEN",
+"label": [
+"Senegal"
+]
+},
+"Q1042": {
+"alias": [
+"Republic of Seychelles",
+"sc",
+"SEY"
+],
+"demonym": [
+"Seychellois",
+"Seychelloise"
+],
+"iso3": "SYC",
+"label": [
+"Seychelles"
+]
+},
+"Q1044": {
+"alias": [
+"Republic of Sierra Leone",
+"sl",
+"SLE"
+],
+"demonym": [
+"Sierra Leonean"
+],
+"iso3": "SLE",
+"label": [
+"Sierra Leone"
+]
+},
+"Q1045": {
+"alias": [
+"Federal Republic of Somalia"
+],
+"demonym": [
+"Somali",
+"Somalian"
+],
+"iso3": "SOM",
+"label": [
+"Somalia"
+]
+},
+"Q1049": {
+"alias": [
+"al-Sudan",
+"as-Sudan",
+"as-Sūdān",
+"North Sudan",
+"Republic of Sudan",
+"Republic of the Sudan",
+"sd",
+"Soudan",
+"SUD",
+"the Sudan"
+],
+"demonym": [
+"Sudanese"
+],
+"iso3": "SDN",
+"label": [
+"Sudan"
+]
+},
+"Q1050": {
+"alias": [
+"Swaziland",
+"eSwatini",
+"Kingdom of Eswatini",
+"Kingdom of Swaziland",
+"sz",
+"Umbuso weSwatini"
+],
+"demonym": [
+"Swazi",
+"Swazis",
+"emaSwati",
+"liSwati"
+],
+"iso3": "SWZ",
+"label": [
+"Eswatini"
+]
+},
+"Q1050859": {
+"iso3": "GEL",
+"label": [
+"Gilbert and Ellice Islands"
+]
+},
+"Q1072140": {
+"alias": [
+"Repubblica Romana",
+"Repubblica romana (1849)",
+"Repubblica Romana del 1849",
+"Roman Republic (1849)",
+"Seconda Repubblica Romana",
+"Second Roman Republic"
+],
+"label": [
+"Roman Republic"
+],
+"successor": [
+"Q170174"
+]
+},
+"Q107258515": {
+"alias": [
+"Pahlavi regime",
+"Imperial Iran",
+"Imperial state of Iran"
+],
+"label": [
+"Pahlavi Iran"
+],
+"successor": [
+"Q794",
+"Q3112669"
+]
+},
+"Q10726489": {
+"label": [
+"Axis occupation of Serbia"
+]
+},
+"Q10860602": {
+"label": [
+"post-Yugoslavia states"
+]
+},
+"Q108868568": {
+"label": [
+"Syrian Republic under French mandate"
+],
+"successor": [
+"Q108868572"
+]
+},
+"Q108868572": {
+"label": [
+"independent First Syrian Republic"
+],
+"successor": [
+"Q146885"
+]
+},
+"Q1121436": {
+"alias": [
+"Canada",
+"British Canada",
+"United Canadas",
+"United Province of Canada"
+],
+"label": [
+"Province of Canada"
+],
+"successor": [
+"Q16",
+"Q176",
+"Q1904"
+]
+},
+"Q1134180": {
+"label": [
+"Lower Canada"
+],
+"successor": [
+"Q1121436",
+"Q2935756"
+]
+},
+"Q114": {
+"alias": [
+"ke",
+"Republic of Kenya"
+],
+"demonym": [
+"Kenyan"
+],
+"iso3": "KEN",
+"label": [
+"Kenya"
+]
+},
+"Q115": {
+"alias": [
+"et",
+"Federal Democratic Republic of Ethiopia"
+],
+"demonym": [
+"Ethiopian"
+],
+"iso3": "ETH",
+"label": [
+"Ethiopia"
+]
+},
+"Q116080": {
+"alias": [
+"Polish Secret State"
+],
+"label": [
+"Polish Underground State"
+]
+},
+"Q116641556": {
+"label": [
+"French occupation of the Republic of Venice"
+]
+},
+"Q117": {
+"demonym": [
+"Ghanaian"
+],
+"iso3": "GHA",
+"label": [
+"Ghana"
+]
+},
+"Q11703": {
+"alias": [
+"U.S. Virgin Islands",
+"US Virgin Islands",
+"American Virgin Islands",
+"the United States Virgin Islands",
+"Virgin Islands of the United States"
+],
+"iso3": "VIR",
+"label": [
+"United States Virgin Islands"
+]
+},
+"Q1183": {
+"alias": [
+"Borinquen",
+"Porto Rico",
+"Borikén",
+"Boriquén",
+"Commonwealth of Puerto Rico",
+"Free Associated State of Puerto Rico",
+"Island of Enchantment",
+"Isle of Enchantment",
+"Territory of Puerto Rico",
+"Territory of Porto Rico"
+],
+"demonym": [
+"Puerto Rican"
+],
+"iso3": "PRI",
+"label": [
+"Puerto Rico"
+]
+},
+"Q1198163": {
+"alias": [
+"Southern Ming"
+],
+"label": [
+"Southern Ming dynasty"
+],
+"successor": [
+"Q8733"
+]
+},
+"Q1206012": {
+"alias": [
+"Germany",
+"German Empire",
+"German Realm",
+"Imperial Germany"
+],
+"demonym": [
+"German"
+],
+"label": [
+"German Reich"
+],
+"successor": [
+"Q183",
+"Q16957",
+"Q713750"
+]
+},
+"Q1246": {
+"alias": [
+"KOS",
+"XK",
+"KV",
+"Kosova",
+"Republic of Kosovo",
+"RKS",
+"XKX"
+],
+"demonym": [
+"Kosovan",
+"Kosovar"
+],
+"iso3": "XKS",
+"label": [
+"Kosovo"
+]
+},
+"Q12548": {
+"alias": [
+"Reich",
+"HRE",
+"First Reich",
+"Old Empire",
+"Roman-German Empire",
+"Holy Roman Empire of the German Nation"
+],
+"demonym": [
+"Roman"
+],
+"label": [
+"Holy Roman Empire"
+],
+"successor": [
+"Q27306",
+"Q131964",
+"Q154741"
+]
+},
+"Q12557": {
+"alias": [
+"Great Mongol Nation",
+"Mongolian Empire"
+],
+"label": [
+"Mongol Empire"
+],
+"successor": [
+"Q9903"
+]
+},
+"Q12560": {
+"alias": [
+"Turkish Empire",
+"Ottoman State",
+"Sublime Ottoman State"
+],
+"demonym": [
+"Ottoman"
+],
+"label": [
+"Ottoman Empire"
+],
+"successor": [
+"Q684030",
+"Q2451365",
+"Q2949827"
+]
+},
+"Q126125": {
+"alias": [
+"Saint Martin (French part)",
+"St. Martin",
+"St Martin",
+"Collectivity of Saint Martin",
+"FR-MF",
+"mf",
+"Saint Martin (France)",
+"St. Martin (French part)"
+],
+"demonym": [
+"Saint-Martinois"
+],
+"iso3": "MAF",
+"label": [
+"Saint-Martin"
+]
+},
+"Q1277557": {
+"alias": [
+"DFY",
+"Yugoslavia",
+"DF Yugoslavia"
+],
+"label": [
+"Democratic Federal Yugoslavia"
+],
+"successor": [
+"Q83286",
+"Q153128"
+]
+},
+"Q129003": {
+"alias": [
+"French Southern Territories",
+"tf"
+],
+"demonym": [
+"French"
+],
+"iso3": "ATF",
+"label": [
+"French Southern and Antarctic Lands"
+]
+},
+"Q129237": {
+"alias": [
+"TTPI"
+],
+"iso3": "PCI",
+"label": [
+"Trust Territory of the Pacific Islands"
+]
+},
+"Q129286": {
+"alias": [
+"Hindustan",
+"Indian Empire",
+"Indian Raj",
+"British Indian Empire",
+"Crown rule in India",
+"Direct rule in India",
+"Hindoostan",
+"India, British",
+"Raj India",
+"the Raj",
+"the British Raj"
+],
+"label": [
+"British Raj"
+],
+"successor": [
+"Q668",
+"Q1775277",
+"Q2006542",
+"Q2376315"
+]
+},
+"Q131008": {
+"alias": [
+"Kalama Atoll"
+],
+"iso3": "JTN",
+"label": [
+"Johnston Atoll"
+]
+},
+"Q131198": {
+"alias": [
+"hm",
+"Heard and Macdonald Islands",
+"Heard and McDonald Islands",
+"HIMI",
+"Territory of Heard Island and McDonald Islands"
+],
+"demonym": [
+"Heard and McDonald Islander"
+],
+"iso3": "HMD",
+"label": [
+"Heard Island and McDonald Islands"
+]
+},
+"Q131404661": {
+"alias": [
+"Syria",
+"Assad regime",
+"Jumhūriyyah al-ʿArabiyyah as-Sūriyyah",
+"Syria under the Assad regime",
+"Syrian Arab Republic",
+"history of Syria (1963-2024)",
+"Syria under Assad rule"
+],
+"label": [
+"Ba'athist Syria"
+],
+"successor": [
+"Q858"
+]
+},
+"Q131964": {
+"alias": [
+"Austria"
+],
+"demonym": [
+"Austrian"
+],
+"label": [
+"Austrian Empire"
+],
+"successor": [
+"Q28513"
+]
+},
+"Q1326878": {
+"alias": [
+"Tagna Urianhai",
+"Tangnu Urīyangqai"
+],
+"label": [
+"Tannu Uriankhai"
+],
+"successor": [
+"Q56282578"
+]
+},
+"Q133356": {
+"alias": [
+"Soviet Ukraine",
+"Communist Ukraine",
+"Ukrainian S.S.R",
+"Ukrainian SSR"
+],
+"label": [
+"Ukrainian Soviet Socialist Republic"
+],
+"successor": [
+"Q212"
+]
+},
+"Q13353": {
+"alias": [
+"MS",
+"MSR",
+"ms",
+"Island of Montserrat"
+],
+"demonym": [
+"Montserratian"
+],
+"iso3": "MSR",
+"label": [
+"Montserrat"
+]
+},
+"Q13426199": {
+"alias": [
+"ROC",
+"China 1912–1949",
+"Republic of China (1912–1949)",
+"Republic of China 1912–1949",
+"Republic of China before 1949",
+"ROC 1912–1949",
+"China (1912–1949)",
+"Republic of China (mainland)"
+],
+"demonym": [
+"Chinese"
+],
+"label": [
+"Republic of China"
+],
+"successor": [
+"Q148",
+"Q865",
+"Q30623",
+"Q212056",
+"Q1326878",
+"Q15905301"
+]
+},
+"Q139319": {
+"alias": [
+"Republic of Russia"
+],
+"label": [
+"Russian Republic"
+],
+"successor": [
+"Q2184",
+"Q2305208",
+"Q16692637"
+]
+},
+"Q140359": {
+"alias": [
+"Československá republika"
+],
+"label": [
+"First Czechoslovak Republic"
+],
+"successor": [
+"Q2010024"
+]
+},
+"Q1410": {
+"alias": [
+"gi",
+"Gib"
+],
+"demonym": [
+"Gibraltarian"
+],
+"iso3": "GIB",
+"label": [
+"Gibraltar"
+]
+},
+"Q142": {
+"alias": [
+"French Republic"
+],
+"demonym": [
+"French"
+],
+"iso3": "FRA",
+"label": [
+"France"
+]
+},
+"Q145": {
+"alias": [
+"Great Britain",
+"the United Kingdom of Great Britain and Northern Ireland",
+"G B",
+"Great Britain and Northern Ireland",
+"U K",
+"United Kingdom of Great Britain and Northern Ireland",
+"the UK",
+"the United Kingdom"
+],
+"demonym": [
+"British",
+"Briton"
+],
+"iso3": "GBR",
+"label": [
+"United Kingdom"
+]
+},
+"Q1450765": {
+"iso3": "AFI",
+"label": [
+"French Territory of the Afars and the Issas"
+]
+},
+"Q146600": {
+"alias": [
+"Kingdom of Arab Syria",
+"Kingdom of Syria",
+"Syrian Arab Kingdom"
+],
+"label": [
+"Arab Kingdom of Syria"
+]
+},
+"Q146872": {
+"label": [
+"State of Aleppo"
+],
+"successor": [
+"Q146880"
+]
+},
+"Q146880": {
+"label": [
+"State of Syria"
+],
+"successor": [
+"Q108868568"
+]
+},
+"Q146885": {
+"demonym": [
+"Syrian"
+],
+"label": [
+"Second Syrian Republic"
+],
+"successor": [
+"Q170468",
+"Q131404661"
+]
+},
+"Q14773": {
+"alias": [
+"Aomen",
+"Macao S.A.R.",
+"Macao SAR",
+"Macao SAR, China",
+"Macao Special Administrative Region",
+"Macao Special Administrative Region of the People's Republic of China",
+"Macau SAR",
+"Macau SAR, China",
+"Macau Special Administrative Region",
+"Macau Special Administrative Region of the People's Republic of China"
+],
+"iso3": "MAC",
+"label": [
+"Macau"
+]
+},
+"Q148": {
+"alias": [
+"China PR",
+"P.R.C.",
+"PR China",
+"The PRC",
+"cn",
+"Red China",
+"Communist China",
+"the People's Republic of China"
+],
+"demonym": [
+"Chinese"
+],
+"iso3": "CHN",
+"label": [
+"People's Republic of China"
+]
+},
+"Q14923076": {
+"label": [
+"Canada West"
+],
+"successor": [
+"Q1904"
+]
+},
+"Q150981": {
+"label": [
+"North German Confederation"
+],
+"successor": [
+"Q1206012"
+]
+},
+"Q15102440": {
+"alias": [
+"Kingdom of Serbs, Croatians and Slovenes",
+"Kingdom SCS"
+],
+"label": [
+"Kingdom of Serbs, Croats and Slovenes"
+],
+"successor": [
+"Q191077"
+]
+},
+"Q15132619": {
+"label": [
+"Soviet occupation of Manchuria"
+]
+},
+"Q151624": {
+"label": [
+"German Confederation"
+],
+"successor": [
+"Q32",
+"Q347",
+"Q20135",
+"Q150981",
+"Q154195",
+"Q159631",
+"Q186320",
+"Q18285930"
+]
+},
+"Q15180": {
+"alias": [
+"CCCP",
+"U.S.S.R.",
+"Union of Soviet Socialist Republics",
+"USSR",
+"the Soviet Union",
+"SU",
+"the Soviets",
+"the USSR"
+],
+"demonym": [
+"Soviet"
+],
+"iso3": "SUN",
+"label": [
+"Soviet Union"
+]
+},
+"Q153128": {
+"alias": [
+"NDH",
+"Nezavisna Država Hrvatska"
+],
+"label": [
+"Independent State of Croatia"
+],
+"successor": [
+"Q191077",
+"Q1277557"
+]
+},
+"Q154195": {
+"alias": [
+"Bavaria",
+"Kinereich Baiern",
+"Kinereich Bayern",
+"Königreich Baiern",
+"Königreich Bayern"
+],
+"label": [
+"Kingdom of Bavaria"
+]
+},
+"Q154741": {
+"label": [
+"Confederation of the Rhine"
+],
+"successor": [
+"Q151624"
+]
+},
+"Q154849": {
+"alias": [
+"Granducato di Toscana"
+],
+"label": [
+"Grand Duchy of Tuscany"
+],
+"successor": [
+"Q2268597"
+]
+},
+"Q155": {
+"alias": [
+"Federative Republic of Brazil"
+],
+"demonym": [
+"Brazilian",
+"Brazilians"
+],
+"iso3": "BRA",
+"label": [
+"Brazil"
+]
+},
+"Q159": {
+"alias": [
+"Russian Federation"
+],
+"demonym": [
+"Russian"
+],
+"iso3": "RUS",
+"label": [
+"Russia"
+]
+},
+"Q15905301": {
+"label": [
+"Kingdom Shunzheng"
+],
+"successor": [
+"Q148"
+]
+},
+"Q159631": {
+"alias": [
+"Württemberg"
+],
+"demonym": [
+"Württembergian"
+],
+"label": [
+"Kingdom of Württemberg"
+],
+"successor": [
+"Q569871"
+]
+},
+"Q16": {
+"alias": [
+"CA",
+"CAN"
+],
+"demonym": [
+"Canadian",
+"Canadians"
+],
+"iso3": "CAN",
+"label": [
+"Canada"
+]
+},
+"Q16056854": {
+"alias": [
+"Hungary"
+],
+"label": [
+"Kingdom of Hungary"
+],
+"successor": [
+"Q625380"
+]
+},
+"Q161036": {
+"alias": [
+"Republic of Prussia"
+],
+"label": [
+"Free State of Prussia"
+]
+},
+"Q161885": {
+"alias": [
+"Great Britain",
+"UK",
+"GB",
+"UKGB",
+"United Kingdom of Great Britain"
+],
+"demonym": [
+"British",
+"Briton"
+],
+"label": [
+"Kingdom of Great Britain"
+],
+"successor": [
+"Q174193"
+]
+},
+"Q16410": {
+"alias": [
+"Hungary",
+"Communist Hungary",
+"PR Hungary",
+"Socialist Hungary"
+],
+"label": [
+"Hungarian People's Republic"
+],
+"successor": [
+"Q28"
+]
+},
+"Q16427214": {
+"label": [
+"Iceland under home rule"
+]
+},
+"Q165783": {
+"alias": [
+"BAT"
+],
+"iso3": "ATB",
+"label": [
+"British Antarctic Territory"
+]
+},
+"Q16635": {
+"alias": [
+"GUM",
+"GU",
+"Guahan",
+"Guåhan",
+"Guåhån",
+"Guam (USA)",
+"Island of Guam",
+"ISO 3166-1:GU",
+"Territory of Guam",
+"US-GU"
+],
+"demonym": [
+"Guamanian",
+"Guamanians"
+],
+"iso3": "GUM",
+"label": [
+"Guam"
+]
+},
+"Q16641": {
+"alias": [
+"as",
+"American Sāmoa",
+"East Samoa",
+"ISO 3166-1:AS",
+"Samoa (American)",
+"Samoa, United States",
+"Territory of American Samoa",
+"U.S. Samoa",
+"US Samoa"
+],
+"demonym": [
+"American Samoan"
+],
+"iso3": "ASM",
+"label": [
+"American Samoa"
+]
+},
+"Q16644": {
+"alias": [
+"Commonwealth of the Northern Mariana Islands",
+"the Northern Mariana Islands",
+"MP",
+"mp",
+"NMI",
+"CNMI",
+"Commonwealth of the Northern Maria Islands",
+"ISO 3166-1:MP",
+"nmi",
+"Northern Marianas",
+"US-MP"
+],
+"demonym": [
+"Northern Mariana Islanders",
+"Northern Marianans",
+"Chamorro",
+"Chamorros",
+"Northern Mariana Islander",
+"Northern Marianan"
+],
+"iso3": "MNP",
+"label": [
+"Northern Mariana Islands"
+]
+},
+"Q16645": {
+"alias": [
+"um",
+"U.S. Minor Outlying Islands",
+"US Minor Outlying Islands",
+"US-UM",
+"USMOI"
+],
+"iso3": "UMI",
+"label": [
+"United States Minor Outlying Islands"
+]
+},
+"Q16692637": {
+"label": [
+"Russian republic"
+],
+"successor": [
+"Q4398229"
+]
+},
+"Q16838852": {
+"label": [
+"German-occupied territory of Montenegro"
+],
+"successor": [
+"Q838291"
+]
+},
+"Q168651": {
+"label": [
+"Landgraviate of Hesse-Kassel"
+]
+},
+"Q16953965": {
+"label": [
+"British Military Administration"
+],
+"successor": [
+"Q31454",
+"Q370372"
+]
+},
+"Q16957": {
+"alias": [
+"Communist Germany",
+"Deutsche Demokratische Republik",
+"German Democratic Republic",
+"DDR",
+"GDR",
+"Socialist Germany"
+],
+"demonym": [
+"East German"
+],
+"iso3": "DDR",
+"label": [
+"East Germany"
+]
+},
+"Q16985296": {
+"label": [
+"Provisional Goverment of the Republic of Hungary"
+],
+"successor": [
+"Q600018"
+]
+},
+"Q17": {
+"alias": [
+"Iapan",
+"Iapon",
+"Land of Rising Sun",
+"Nihon-koku",
+"Nippon-koku",
+"State of Japan",
+"Land of the Rising Sun"
+],
+"demonym": [
+"Japanese"
+],
+"iso3": "JPN",
+"label": [
+"Japan"
+]
+},
+"Q17012": {
+"alias": [
+"971",
+"gp",
+"Gwada",
+"Gwadloup",
+"Karukera"
+],
+"demonym": [
+"Guadeloupean"
+],
+"iso3": "GLP",
+"label": [
+"Guadeloupe"
+]
+},
+"Q170174": {
+"alias": [
+"Church State",
+"Church States",
+"Ecclesiastical States",
+"Papal State",
+"State of the Church",
+"States of the Church",
+"Status Ecclesiae"
+],
+"demonym": [
+"Papal"
+],
+"label": [
+"Papal States"
+],
+"successor": [
+"Q237",
+"Q1072140",
+"Q1788988"
+]
+},
+"Q170468": {
+"alias": [
+"UAR"
+],
+"label": [
+"United Arab Republic"
+],
+"successor": [
+"Q79",
+"Q858"
+]
+},
+"Q17054": {
+"alias": [
+"Madiana",
+"Jouanacaëra",
+"Madinina",
+"Martinica",
+"Matinik",
+"Matinino",
+"Matnik",
+"Territorial Collectivity of Martinique",
+"Wanakaera"
+],
+"iso3": "MTQ",
+"label": [
+"Martinique"
+]
+},
+"Q17063": {
+"alias": [
+"Department of Mayotte"
+],
+"iso3": "MYT",
+"label": [
+"Mayotte"
+]
+},
+"Q17070": {
+"alias": [
+"re",
+"La Réunion",
+"La Reunion",
+".re",
+"Bourbon Island",
+"Île de la Réunion",
+"Île de La Réunion",
+"La Réunion Island",
+"Reunion Island",
+"ISO 3166-1:RE",
+"Île de Bourbon"
+],
+"iso3": "REU",
+"label": [
+"Réunion"
+]
+},
+"Q17175135": {
+"label": [
+"Interim Government of Iran"
+]
+},
+"Q172107": {
+"alias": [
+"Poland",
+"Poland-Lithuania",
+"Commonwealth of Poland",
+"First Republic of Poland",
+"Poland–Lithuania",
+"Polish-Lithuanian Commonwealth",
+"Republic of Both Nations"
+],
+"label": [
+"Polish–Lithuanian Commonwealth"
+]
+},
+"Q172579": {
+"alias": [
+"Italy"
+],
+"demonym": [
+"Italian"
+],
+"label": [
+"Kingdom of Italy"
+],
+"successor": [
+"Q38"
+]
+},
+"Q174193": {
+"alias": [
+"United Kingdom",
+"Great Britain and Ireland",
+"UKGBI"
+],
+"demonym": [
+"British",
+"Briton"
+],
+"label": [
+"United Kingdom of Great Britain and Ireland"
+],
+"successor": [
+"Q145",
+"Q31747"
+]
+},
+"Q17435890": {
+"alias": [
+"Libya under Muammar Gaddafi history",
+"Great Socialist People's Libyan Arab Jamahiriya",
+"Libyan Arab Republic (1969–1977)",
+"Socialist People's Libyan Arab Jamahiriy",
+"Gaddafi era",
+"Libya under Colonel Gaddafi",
+"history of Libya (1969-2011)"
+],
+"label": [
+"history of Libya under Muammar Gaddafi"
+],
+"successor": [
+"Q65167617"
+]
+},
+"Q176": {
+"alias": [
+"PQ",
+"Québec",
+"QC",
+"P.Q.",
+"Province of Quebec",
+"Quebec Province"
+],
+"demonym": [
+"Quebecers",
+"Quebeckers",
+"Quebecer",
+"Quebecker"
+],
+"label": [
+"Quebec"
+]
+},
+"Q176495": {
+"alias": [
+"Ständestaat"
+],
+"label": [
+"Federal State of Austria"
+],
+"successor": [
+"Q1206012",
+"Q1457322"
+]
+},
+"Q1775277": {
+"alias": [
+"Union of India"
+],
+"label": [
+"Dominion of India"
+],
+"successor": [
+"Q668"
+]
+},
+"Q1788988": {
+"alias": [
+"Trasimene",
+"Trasimène Department"
+],
+"label": [
+"Trasimène"
+],
+"successor": [
+"Q170174"
+]
+},
+"Q179876": {
+"alias": [
+"England"
+],
+"demonym": [
+"English"
+],
+"label": [
+"Kingdom of England"
+],
+"successor": [
+"Q161885"
+]
+},
+"Q1811029": {
+"label": [
+"Finnish Socialist Workers' Republic"
+],
+"successor": [
+"Q33"
+]
+},
+"Q18221": {
+"alias": [
+"TCI",
+"Turks & Caicos",
+"tc",
+"Turks and Caicos"
+],
+"demonym": [
+"Turks and Caicos Islander"
+],
+"iso3": "TCA",
+"label": [
+"Turks and Caicos Islands"
+]
+},
+"Q18285930": {
+"label": [
+"German Empire of 1848/1849"
+],
+"successor": [
+"Q151624"
+]
+},
+"Q183": {
+"alias": [
+"Federal Republic of Germany",
+"FRG",
+"BRD",
+"DE",
+"DEU"
+],
+"demonym": [
+"German"
+],
+"iso3": "DEU",
+"label": [
+"Germany"
+]
+},
+"Q184": {
+"alias": [
+"by",
+"White Russia",
+"Belorussia",
+"Bielaruś",
+"Bielorussia",
+"Byeloruss",
+"Byelorussia",
+"Republic of Belarus",
+"Respublika Belarus'",
+"Respublika Bielaruś",
+"White Ruthenia"
+],
+"demonym": [
+"Belarusian"
+],
+"iso3": "BLR",
+"label": [
+"Belarus"
+]
+},
+"Q186320": {
+"alias": [
+"the Grand-Duchy of Baden"
+],
+"label": [
+"Grand Duchy of Baden"
+],
+"successor": [
+"Q690821"
+]
+},
+"Q188712": {
+"alias": [
+"Great Empire of Japan",
+"Great Japanese Empire",
+"Japan",
+"Imperial Japan",
+"Japanese Empire"
+],
+"label": [
+"Empire of Japan"
+],
+"successor": [
+"Q17"
+]
+},
+"Q189": {
+"alias": [
+"Ysland",
+"Icelandic republic",
+"Isl.",
+"Republic of Iceland"
+],
+"iso3": "ISL",
+"label": [
+"Iceland"
+]
+},
+"Q189999": {
+"alias": [
+"Dronning Maud Land"
+],
+"iso3": "ATN",
+"label": [
+"Queen Maud Land"
+]
+},
+"Q1904": {
+"alias": [
+"ON",
+"ONT",
+"Ontario, Canada",
+"CA-ON",
+"Ont.",
+"Province of Ontario",
+"The Heartland Province"
+],
+"demonym": [
+"Ontarian"
+],
+"label": [
+"Ontario"
+]
+},
+"Q191": {
+"alias": [
+"ee",
+"Estland",
+"Eesti Vabariik",
+"Republic of Estonia"
+],
+"demonym": [
+"Estonian"
+],
+"iso3": "EST",
+"label": [
+"Estonia"
+]
+},
+"Q191077": {
+"alias": [
+"Yugoslavia",
+"Jugoslavija"
+],
+"demonym": [
+"Yugoslavia"
+],
+"label": [
+"Kingdom of Yugoslavia"
+],
+"successor": [
+"Q153128",
+"Q239755",
+"Q616992",
+"Q1277557",
+"Q10726489"
+]
+},
+"Q192184": {
+"alias": [
+"Saint Helena and Dependencies",
+"Saint Helena, Ascension, and Tristan da Cunha"
+],
+"iso3": "SHN",
+"label": [
+"Saint Helena, Ascension and Tristan da Cunha"
+]
+},
+"Q20": {
+"alias": [
+"Kingdom of Norway"
+],
+"demonym": [
+"Norwegian"
+],
+"iso3": "NOR",
+"label": [
+"Norway"
+]
+},
+"Q2006542": {
+"label": [
+"Dominion of Pakistan"
+],
+"successor": [
+"Q843"
+]
+},
+"Q2010024": {
+"alias": [
+"Česko-Slovenská republika"
+],
+"label": [
+"Second Czechoslovak Republic"
+],
+"successor": [
+"Q430161"
+]
+},
+"Q20135": {
+"alias": [
+"Hesse",
+"Hesse-Darmstadt",
+"Grand Duchy of Hesse and by Rhine",
+"Großherzogtum Hessen",
+"Hesse and by Rhine"
+],
+"label": [
+"Grand Duchy of Hesse"
+],
+"successor": [
+"Q694231"
+]
+},
+"Q203493": {
+"alias": [
+"Kingdom of Rumania",
+"Romanian Kingdom",
+"Rumanian Kingdom"
+],
+"label": [
+"Kingdom of Romania"
+],
+"successor": [
+"Q2507497",
+"Q2685298"
+]
+},
+"Q207272": {
+"alias": [
+"II Rzeczpospolita"
+],
+"demonym": [
+"Polish"
+],
+"label": [
+"Second Polish Republic"
+],
+"successor": [
+"Q116080",
+"Q210846",
+"Q211274"
+]
+},
+"Q21": {
+"alias": [
+"England, UK",
+"England, United Kingdom"
+],
+"demonym": [
+"English"
+],
+"label": [
+"England"
+]
+},
+"Q210846": {
+"alias": [
+"Polish Government",
+"Polish government in exile",
+"Polish Government in Exile (London)"
+],
+"label": [
+"Polish government-in-exile"
+]
+},
+"Q211": {
+"alias": [
+"lv",
+"Latveja",
+"Latvejas Republika",
+"Latvian Republic",
+"Latvija",
+"Latvijas Republika",
+"Leţmо̄",
+"Leţmо̄ Vabāmо̄",
+"Republic of Latvia"
+],
+"demonym": [
+"Latvian",
+"Latvians"
+],
+"iso3": "LVA",
+"label": [
+"Latvia"
+]
+},
+"Q211274": {
+"alias": [
+"Communist Poland",
+"People's Republic of Poland"
+],
+"label": [
+"Polish People's Republic"
+],
+"successor": [
+"Q36"
+]
+},
+"Q212": {
+"alias": [
+"Ukrainia",
+"Ukraina",
+"Ukr.",
+"Ukraïna"
+],
+"iso3": "UKR",
+"label": [
+"Ukraine"
+]
+},
+"Q21203": {
+"alias": [
+"aw",
+"Country of Aruba",
+"Island of Aruba"
+],
+"demonym": [
+"Aruban"
+],
+"iso3": "ABW",
+"label": [
+"Aruba"
+]
+},
+"Q212056": {
+"alias": [
+"Bügd Nairamdakh Mongol Ard Uls",
+"Communist Mongolia",
+"People's Republic of Mongolia",
+"PR Mongolia",
+"Socialist Mongolia"
+],
+"label": [
+"Mongolian People's Republic"
+]
+},
+"Q212429": {
+"alias": [
+"European France",
+"European part of France",
+"France (part in Europe)",
+"mainland France"
+],
+"iso3": "FXX",
+"label": [
+"metropolitan France"
+]
+},
+"Q213": {
+"alias": [
+"Czechia",
+"the Czech Republic"
+],
+"demonym": [
+"Czech"
+],
+"iso3": "CZE",
+"label": [
+"Czech Republic"
+]
+},
+"Q214": {
+"alias": [
+"SVK",
+"SK",
+"Slovak Republic"
+],
+"demonym": [
+"Slovak"
+],
+"iso3": "SVK",
+"label": [
+"Slovakia"
+]
+},
+"Q215": {
+"alias": [
+"si",
+"svn",
+"Slovenija",
+"Republic of Slovenia",
+"slo"
+],
+"demonym": [
+"Slovene",
+"Slovenian"
+],
+"iso3": "SVN",
+"label": [
+"Slovenia"
+]
+},
+"Q216173": {
+"label": [
+"Free City of Danzig"
+],
+"successor": [
+"Q7318"
+]
+},
+"Q217": {
+"alias": [
+"Moldavia",
+"Republic of Moldova",
+"Republica Moldova"
+],
+"demonym": [
+"Moldavian",
+"Moldovan"
+],
+"iso3": "MDA",
+"label": [
+"Moldova"
+]
+},
+"Q218": {
+"alias": [
+"Roumania",
+"Rumania"
+],
+"demonym": [
+"Romanian"
+],
+"iso3": "ROU",
+"label": [
+"Romania"
+]
+},
+"Q2184": {
+"alias": [
+"Soviet Russia",
+"Communist Russia",
+"R.S.F.S.R.",
+"RSFSR",
+"Russian S.F.S.R.",
+"Russian SFSR",
+"Russian Socialist Federated Soviet Republic",
+"Russian Socialist Federative Soviet Republic",
+"Russian Soviet Federal Socialist Republic",
+"Russian Soviet Federated Socialist Republic",
+"Soviet Russian Republic",
+"the Russian SFSR"
+],
+"label": [
+"Russian Soviet Federative Socialist Republic"
+],
+"successor": [
+"Q159"
+]
+},
+"Q219": {
+"alias": [
+"Republic of Bulgaria",
+"Bulgarian Republic"
+],
+"demonym": [
+"Bulgarian"
+],
+"iso3": "BGR",
+"label": [
+"Bulgaria"
+]
+},
+"Q219060": {
+"alias": [
+"State of Palestine",
+"PSE"
+],
+"demonym": [
+"Palestinian"
+],
+"iso3": "PSE",
+"label": [
+"Palestine"
+]
+},
+"Q221": {
+"alias": [
+"Macedonia",
+"NM",
+"MK",
+"Makedonia",
+"MKD",
+"Former Yugoslav Republic of Macedonia",
+"FYR Macedonia",
+"Republic of Macedonia",
+"Republic of North Macedonia"
+],
+"demonym": [
+"Macedonian"
+],
+"iso3": "MKD",
+"label": [
+"North Macedonia"
+]
+},
+"Q2214985": {
+"label": [
+"Northern Liao"
+],
+"successor": [
+"Q5066"
+]
+},
+"Q222": {
+"alias": [
+"Republic of Albania",
+"People's Republic of Albania",
+"People's Socialist Republic of Albania",
+"Republika Popullore e Shqiperise",
+"Republika Popullore Socialiste e Shqiperise",
+"Shqipërisë"
+],
+"demonym": [
+"Albanian",
+"Albanians"
+],
+"iso3": "ALB",
+"label": [
+"Albania"
+]
+},
+"Q223": {
+"alias": [
+"GL",
+"GRL",
+"Groenland",
+"Kalaallit Nunaat",
+"Greenlandia"
+],
+"demonym": [
+"Greenlandic"
+],
+"iso3": "GRL",
+"label": [
+"Greenland"
+]
+},
+"Q223050": {
+"alias": [
+"stateless"
+],
+"label": [
+"statelessness"
+]
+},
+"Q224": {
+"alias": [
+"HR",
+"CRO",
+"RH",
+"HRV",
+"Republic of Croatia"
+],
+"demonym": [
+"Croatian"
+],
+"iso3": "HRV",
+"label": [
+"Croatia"
+]
+},
+"Q225": {
+"alias": [
+"ba",
+"B&H",
+"Bosnia & Herzegovina",
+"Bosnia and Hercegovina",
+"Bosnia-Herzegovina"
+],
+"demonym": [
+"Herzegovinian",
+"Bosnian"
+],
+"iso3": "BIH",
+"label": [
+"Bosnia and Herzegovina"
+]
+},
+"Q2268597": {
+"label": [
+"United Provinces of Central Italy"
+]
+},
+"Q227": {
+"alias": [
+"AZE",
+"Republic of Azerbaijan"
+],
+"demonym": [
+"Azerbaijani",
+"Azerbaijanis",
+"Azeris",
+"Azeri"
+],
+"iso3": "AZE",
+"label": [
+"Azerbaijan"
+]
+},
+"Q228": {
+"alias": [
+"Principality of Andorra",
+"Principality of the Valleys of Andorra"
+],
+"demonym": [
+"Andorran"
+],
+"iso3": "AND",
+"label": [
+"Andorra"
+]
+},
+"Q229": {
+"alias": [
+"Republic of Cyprus",
+"Greek Administration of Southern Cyprus",
+"Greek Cypriot State"
+],
+"demonym": [
+"Cypriot"
+],
+"iso3": "CYP",
+"label": [
+"Cyprus"
+]
+},
+"Q230": {
+"alias": [
+"Georgia (country)",
+"Sakartvelo",
+"Republic of Georgia",
+"Georgia (Sakartvelo)"
+],
+"demonym": [
+"Georgian"
+],
+"iso3": "GEO",
+"label": [
+"Georgia"
+]
+},
+"Q23000637": {
+"label": [
+"State of Brunswick"
+],
+"successor": [
+"Q1197"
+]
+},
+"Q2305208": {
+"alias": [
+"Russian Soviet Republic",
+"Soviet Russia",
+"RSFSR",
+"Russian SFSR",
+"Russian Soviet Federative Socialist Republic",
+"RFSR",
+"Russian Federative Republic",
+"Russian Federative Soviet Republic",
+"Russian FSR",
+"Soviet Republic of Russia"
+],
+"label": [
+"Russian Socialist Federative Soviet Republic"
+],
+"successor": [
+"Q2184",
+"Q15180"
+]
+},
+"Q232": {
+"alias": [
+"kz",
+"Qazaqstan",
+"Republic of Kazakhstan",
+"Republic of Qazaqstan"
+],
+"demonym": [
+"Kazakh",
+"Kazakhstani"
+],
+"iso3": "KAZ",
+"label": [
+"Kazakhstan"
+]
+},
+"Q233": {
+"alias": [
+"Republic of Malta"
+],
+"demonym": [
+"Maltese"
+],
+"iso3": "MLT",
+"label": [
+"Malta"
+]
+},
+"Q23408": {
+"iso3": "BVT",
+"label": [
+"Bouvet Island"
+]
+},
+"Q2347668": {
+"label": [
+"Libyan Arab Republic"
+],
+"successor": [
+"Q4843701"
+]
+},
+"Q235": {
+"alias": [
+"mc",
+"Fort-Hercule",
+"Mùnegu",
+"Principality and Diocese of Monaco",
+"Principality of Monaco",
+"Principato di Monaco",
+"Principatu de Mu̍negu",
+"Prinçipatu de Mùnegu",
+"Principauté de Monaco"
+],
+"demonym": [
+"Monacan",
+"Monégasque",
+"Monegasque"
+],
+"iso3": "MCO",
+"label": [
+"Monaco"
+]
+},
+"Q236": {
+"alias": [
+"Republic of Montenegro"
+],
+"demonym": [
+"Montenegrin"
+],
+"iso3": "MNE",
+"label": [
+"Montenegro"
+]
+},
+"Q23635": {
+"alias": [
+"Atlantic/Bermuda",
+"Barmuda",
+"Barmuda I.",
+"Barmuda Isl.",
+"Barmuda Islands",
+"Barmudas",
+"Bermoothes",
+"Bermuda Islands",
+"Bermudian Islands",
+"Colony of Bermuda",
+"Devil's Isles",
+"Isle of Devils",
+"Somers Islands",
+"Summer's Isles",
+"Summers' Isles",
+"Territory of Bermuda",
+"The Somers Isles",
+"Virgineola",
+"Somers Isles",
+"bm"
+],
+"demonym": [
+"Bermudan",
+"Bermudian"
+],
+"iso3": "BMU",
+"label": [
+"Bermuda"
+]
+},
+"Q237": {
+"alias": [
+"Vatican",
+"The Vatican",
+"Holy See",
+"Papal State",
+"Città del Vaticano",
+"State of Vatican City",
+"Stato della Città del Vaticano",
+"Status Civitatis Vaticanae",
+"Vatican City State"
+],
+"demonym": [
+"Vatican"
+],
+"iso3": "VAT",
+"label": [
+"Vatican City"
+]
+},
+"Q2370784": {
+"label": [
+"Shun dynasty"
+],
+"successor": [
+"Q8733"
+]
+},
+"Q2376315": {
+"alias": [
+"British Burma",
+"British Myanmar"
+],
+"label": [
+"British rule in Myanmar"
+]
+},
+"Q238": {
+"alias": [
+"sm",
+"Most Serene Republic of San Marino"
+],
+"demonym": [
+"Sammarinese"
+],
+"iso3": "SMR",
+"label": [
+"San Marino"
+]
+},
+"Q239755": {
+"alias": [
+"Provincia di Lubiana"
+],
+"label": [
+"Province of Ljubljana"
+]
+},
+"Q241": {
+"alias": [
+"Republic of Cuba",
+"cu"
+],
+"demonym": [
+"Cuban"
+],
+"iso3": "CUB",
+"label": [
+"Cuba"
+]
+},
+"Q2415901": {
+"alias": [
+"German Reich"
+],
+"label": [
+"allied-occupied Germany"
+]
+},
+"Q241748": {
+"alias": [
+"Servia",
+"Kraljevina Srbija",
+"Serbian Kingdom",
+"Serb Kingdom"
+],
+"label": [
+"Kingdom of Serbia"
+],
+"successor": [
+"Q15102440"
+]
+},
+"Q242": {
+"alias": [
+"bz"
+],
+"demonym": [
+"Belizean"
+],
+"iso3": "BLZ",
+"label": [
+"Belize"
+]
+},
+"Q243610": {
+"demonym": [
+"Ukrainian",
+"Ukrainians"
+],
+"label": [
+"Ukrainian People's Republic"
+],
+"successor": [
+"Q212"
+]
+},
+"Q243652": {
+"alias": [
+"Magyarországi Tanácsköztársaság",
+"Republic of Councils in Hungary",
+"Soviet Republic of Hungary"
+],
+"label": [
+"Hungarian Soviet Republic"
+],
+"successor": [
+"Q16985296"
+]
+},
+"Q244": {
+"alias": [
+"BAR",
+"Barbadoes",
+"bb"
+],
+"demonym": [
+"Barbadian"
+],
+"iso3": "BRB",
+"label": [
+"Barbados"
+]
+},
+"Q2451365": {
+"alias": [
+"Occupation of İzmir"
+],
+"label": [
+"occupation of Smyrna"
+],
+"successor": [
+"Q2949827"
+]
+},
+"Q2507497": {
+"label": [
+"National Legionary State"
+],
+"successor": [
+"Q203493"
+]
+},
+"Q251668": {
+"alias": [
+"old Province of Quebec",
+"Province de Quebec",
+"Province de Québec"
+],
+"label": [
+"Province of Quebec"
+],
+"successor": [
+"Q795427",
+"Q1134180",
+"Q7721124"
+]
+},
+"Q252": {
+"alias": [
+"id",
+"Republic of Indonesia"
+],
+"demonym": [
+"Indonesian"
+],
+"iso3": "IDN",
+"label": [
+"Indonesia"
+]
+},
+"Q25227": {
+"alias": [
+"AN",
+"AHO",
+"Antillen",
+"Dutch Antillean",
+"Dutch Antilles",
+"Dutch Antilles/West Indies",
+"ISO 3166-1:AN",
+"N.W.I.",
+"Nederlandse Antillen",
+"Netherland Antilles",
+"Netherland Antillies",
+"Netherlands Antillean",
+"Netherlands Antilleans",
+"Netherlands-Antilles",
+"The Netherlands Antilles"
+],
+"demonym": [
+"Dutch Antillean"
+],
+"iso3": "ANT",
+"label": [
+"Netherlands Antilles"
+]
+},
+"Q25228": {
+"alias": [
+"AIA",
+"ai",
+"Malliouhana"
+],
+"demonym": [
+"Anguillan"
+],
+"iso3": "AIA",
+"label": [
+"Anguilla"
+]
+},
+"Q25230": {
+"alias": [
+"gg",
+"GBG",
+"Lisia",
+"Bailiwick of Guernsey",
+"Bailliage de Guernesey",
+"Bailliage dé Guernési",
+"GB-GSY",
+"Giernési",
+"Great Britain Guernsey",
+"XA-GG"
+],
+"iso3": "GGY",
+"label": [
+"Guernsey"
+]
+},
+"Q25279": {
+"alias": [
+"Country of Curaçao",
+"Curacau",
+"Curaçoa",
+"Curazao",
+"Curaςao",
+"Curocao",
+"Island Territory of Curaçao",
+"ISO 3166-1:CW"
+],
+"demonym": [
+"Curaçaoan"
+],
+"iso3": "CUW",
+"label": [
+"Curaçao"
+]
+},
+"Q25305": {
+"alias": [
+"IVB",
+"vg",
+"B.V.I.",
+"BVI",
+"Virgin Islands of the United Kingdom",
+"Virgin Islands, United Kingdom"
+],
+"iso3": "VGB",
+"label": [
+"British Virgin Islands"
+]
+},
+"Q253094": {
+"label": [
+"Kingdom of Hungary"
+],
+"successor": [
+"Q28513",
+"Q25395037"
+]
+},
+"Q25362": {
+"alias": [
+"Saint-Barthélémy",
+"St. Barts",
+"Collectivite de Saint-Barthelemy",
+"Collectivité de Saint-Barthélemy",
+"Collectivity of Saint Barthelemy",
+"Collectivity of Saint Barthélemy",
+"Ile Saint-Barthelemy",
+"Ile Saint-Barthélemy",
+"Île Saint-Barthélemy",
+"Ouanalao",
+"Saint Barth",
+"Saint Barthélémy",
+"Saint Barths",
+"Saint Barts",
+"Saint Bartz",
+"St barthelemy",
+"St barths",
+"St barts",
+"St. Barth",
+"St. Barthelemy",
+"St. Barthélemy",
+"St. Barths"
+],
+"iso3": "BLM",
+"label": [
+"Saint Barthélemy"
+]
+},
+"Q25395037": {
+"label": [
+"Kingdom of Hungary"
+],
+"successor": [
+"Q516160"
+]
+},
+"Q258": {
+"alias": [
+"SA",
+"RSA",
+"R.S.A.",
+"Republic of South Africa",
+"zaf"
+],
+"demonym": [
+"South African"
+],
+"iso3": "ZAF",
+"label": [
+"South Africa"
+]
+},
+"Q2618621": {
+"iso3": "CTE",
+"label": [
+"Canton and Enderbury Islands"
+]
+},
+"Q262": {
+"alias": [
+"Djazaïr",
+"Dzayer",
+"People's Democratic Republic of Algeria"
+],
+"demonym": [
+"Algerian"
+],
+"iso3": "DZA",
+"label": [
+"Algeria"
+]
+},
+"Q26234937": {
+"label": [
+"First Syrian Republic"
+],
+"successor": [
+"Q146885"
+]
+},
+"Q26273": {
+"alias": [
+"Saint Martin",
+"Sint Maarten (Dutch part)",
+"St Martin",
+"SX",
+"NL-SX",
+"Saint Martin (Dutch part)",
+"Sint Martin",
+"St. Maarten",
+"sxm"
+],
+"demonym": [
+"St. Maartener"
+],
+"iso3": "SXM",
+"label": [
+"Sint Maarten"
+]
+},
+"Q265": {
+"alias": [
+"Republic of Uzbekistan"
+],
+"demonym": [
+"Uzbek",
+"Uzbekistani"
+],
+"iso3": "UZB",
+"label": [
+"Uzbekistan"
+]
+},
+"Q2685298": {
+"alias": [
+"RPR",
+"People's Republic of Romania",
+"People's Republic of Rumania",
+"PR Romania",
+"PR Rumania",
+"Republica Populară Romînă",
+"Romania PR",
+"Romanian PR"
+],
+"label": [
+"Romanian People's Republic"
+],
+"successor": [
+"Q842794"
+]
+},
+"Q268970": {
+"alias": [
+"German-Austria"
+],
+"label": [
+"Republic of German-Austria"
+],
+"successor": [
+"Q140359",
+"Q172579",
+"Q518101",
+"Q718374"
+]
+},
+"Q26988": {
+"alias": [
+"ck",
+"Hervey Islands",
+"Cook Group"
+],
+"demonym": [
+"Cook Islander"
+],
+"iso3": "COK",
+"label": [
+"Cook Islands"
+]
+},
+"Q27": {
+"alias": [
+"Republic of Ireland",
+"Southern Ireland",
+"Irish Republic"
+],
+"demonym": [
+"Irish"
+],
+"iso3": "IRL",
+"label": [
+"Ireland"
+]
+},
+"Q27306": {
+"demonym": [
+"Prussian"
+],
+"label": [
+"Kingdom of Prussia"
+],
+"successor": [
+"Q161036"
+]
+},
+"Q27561": {
+"alias": [
+"BES islands",
+"Bonaire, Saint Eustatius and Saba"
+],
+"iso3": "BES",
+"label": [
+"Caribbean Netherlands"
+]
+},
+"Q28": {
+"demonym": [
+"Hungarian"
+],
+"iso3": "HUN",
+"label": [
+"Hungary"
+]
+},
+"Q28025": {
+"alias": [
+"Ryukyu"
+],
+"label": [
+"Ryukyu Kingdom"
+],
+"successor": [
+"Q707474",
+"Q60995832"
+]
+},
+"Q284568": {
+"alias": [
+"Libia italiana"
+],
+"label": [
+"Italian Libya"
+],
+"successor": [
+"Q3518801",
+"Q16953965"
+]
+},
+"Q28513": {
+"alias": [
+"Austria",
+"Austria Hungary",
+"Austria-Hungary",
+"Austro-Hungarian Empire",
+"Austro-Hungarian Monarchy",
+"Dual Monarchy",
+"Monarchy of Austria-Hungary",
+"The Kingdoms and Lands Represented in the Imperial Council and the Lands of the Holy Hungarian Crown of St. Stephen",
+"Monarchy of Austria–Hungary"
+],
+"label": [
+"Austria–Hungary"
+],
+"successor": [
+"Q33946",
+"Q140359",
+"Q203493",
+"Q207272",
+"Q268970",
+"Q600018",
+"Q695448",
+"Q718374"
+]
+},
+"Q2895": {
+"alias": [
+"BSSR",
+"Soviet Belarus",
+"Belarusian Soviet Socialist Republic",
+"Belarusian SSR",
+"Belorussian S.S.R.",
+"Belorussian Soviet Socialist Republic",
+"Belorussian SSR",
+"Belorusskaya SSR",
+"Bielaruskaja Savieckaja Sacyjalistyčnaja Respublika",
+"Byelorussian S.S.R.",
+"Byelorussian SSR",
+"Byelorusskaya Sovyetskaya Sotsialisticheskaya Respublika",
+"Communist Belarus",
+"Soviet Belorussia",
+"Soviet Byelorussia",
+"White Russian Soviet Socialist Republic",
+"Беларуская Савецкая Сацыялістычная Рэспубліка",
+"Белорусская Советская Социалистическая Республика",
+"Белорусская ССР"
+],
+"iso3": "BYS",
+"label": [
+"Byelorussian Soviet Socialist Republic"
+]
+},
+"Q29": {
+"alias": [
+"Kingdom of Spain"
+],
+"demonym": [
+"Spanish",
+"Spaniard"
+],
+"iso3": "ESP",
+"label": [
+"Spain"
+]
+},
+"Q2935756": {
+"label": [
+"Canada East"
+],
+"successor": [
+"Q176"
+]
+},
+"Q2949827": {
+"alias": [
+"Ankara Government",
+"Grand National Assembly government",
+"the Grand National Assembly government"
+],
+"label": [
+"Government of the Grand National Assembly"
+],
+"successor": [
+"Q727409"
+]
+},
+"Q29520": {
+"alias": [
+"Chung-kuo",
+"Middle Kingdom",
+"Zhongguo",
+"Cathay",
+"Chunghwa",
+"Zhonghua",
+"Katay",
+"Celestial Kingdom",
+"Khitai",
+"All under Heaven",
+"Central Kingdom",
+"Chung-hua",
+"Flowery Kingdom",
+"Sinae",
+"Tianxia"
+],
+"demonym": [
+"Chinese"
+],
+"label": [
+"China"
+]
+},
+"Q298": {
+"alias": [
+"CHI",
+"Republic of Chile"
+],
+"demonym": [
+"Chilean"
+],
+"iso3": "CHL",
+"label": [
+"Chile"
+]
+},
+"Q29999": {
+"alias": [
+"Kingdom of Netherlands",
+"Netherlands",
+"the Netherlands",
+"Nederlanden"
+],
+"demonym": [
+"Dutch"
+],
+"iso3": "NLD",
+"label": [
+"Kingdom of the Netherlands"
+]
+},
+"Q30": {
+"alias": [
+"the United States",
+"United States of America",
+"the USA",
+"Murica",
+"Merica",
+"'Murica",
+"the States",
+"the U.S.",
+"the U.S. of A",
+"the U.S. of America",
+"the U.S.A.",
+"the United States of America",
+"the US",
+"the US of A",
+"the US of America",
+"U. S.",
+"U. S. A.",
+"U.S. of America",
+"US of A",
+"US of America"
+],
+"demonym": [
+"American",
+"Americans"
+],
+"iso3": "USA",
+"label": [
+"United States"
+]
+},
+"Q30623": {
+"alias": [
+"Manchuria",
+"Empire of Great Manchuria",
+"Empire of Manchuria",
+"Great Manchuria",
+"Manchu state",
+"Manshu-koku",
+"Manzhouguo",
+"State of Manchuria",
+"Manchoutikuo",
+"Manzhou Diguo",
+"Manzhoudiguo"
+],
+"label": [
+"Manchukuo"
+],
+"successor": [
+"Q13426199",
+"Q15132619"
+]
+},
+"Q30971": {
+"alias": [
+"pf",
+"French Oceania",
+"French Establishments in Oceania",
+"French Settlements in Oceania",
+"Territory of French Polynesia"
+],
+"demonym": [
+"French Polynesian"
+],
+"iso3": "PYF",
+"label": [
+"French Polynesia"
+]
+},
+"Q31": {
+"alias": [
+"Kingdom of Belgium"
+],
+"demonym": [
+"Belgian"
+],
+"iso3": "BEL",
+"label": [
+"Belgium"
+]
+},
+"Q31057": {
+"alias": [
+"Norfolk Island, Australia",
+"Norfolk Island, Other Territories",
+"Norfolk Island, Other Territories, Australia",
+"Territory of Norfolk Island"
+],
+"demonym": [
+"Norfolk Islander",
+"Norfolk Islanders"
+],
+"iso3": "NFK",
+"label": [
+"Norfolk Island"
+]
+},
+"Q31063": {
+"alias": [
+"cx",
+"Christmas Island, Other Territories",
+"Christmas Island, Other Territories, Australia",
+"Territory of Christmas Island"
+],
+"demonym": [
+"Christmas Islanders",
+"Christmas Islander"
+],
+"iso3": "CXR",
+"label": [
+"Christmas Island"
+]
+},
+"Q3112669": {
+"label": [
+"Interim Government of Iran"
+],
+"successor": [
+"Q17175135"
+]
+},
+"Q31454": {
+"label": [
+"Kingdom of Libya"
+],
+"successor": [
+"Q2347668",
+"Q17435890"
+]
+},
+"Q31747": {
+"alias": [
+"Saorstát Éireann"
+],
+"demonym": [
+"Irish"
+],
+"label": [
+"Irish Free State"
+],
+"successor": [
+"Q27"
+]
+},
+"Q31890709": {
+"iso3": "ASC",
+"label": [
+"Ascension"
+]
+},
+"Q319586": {
+"alias": [
+"Ecclesiastical principality of Basel"
+],
+"label": [
+"Prince-Bishopric of Basel"
+]
+},
+"Q32": {
+"alias": [
+"Grand Duchy of Luxembourg"
+],
+"demonym": [
+"Luxembourgish",
+"Luxembourgian"
+],
+"iso3": "LUX",
+"label": [
+"Luxembourg"
+]
+},
+"Q326029": {
+"alias": [
+"Brunswick",
+"Braunschweig",
+"Duchy of Braunschweig"
+],
+"label": [
+"Duchy of Brunswick"
+],
+"successor": [
+"Q648297"
+]
+},
+"Q33": {
+"alias": [
+"Finnia",
+"Land of Thousand Lakes",
+"Republic of Finland",
+"Republiken Finland",
+"Suomen tasavalta",
+"fi"
+],
+"demonym": [
+"Finn",
+"Finnish"
+],
+"iso3": "FIN",
+"label": [
+"Finland"
+]
+},
+"Q334": {
+"alias": [
+"Garden City",
+"sg",
+"Lion City",
+"Singapore City",
+"Republic of Singapore",
+"S'pore"
+],
+"demonym": [
+"Singaporean"
+],
+"iso3": "SGP",
+"label": [
+"Singapore"
+]
+},
+"Q33788": {
+"alias": [
+"New Cal",
+"Territory of New Caledonia and Dependencies"
+],
+"demonym": [
+"New Caledonian",
+"New Caledonians"
+],
+"iso3": "NCL",
+"label": [
+"New Caledonia"
+]
+},
+"Q33946": {
+"alias": [
+"cs",
+"TCH",
+"Československo",
+"Czecho-Slovakia",
+"Federation of Czechoslovakia",
+"People's Republic of Czechoslovakia"
+],
+"demonym": [
+"Czechoslovak"
+],
+"iso3": "CSK",
+"label": [
+"Czechoslovakia"
+]
+},
+"Q34": {
+"alias": [
+"Kingdom of Sweden",
+"se",
+"Swedish Kingdom"
+],
+"demonym": [
+"Swedish"
+],
+"iso3": "SWE",
+"label": [
+"Sweden"
+]
+},
+"Q34020": {
+"alias": [
+"nu"
+],
+"demonym": [
+"Niuean"
+],
+"iso3": "NIU",
+"label": [
+"Niue"
+]
+},
+"Q3405693": {
+"alias": [
+"Ser",
+"Cerq",
+"Sèr"
+],
+"iso3": "CRQ",
+"label": [
+"Sark"
+]
+},
+"Q34266": {
+"alias": [
+"Russia",
+"Tsarist Russia",
+"Rusia",
+"Rossia",
+"Empire of Russia",
+"Imperial Russia",
+"Moscovy",
+"Moscovy or Russia",
+"Russia or Moscovy"
+],
+"demonym": [
+"Russian"
+],
+"label": [
+"Russian Empire"
+],
+"successor": [
+"Q139319"
+]
+},
+"Q3433694": {
+"alias": [
+"Tripolitania Italiana"
+],
+"label": [
+"Italian Tripolitania"
+]
+},
+"Q34617": {
+"alias": [
+"Territorial Collectivity of Saint Pierre and Miquelon",
+"Saint-Pierre & Miquelon",
+"Saint-Pierre and Miquelon",
+"St Pierre & Miquelon",
+"St Pierre and Miquelon",
+"St-Pierre & Miquelon",
+"St. Pierre & Miquelon",
+"St. Pierre and Miquelon",
+"St.-Pierre & Miquelon",
+"St.-Pierre and Miquelon",
+"pm",
+"FR-PM",
+"Saint Pierre & Miquelon"
+],
+"iso3": "SPM",
+"label": [
+"Saint Pierre and Miquelon"
+]
+},
+"Q347": {
+"alias": [
+"li",
+"FL",
+"Principality of Liechtenstein"
+],
+"demonym": [
+"Liechtensteiner"
+],
+"iso3": "LIE",
+"label": [
+"Liechtenstein"
+]
+},
+"Q35": {
+"alias": [
+"Danmark",
+"Dania",
+"TAN",
+"dk",
+"Danemark",
+"Denmark proper",
+"metropolitan Denmark"
+],
+"demonym": [
+"Danish",
+"Dane"
+],
+"iso3": "DNK",
+"label": [
+"Denmark"
+]
+},
+"Q35086": {
+"alias": [
+"South Georgia",
+"South Sandwich Islands",
+"gs",
+"SGSSI",
+"South Georgia and South Sandwich Islands"
+],
+"demonym": [
+"South Georgian",
+"South Sandwich Islander"
+],
+"iso3": "SGS",
+"label": [
+"South Georgia and the South Sandwich Islands"
+]
+},
+"Q3518801": {
+"alias": [
+"Military Territory of Fezzan-Ghadames",
+"Territoire Militaire du Fezzan-Ghadames",
+"Territoire Militaire du Fezzan-Ghadamès"
+],
+"label": [
+"Fezzan-Ghadames"
+]
+},
+"Q35555": {
+"alias": [
+"Wallis & Futuna",
+"Wallis and Futuna Islands"
+],
+"demonym": [
+"Futunan",
+"Wallisian"
+],
+"iso3": "WLF",
+"label": [
+"Wallis and Futuna"
+]
+},
+"Q35672": {
+"alias": [
+"pn",
+"Occas Island",
+"Pitcairn, Henderson, Ducie and Oeno Islands"
+],
+"demonym": [
+"Pitcairn Islander"
+],
+"iso3": "PCN",
+"label": [
+"Pitcairn Islands"
+]
+},
+"Q3591815": {
+"alias": [
+"Iceland",
+"Governorate-General of Iceland"
+],
+"label": [
+"Governorate of Iceland"
+],
+"successor": [
+"Q16427214"
+]
+},
+"Q36": {
+"alias": [
+"Republic of Poland"
+],
+"demonym": [
+"Polish"
+],
+"iso3": "POL",
+"label": [
+"Poland"
+]
+},
+"Q36004": {
+"alias": [
+"Cocos Islands",
+"cc",
+"Keeling Islands",
+"Territory of the Cocos (Keeling) Islands"
+],
+"iso3": "CCK",
+"label": [
+"Cocos (Keeling) Islands"
+]
+},
+"Q36704": {
+"demonym": [
+"Yugoslav"
+],
+"label": [
+"Yugoslavia"
+],
+"successor": [
+"Q838261",
+"Q10860602"
+]
+},
+"Q36823": {
+"alias": [
+"tk",
+"Tokelau Islands",
+"Union Islands"
+],
+"demonym": [
+"Tokelauan"
+],
+"iso3": "TKL",
+"label": [
+"Tokelau"
+]
+},
+"Q37": {
+"alias": [
+"Republic of Lithuania"
+],
+"demonym": [
+"Lithuanian"
+],
+"iso3": "LTU",
+"label": [
+"Lithuania"
+]
+},
+"Q37024": {
+"alias": [
+"Serbia-Montenegro",
+"State Union of Serbia and Montenegro"
+],
+"demonym": [
+"Serbo-Montenegrin"
+],
+"iso3": "SCG",
+"label": [
+"Serbia and Montenegro"
+]
+},
+"Q370372": {
+"label": [
+"Emirate of Cyrenaica"
+]
+},
+"Q3769": {
+"alias": [
+"Guiana",
+"Guyane",
+"Guiana, France"
+],
+"demonym": [
+"French Guianese",
+"Guianese"
+],
+"iso3": "GUF",
+"label": [
+"French Guiana"
+]
+},
+"Q38": {
+"alias": [
+"Italian Republic",
+"Republic of Italy"
+],
+"demonym": [
+"Italian"
+],
+"iso3": "ITA",
+"label": [
+"Italy"
+]
+},
+"Q39": {
+"alias": [
+"Swiss",
+"Confoederatio Helvetica",
+"Swiss Confederation"
+],
+"demonym": [
+"Swiss"
+],
+"iso3": "CHE",
+"label": [
+"Switzerland"
+]
+},
+"Q398": {
+"alias": [
+"bh",
+"Bahrein Islands",
+"Dawlat al-Bahrain",
+"ISO 3166-1:BH",
+"Kingdom of Bahrain",
+"Mamlakat al-Baḥrayn"
+],
+"demonym": [
+"Bahraini"
+],
+"iso3": "BHR",
+"label": [
+"Bahrain"
+]
+},
+"Q399": {
+"alias": [
+"Hayastan",
+"Hayastani Hanrapetut’yun",
+"Republic of Armenia",
+"Հայաստան"
+],
+"demonym": [
+"Armenian"
+],
+"iso3": "ARM",
+"label": [
+"Armenia"
+]
+},
+"Q40": {
+"alias": [
+"Republic of Austria"
+],
+"demonym": [
+"Austrian"
+],
+"iso3": "AUT",
+"label": [
+"Austria"
+]
+},
+"Q403": {
+"alias": [
+"RS",
+"Republic of Serbia"
+],
+"demonym": [
+"Serbian"
+],
+"iso3": "SRB",
+"label": [
+"Serbia"
+]
+},
+"Q407199": {
+"alias": [
+"Palestine",
+"Palestinian Territory",
+"West Bank and Gaza",
+"Occupied Palestinian Territory",
+"oPt"
+],
+"iso3": "PSE",
+"label": [
+"Occupied Palestinian territory"
+]
+},
+"Q408": {
+"alias": [
+"Down Under",
+"Oz",
+"Stria",
+"Commonwealth of Australia",
+"New Holland",
+"Straya",
+"Nova Hollandia",
+"'Straya",
+"Aussieland",
+"New Hollandia",
+"Stralia",
+"The Commonwealth of Australia"
+],
+"demonym": [
+"Australian",
+"Aussie",
+"Aussies",
+"Australians"
+],
+"iso3": "AUS",
+"label": [
+"Australia"
+]
+},
+"Q41": {
+"alias": [
+"Hellas",
+"el",
+"gr",
+"Hellenic Republic",
+"Ellada",
+"Greek Republic",
+"Hellas, Greece"
+],
+"demonym": [
+"Greek"
+],
+"iso3": "GRC",
+"label": [
+"Greece"
+]
+},
+"Q41304": {
+"alias": [
+"Germany",
+"German Reich",
+"German People's State",
+"German Republic",
+"Republic of Germany",
+"Weimar Germany"
+],
+"label": [
+"Weimar Republic"
+],
+"successor": [
+"Q7318",
+"Q216173"
+]
+},
+"Q414": {
+"alias": [
+"Argentine Republic",
+"Republic of Argentina",
+"Republica Argentina"
+],
+"demonym": [
+"Argentine",
+"Argentinian"
+],
+"iso3": "ARG",
+"label": [
+"Argentina"
+]
+},
+"Q419": {
+"alias": [
+"per",
+"pe",
+"Republic of Peru",
+"Republica del Peru"
+],
+"demonym": [
+"Peruvian"
+],
+"iso3": "PER",
+"label": [
+"Peru"
+]
+},
+"Q423": {
+"alias": [
+"DPR Korea",
+"kp",
+"Democratic People's Republic of Korea",
+"DPRK",
+"N. Korea"
+],
+"demonym": [
+"North Korean"
+],
+"iso3": "PRK",
+"label": [
+"North Korea"
+]
+},
+"Q424": {
+"alias": [
+"Kamboja",
+"Kingdom of Cambodia",
+"kh",
+"Camboya",
+"Campuchia",
+"Kambodzha",
+"Kampuchea"
+],
+"demonym": [
+"Cambodian"
+],
+"iso3": "KHM",
+"label": [
+"Cambodia"
+]
+},
+"Q43": {
+"alias": [
+"Republic of Turkey",
+"Republic of Türkiye"
+],
+"demonym": [
+"Turkish"
+],
+"iso3": "TUR",
+"label": [
+"Turkey"
+]
+},
+"Q430161": {
+"alias": [
+"Czechoslovak National Liberation Committee",
+"Provisional Government of Czechoslovakia"
+],
+"label": [
+"Czechoslovak government-in-exile"
+],
+"successor": [
+"Q2454585"
+]
+},
+"Q43210": {
+"label": [
+"Burgenland"
+]
+},
+"Q43287": {
+"alias": [
+"German Reich",
+"Imperial Germany",
+"Second Reich",
+"German Empire (1871-1918)"
+],
+"demonym": [
+"German"
+],
+"label": [
+"German Empire"
+],
+"successor": [
+"Q41304"
+]
+},
+"Q43448": {
+"alias": [
+"🇮🇴",
+"io",
+"BIOT",
+"The British Indian Ocean Territory"
+],
+"demonym": [
+"British"
+],
+"iso3": "IOT",
+"label": [
+"British Indian Ocean Territory"
+]
+},
+"Q4397920": {
+"label": [
+"Russia Eastern Outskirts"
+]
+},
+"Q4398229": {
+"label": [
+"Russian State"
+],
+"successor": [
+"Q4397920",
+"Q4533605"
+]
+},
+"Q45": {
+"alias": [
+"POR",
+"Portuguese Republic"
+],
+"demonym": [
+"Portuguese"
+],
+"iso3": "PRT",
+"label": [
+"Portugal"
+]
+},
+"Q4533605": {
+"alias": [
+"South of Russia"
+],
+"label": [
+"South Russia"
+],
+"successor": [
+"Q2184",
+"Q133356",
+"Q1436243"
+]
+},
+"Q4628": {
+"alias": [
+"the Faroe Islands",
+"🇫🇴",
+"Færøerne",
+"Færøyene",
+"Farre",
+"fo",
+"Faeroes",
+"Sheep Islands",
+"Faroes",
+"Atlantic/Faroe",
+"Faer Oer",
+"Fær Øer",
+"Færeyjar",
+"Faeroe Is",
+"Faeroe Islands",
+"Faeroe Isles",
+"Faeroer",
+"Færøer",
+"Faeroerne",
+"Færoes",
+"Faeroyene",
+"Far Oer",
+"Fareo islands",
+"Faroe Island",
+"Faröe Islands",
+"Faroe Isles",
+"Faroer",
+"Färöer",
+"Faroese Islands",
+"Farre I.",
+"Farre Is.",
+"Farre Isl.",
+"Farre Islands",
+"Foroyar",
+"Føroyar",
+"the Faeroe Islands"
+],
+"iso3": "FRO",
+"label": [
+"Faroe Islands"
+]
+},
+"Q47863": {
+"alias": [
+"Midway",
+"Midway Island",
+"Midway Islands"
+],
+"iso3": "MID",
+"label": [
+"Midway Atoll"
+]
+},
+"Q4948": {
+"alias": [
+"Venice",
+"Duchy of Venetia",
+"Most Serene Republic of Venice",
+"Republic of Saint Mark",
+"Republic of St. Mark",
+"Republic of Venezia",
+"Republic Venice",
+"Repulic of Venice",
+"Serenìsima Repùblega de Venèsia",
+"Serenissima Repubblica di Venezia",
+"The Most Serene Republic of Venice",
+"The Republic of Venice",
+"The Serenissima",
+"Venetian Empire",
+"Venetian Republic",
+"Venezia Republic",
+"Venice Republic"
+],
+"demonym": [
+"Venetian"
+],
+"label": [
+"Republic of Venice"
+],
+"successor": [
+"Q86673759",
+"Q116641556"
+]
+},
+"Q4958": {
+"alias": [
+"Liao",
+"Great Liao",
+"Qidan",
+"Greater Liao",
+"Khitan Empire",
+"Liao Empire",
+"Mos diau-d kitai",
+"Mos Jælud",
+"Qidan State",
+"Liao State"
+],
+"label": [
+"Liao dynasty"
+],
+"successor": [
+"Q5066",
+"Q862304",
+"Q2214985"
+]
+},
+"Q5066": {
+"alias": [
+"Great Jin",
+"Da Jin",
+"Jin Dynasty",
+"Jin Chao",
+"Jurchen dynasty",
+"Kin dynasty",
+"Jin Empire",
+"Chin dynasty",
+"Chin Dynasty",
+"Chin Empire",
+"Great Chin Empire",
+"Great Jin Empire",
+"Jurchen Chin dynasty",
+"Jurchen Chin Dynasty",
+"Jurchen Dynasty",
+"Jurchen Jin",
+"Jurchen Jin dynasty",
+"Jurchen Jin Dynasty",
+"Kin Dynasty",
+"Ta Chin",
+"Jurchen Chin Empire",
+"Jurchen Jin Empire"
+],
+"label": [
+"Jin dynasty"
+],
+"successor": [
+"Q12557"
+]
+},
+"Q51": {
+"demonym": [
+"Antarctican"
+],
+"iso3": "ATA",
+"label": [
+"Antarctica"
+]
+},
+"Q516160": {
+"alias": [
+"Hungarian People's Republic"
+],
+"label": [
+"First Hungarian Republic"
+],
+"successor": [
+"Q243652",
+"Q16985296"
+]
+},
+"Q518101": {
+"alias": [
+"Republic of Austria",
+"Republik Österreich",
+"Erste österreichische Republik",
+"First Austrian Republic"
+],
+"label": [
+"First Republic of Austria"
+],
+"successor": [
+"Q176495"
+]
+},
+"Q521206": {
+"label": [
+"Sopron County"
+]
+},
+"Q533534": {
+"alias": [
+"Austrian Lands",
+"The Kingdoms and Lands Represented in the Imperial Council"
+],
+"demonym": [
+"Austrian"
+],
+"label": [
+"Cisleithania"
+],
+"successor": [
+"Q140359",
+"Q207272",
+"Q268970"
+]
+},
+"Q55": {
+"alias": [
+"NL",
+"de Nederlanden",
+"NLD",
+"Nederlanden",
+"Holland",
+"the Netherlands",
+"Nederland"
+],
+"demonym": [
+"Dutch"
+],
+"label": [
+"Netherlands"
+]
+},
+"Q55300": {
+"alias": [
+"SBZ",
+"Germany (Territory under Allied occupation, 1945-1955 : Russian Zone)",
+"Soviet occupation zone in Germany",
+"Sowjetische Besatzungszone"
+],
+"label": [
+"Soviet occupation zone of Germany"
+],
+"successor": [
+"Q16957"
+]
+},
+"Q55304": {
+"alias": [
+"American Zone of Occupation in Germany",
+"AMZON",
+"U.S. occupation zone, Germany",
+"US Zone of Occupation, Germany"
+],
+"label": [
+"American occupation zone in Germany"
+]
+},
+"Q55306": {
+"label": [
+"British occupation zone in Germany"
+]
+},
+"Q55309": {
+"label": [
+"French occupation zone in Germany"
+],
+"successor": [
+"Q569998"
+]
+},
+"Q56282578": {
+"label": [
+"Uryankhay Republic"
+],
+"successor": [
+"Q56282586"
+]
+},
+"Q56282586": {
+"label": [
+"Uryankhay Krai"
+],
+"successor": [
+"Q816709"
+]
+},
+"Q5689": {
+"alias": [
+"Ahvenanmaa",
+"Aland Islands",
+"Aland Isles",
+"Åland region",
+"ax",
+"Aaland",
+"Aaland Islands",
+"Åland Islands",
+"Aland"
+],
+"iso3": "ALA",
+"label": [
+"Åland"
+]
+},
+"Q574": {
+"alias": [
+"Democratic Republic of Timor-Leste",
+"East Timor",
+"TL"
+],
+"demonym": [
+"East Timorese"
+],
+"iso3": "TLS",
+"label": [
+"Timor-Leste"
+]
+},
+"Q5785": {
+"alias": [
+"Caymans",
+"CAY",
+"ky"
+],
+"demonym": [
+"Caymanian"
+],
+"iso3": "CYM",
+"label": [
+"Cayman Islands"
+]
+},
+"Q600018": {
+"alias": [
+"Horthy era",
+"Horthy system",
+"Regency Hungary",
+"Horthy regency"
+],
+"label": [
+"Kingdom of Hungary"
+],
+"successor": [
+"Q940741"
+]
+},
+"Q60995832": {
+"label": [
+"Ryūkyū Province"
+]
+},
+"Q615902": {
+"label": [
+"Kingdom of Finland"
+],
+"successor": [
+"Q33"
+]
+},
+"Q616992": {
+"alias": [
+"Kingdom of Montenegro"
+],
+"label": [
+"Governorate of Montenegro"
+],
+"successor": [
+"Q16838852"
+]
+},
+"Q6250": {
+"alias": [
+"Southern Provinces",
+"West Sahara",
+"Spanish Sahara"
+],
+"iso3": "ESH",
+"label": [
+"Western Sahara"
+]
+},
+"Q625380": {
+"alias": [
+"John Zápolya's Hungarian Kingdom"
+],
+"label": [
+"Eastern Hungarian Kingdom"
+],
+"successor": [
+"Q655621"
+]
+},
+"Q62633": {
+"alias": [
+"Finland"
+],
+"label": [
+"Grand Duchy of Finland"
+],
+"successor": [
+"Q615902",
+"Q1811029"
+]
+},
+"Q63158027": {
+"alias": [
+"Iran",
+"Persia",
+"Guarded Domains of Persia",
+"Qajar Empire",
+"Qajar Persia",
+"Sublime State of Persia"
+],
+"label": [
+"Qajar Iran"
+],
+"successor": [
+"Q107258515"
+]
+},
+"Q648297": {
+"alias": [
+"Brunswick"
+],
+"label": [
+"Free State of Brunswick"
+],
+"successor": [
+"Q23000637"
+]
+},
+"Q655621": {
+"demonym": [
+"Transylvanian"
+],
+"label": [
+"Principality of Transylvania"
+]
+},
+"Q657": {
+"alias": [
+"GUM",
+"CHA",
+"td",
+"Republic of Chad"
+],
+"demonym": [
+"Chadian"
+],
+"iso3": "TCD",
+"label": [
+"Chad"
+]
+},
+"Q664": {
+"alias": [
+"nz",
+"Dominion of New Zealand",
+"Aotearoa New Zealand"
+],
+"demonym": [
+"New Zealand",
+"New Zealander"
+],
+"iso3": "NZL",
+"label": [
+"New Zealand"
+]
+},
+"Q668": {
+"alias": [
+"Hindustan",
+"Bharata",
+"Tianzhu",
+"Hindoostan",
+"Al Hind",
+"Bharatvarsh",
+"Tenjiku",
+"Bharat Ganarajya",
+"Indostan",
+"Republic of India"
+],
+"demonym": [
+"Indian"
+],
+"iso3": "IND",
+"label": [
+"India"
+]
+},
+"Q672": {
+"alias": [
+"tv",
+"TUV",
+"Ellice Islands"
+],
+"demonym": [
+"Tuvaluan"
+],
+"iso3": "TUV",
+"label": [
+"Tuvalu"
+]
+},
+"Q678": {
+"alias": [
+"to",
+"TGA",
+"Kingdom of Tonga",
+"Tonga Islands",
+"Friendly Islands"
+],
+"demonym": [
+"Tongan"
+],
+"iso3": "TON",
+"label": [
+"Tonga"
+]
+},
+"Q683": {
+"alias": [
+"ws",
+"SAM",
+"Western Samoa",
+"Independent State of Samoa"
+],
+"demonym": [
+"Samoan"
+],
+"iso3": "WSM",
+"label": [
+"Samoa"
+]
+},
+"Q684030": {
+"alias": [
+"Kneževina Srbija",
+"Serb Principality",
+"Serbian Principality"
+],
+"label": [
+"Principality of Serbia"
+],
+"successor": [
+"Q241748"
+]
+},
+"Q685": {
+"alias": [
+"the Solomon Islands",
+"SOL",
+"sb"
+],
+"demonym": [
+"Solomon Islands",
+"Solomon Islander"
+],
+"iso3": "SLB",
+"label": [
+"Solomon Islands"
+]
+},
+"Q686": {
+"alias": [
+"van",
+"VAN",
+"vu",
+"Republic of Vanuatu",
+"vut"
+],
+"demonym": [
+"Vanuatuan",
+"Vanuatuans",
+"Ni-Vanuatu"
+],
+"iso3": "VUT",
+"label": [
+"Vanuatu"
+]
+},
+"Q691": {
+"alias": [
+"Independent State of Papua New Guinea"
+],
+"demonym": [
+"Papua New Guinean"
+],
+"iso3": "PNG",
+"label": [
+"Papua New Guinea"
+]
+},
+"Q6934483": {
+"label": [
+"multi-party period in Turkish history"
+]
+},
+"Q695": {
+"alias": [
+"Belau",
+"pw",
+"Pellew",
+"Peeloo",
+"Pelew",
+"Pelew islands",
+"Republic of Belau",
+"Republic of Palau"
+],
+"demonym": [
+"Palauan"
+],
+"iso3": "PLW",
+"label": [
+"Palau"
+]
+},
+"Q695448": {
+"alias": [
+"Lajtabansag"
+],
+"label": [
+"Lajtabánság"
+],
+"successor": [
+"Q43210",
+"Q521206"
+]
+},
+"Q697": {
+"alias": [
+"Pleasant Island",
+"Naoero",
+"Republic of Nauru",
+"Republic of Naoero"
+],
+"demonym": [
+"Nauruan"
+],
+"iso3": "NRU",
+"label": [
+"Nauru"
+]
+},
+"Q702": {
+"alias": [
+"Micronesia",
+"FSM",
+"fm",
+"Fed. Sts. Micronesia",
+"Fed. Sts. of Micronesia",
+"Federated States of Micronesia, FSM"
+],
+"demonym": [
+"Micronesian"
+],
+"iso3": "FSM",
+"label": [
+"Federated States of Micronesia"
+]
+},
+"Q707474": {
+"alias": [
+"Ryūkyū Han"
+],
+"label": [
+"Ryūkyū Domain"
+],
+"successor": [
+"Q766445"
+]
+},
+"Q709": {
+"alias": [
+"Republic of the Marshall Islands",
+"mh"
+],
+"demonym": [
+"Marshallese"
+],
+"iso3": "MHL",
+"label": [
+"Marshall Islands"
+]
+},
+"Q710": {
+"alias": [
+"ki",
+"Republic of Kiribati"
+],
+"demonym": [
+"I-Kiribati"
+],
+"iso3": "KIR",
+"label": [
+"Kiribati"
+]
+},
+"Q711": {
+"alias": [
+"Mongol State",
+"State of Mongolia"
+],
+"demonym": [
+"Mongol",
+"Mongolian"
+],
+"iso3": "MNG",
+"label": [
+"Mongolia"
+]
+},
+"Q712": {
+"alias": [
+"Viti",
+"fj",
+"Fijī",
+"Fijī Gaṇarājya",
+"Matanitu Tugalala o Viti",
+"Republic of Fiji",
+"Republic of the Fiji Islands"
+],
+"demonym": [
+"Fijian"
+],
+"iso3": "FJI",
+"label": [
+"Fiji"
+]
+},
+"Q713750": {
+"alias": [
+"Bonn Republic",
+"Second German Republic",
+"BR Dtld.",
+"Federal Republic of Germany (1949–1990)",
+"West-Deutschland"
+],
+"demonym": [
+"West German"
+],
+"label": [
+"West Germany"
+],
+"successor": [
+"Q183"
+]
+},
+"Q717": {
+"alias": [
+"Republic of Venezuela",
+"Bolivarian Republic of Venezuela",
+"BR Venezuela"
+],
+"demonym": [
+"Venezuelan",
+"Venezuelans"
+],
+"iso3": "VEN",
+"label": [
+"Venezuela"
+]
+},
+"Q718374": {
+"alias": [
+"Negara Slovene,Croat dan Serb"
+],
+"label": [
+"State of Slovenes, Croats and Serbs"
+],
+"successor": [
+"Q15102440"
+]
+},
+"Q727409": {
+"alias": [
+"Republic of Turkey",
+"single-party period of the Republic of Turkey"
+],
+"label": [
+"one-party period of Turkish history"
+],
+"successor": [
+"Q6934483"
+]
+},
+"Q730": {
+"alias": [
+"sr",
+"Surinam",
+"Dutch Guiana",
+"Republic of Surinam",
+"Republic of Suriname",
+"Surrinam"
+],
+"demonym": [
+"Surinamese"
+],
+"iso3": "SUR",
+"label": [
+"Suriname"
+]
+},
+"Q7318": {
+"alias": [
+"Third Reich",
+"German Reich",
+"Greater German Reich",
+"Hitler's Third Reich",
+"Thousand-Year Reich",
+"Nazi-Germany"
+],
+"label": [
+"Nazi Germany"
+],
+"successor": [
+"Q55300",
+"Q55304",
+"Q55306",
+"Q55309"
+]
+},
+"Q733": {
+"alias": [
+"Heart of South America",
+"Republic of Paraguay"
+],
+"demonym": [
+"Paraguayan"
+],
+"iso3": "PRY",
+"label": [
+"Paraguay"
+]
+},
+"Q734": {
+"alias": [
+"gy",
+"Co-operative Republic of Guyana",
+"Republic of Guyana"
+],
+"demonym": [
+"Guyanese"
+],
+"iso3": "GUY",
+"label": [
+"Guyana"
+]
+},
+"Q736": {
+"alias": [
+"Republic of Ecuador",
+"Republic of the Equator",
+"The Ecuadorian State",
+"Republic of Equator"
+],
+"demonym": [
+"Ecuadorian",
+"Ecuadoran"
+],
+"iso3": "ECU",
+"label": [
+"Ecuador"
+]
+},
+"Q739": {
+"alias": [
+"Colombiá",
+"Republic of Colombia",
+"The Republic of Colombia"
+],
+"demonym": [
+"Colombian"
+],
+"iso3": "COL",
+"label": [
+"Colombia"
+]
+},
+"Q750": {
+"alias": [
+"Bolivia (Plurinational State of)",
+"Plurinational State of Bolivia",
+"Republic of Bolivia"
+],
+"demonym": [
+"Bolivian"
+],
+"iso3": "BOL",
+"label": [
+"Bolivia"
+]
+},
+"Q752431": {
+"alias": [
+"New Hebrides Condominium"
+],
+"iso3": "NHB",
+"label": [
+"New Hebrides"
+]
+},
+"Q754": {
+"alias": [
+"Republic of Trinidad and Tobago",
+"tt",
+"Trinidad & Tobago"
+],
+"demonym": [
+"Trinidadian"
+],
+"iso3": "TTO",
+"label": [
+"Trinidad and Tobago"
+]
+},
+"Q756617": {
+"alias": [
+"Denmark",
+"Danish Realm",
+"Danmarkar Ríki",
+"Danmarkip Naalagaaffik",
+"Danmarks Rige",
+"Kongeriget Danmark",
+"Kongsríki Danmarkar",
+"Kunngeqarfik Danmarki",
+"Realm of Denmark",
+"Danish Commonwealth"
+],
+"demonym": [
+"Danish",
+"dane",
+"danes"
+],
+"label": [
+"Kingdom of Denmark"
+],
+"successor": [
+"Q3591815"
+]
+},
+"Q757": {
+"alias": [
+"St. Vincent",
+"St Vincent",
+"Saint Vincent",
+"vc",
+"St Vincent and the Grenadines",
+"St. Vincent and the Grenadines",
+"vct"
+],
+"demonym": [
+"Saint Vincentians",
+"Vincentians",
+"Vincy",
+"Vincentian",
+"Saint Vincentian"
+],
+"iso3": "VCT",
+"label": [
+"Saint Vincent and the Grenadines"
+]
+},
+"Q760": {
+"alias": [
+"St. Lucia",
+"lca",
+"Hewanorra",
+"Iyonola",
+"lc",
+"St Lucia"
+],
+"demonym": [
+"Saint Lucian"
+],
+"iso3": "LCA",
+"label": [
+"Saint Lucia"
+]
+},
+"Q763": {
+"alias": [
+"Federation of Saint Christopher and Nevis",
+"Federation of Saint Kitts and Nevis",
+"Kitts & Nevis",
+"Kitts and Nevis",
+"Saint Christopher and Nevis",
+"St Kitts & Nevis",
+"St Kitts and Nevis",
+"St. Kitts & Nevis",
+"St. Kitts and Nevis"
+],
+"demonym": [
+"Nevisian",
+"Kittitian"
+],
+"iso3": "KNA",
+"label": [
+"Saint Kitts and Nevis"
+]
+},
+"Q766": {
+"alias": [
+"JA",
+"Commonwealth of Jamaica"
+],
+"demonym": [
+"Jamaican"
+],
+"iso3": "JAM",
+"label": [
+"Jamaica"
+]
+},
+"Q766445": {
+"alias": [
+"Uchina"
+],
+"label": [
+"Okinawa Prefecture"
+]
+},
+"Q769": {
+"alias": [
+"GRN",
+"gd"
+],
+"demonym": [
+"Grenadian"
+],
+"iso3": "GRD",
+"label": [
+"Grenada"
+]
+},
+"Q77": {
+"alias": [
+"uy",
+"URU",
+"Eastern Republic of Uruguay",
+"Oriental Republic of Uruguay"
+],
+"demonym": [
+"Uruguayan"
+],
+"iso3": "URY",
+"label": [
+"Uruguay"
+]
+},
+"Q7721124": {
+"label": [
+"The Canadas"
+],
+"successor": [
+"Q1121436"
+]
+},
+"Q774": {
+"alias": [
+"GT",
+"GTM",
+"gt",
+"Republic of Guatemala"
+],
+"demonym": [
+"Guatemalan"
+],
+"iso3": "GTM",
+"label": [
+"Guatemala"
+]
+},
+"Q778": {
+"alias": [
+"Bahamas",
+"bs",
+"Bahama Islands",
+"Commonwealth of the Bahamas",
+"Commonwealth of The Bahamas",
+"Bahamas, The"
+],
+"demonym": [
+"Bahamian"
+],
+"iso3": "BHS",
+"label": [
+"The Bahamas"
+]
+},
+"Q781": {
+"alias": [
+"Antigua-Barbuda",
+"Antigua & Barbuda",
+"Antigua–Barbuda"
+],
+"demonym": [
+"Antigua and Barbuda",
+"Antiguan",
+"Barbudan"
+],
+"iso3": "ATG",
+"label": [
+"Antigua and Barbuda"
+]
+},
+"Q783": {
+"alias": [
+"HON",
+"hn",
+"Honduran Republic",
+"Republic of Honduras"
+],
+"demonym": [
+"Honduran"
+],
+"iso3": "HND",
+"label": [
+"Honduras"
+]
+},
+"Q784": {
+"alias": [
+"Commonwealth of Dominica",
+"Island of Dominica",
+"The Commonwealth of Dominica",
+"Wai'tu kubuli",
+"Wai‘tu kubuli",
+"DOM",
+"dm"
+],
+"demonym": [
+"Dominican"
+],
+"iso3": "DMA",
+"label": [
+"Dominica"
+]
+},
+"Q785": {
+"alias": [
+"Isle of Jersey",
+"Iersey",
+"je",
+"Jersey Island",
+"Jerri",
+"Bailliage de Jerri",
+"Bailliage de Jèrri",
+"Bailliage de Jersey",
+"Balliwick of Jersey",
+"I. Iersey",
+"I. Jersey",
+"Iersey I.",
+"Jèrri",
+"Jersey I."
+],
+"demonym": [
+"Islander",
+"Jersey bean",
+"Jerseyman",
+"Jerseywoman"
+],
+"iso3": "JEY",
+"label": [
+"Jersey"
+]
+},
+"Q786": {
+"alias": [
+"RD",
+"Dominicana",
+"DomRep",
+"Republica Dominicana",
+"República Dominicana"
+],
+"demonym": [
+"Dominican"
+],
+"iso3": "DOM",
+"label": [
+"Dominican Republic"
+]
+},
+"Q79": {
+"alias": [
+"Misr",
+"Republic of Egypt",
+"Arab Rep. Egypt",
+"Arab Republic of Egypt",
+"Rep. Egypt"
+],
+"demonym": [
+"Egyptian"
+],
+"iso3": "EGY",
+"label": [
+"Egypt"
+]
+},
+"Q790": {
+"alias": [
+"Hayti",
+"ht",
+"HAI",
+"Ayiti",
+"Haitian Republic",
+"Republic of Haiti"
+],
+"demonym": [
+"Haitian"
+],
+"iso3": "HTI",
+"label": [
+"Haiti"
+]
+},
+"Q792": {
+"alias": [
+"Salvador",
+"ESA",
+"sv",
+"Republic of El Salvador"
+],
+"demonym": [
+"Salvadoran"
+],
+"iso3": "SLV",
+"label": [
+"El Salvador"
+]
+},
+"Q794": {
+"alias": [
+"IRI",
+"ir",
+"Islamic Rep. Iran",
+"Islamic Republic of Iran"
+],
+"demonym": [
+"Iranian",
+"Persian"
+],
+"iso3": "IRN",
+"label": [
+"Iran"
+]
+},
+"Q795427": {
+"alias": [
+"Province of Upper Canada"
+],
+"label": [
+"Upper Canada"
+],
+"successor": [
+"Q1121436",
+"Q14923076"
+]
+},
+"Q796": {
+"alias": [
+"Republic of Iraq",
+"iq"
+],
+"demonym": [
+"Iraqi"
+],
+"iso3": "IRQ",
+"label": [
+"Iraq"
+]
+},
+"Q797422": {
+"alias": [
+"Upper Volta"
+],
+"demonym": [
+"Upper Voltans",
+"Upper Voltan"
+],
+"iso3": "HVO",
+"label": [
+"Republic of Upper Volta"
+]
+},
+"Q798431": {
+"alias": [
+"Dahomey"
+],
+"iso3": "DHY",
+"label": [
+"Republic of Dahomey"
+]
+},
+"Q800": {
+"alias": [
+"cr",
+"Republic of Costa Rica"
+],
+"demonym": [
+"Costa Rican",
+"Costa Ricans"
+],
+"iso3": "CRI",
+"label": [
+"Costa Rica"
+]
+},
+"Q801": {
+"alias": [
+"State of Israel",
+"ISR",
+"il",
+"Yisrael"
+],
+"demonym": [
+"Israelis",
+"Israeli"
+],
+"iso3": "ISR",
+"label": [
+"Israel"
+]
+},
+"Q804": {
+"alias": [
+"pa",
+"Republic of Panama"
+],
+"demonym": [
+"Panamanian"
+],
+"iso3": "PAN",
+"label": [
+"Panama"
+]
+},
+"Q805": {
+"alias": [
+"ye",
+"Rep. Yemen",
+"Republic of Yemen"
+],
+"demonym": [
+"Yemeni"
+],
+"iso3": "YEM",
+"label": [
+"Yemen"
+]
+},
+"Q810": {
+"alias": [
+"HKJ",
+"Yarden",
+"Giordania",
+"Hashemite Kingdom of Jordan",
+"ISO 3166-1:JO",
+"Kingdom of Jordan",
+"State of Jordan"
+],
+"demonym": [
+"Jordanian"
+],
+"iso3": "JOR",
+"label": [
+"Jordan"
+]
+},
+"Q811": {
+"alias": [
+"NCA",
+"NI",
+"NIC",
+"ni",
+"Republic of Nicaragua"
+],
+"demonym": [
+"Nicaraguan"
+],
+"iso3": "NIC",
+"label": [
+"Nicaragua"
+]
+},
+"Q813": {
+"alias": [
+"kg",
+"Kyrgyz Republic"
+],
+"demonym": [
+"Kyrgyzstani",
+"Kyrgyz"
+],
+"iso3": "KGZ",
+"label": [
+"Kyrgyzstan"
+]
+},
+"Q817": {
+"alias": [
+"kw",
+"State of Kuwait"
+],
+"demonym": [
+"Kuwaiti"
+],
+"iso3": "KWT",
+"label": [
+"Kuwait"
+]
+},
+"Q819": {
+"alias": [
+"la",
+"Lao PDR",
+"Lao People's Democratic Republic"
+],
+"demonym": [
+"Laos",
+"Laotian",
+"Laotians",
+"Lao"
+],
+"iso3": "LAO",
+"label": [
+"Laos"
+]
+},
+"Q81931": {
+"alias": [
+"CSA",
+"Confederate States",
+"Confederacy",
+"C.S.",
+"CS",
+"C.S.A.",
+"the Confederacy",
+"the Confederate States",
+"the Confederate States of America",
+"the rebellious States",
+"the seceding States",
+"the Southern Confederacy",
+"the States in rebellion"
+],
+"demonym": [
+"Confederate",
+"Johnny Reb"
+],
+"label": [
+"Confederate States of America"
+],
+"successor": [
+"Q30"
+]
+},
+"Q822": {
+"alias": [
+"lb",
+"Lebanese Republic",
+"Lubnan",
+"Republic of Lebanon",
+"State of Lebanon"
+],
+"demonym": [
+"Lebanese"
+],
+"iso3": "LBN",
+"label": [
+"Lebanon"
+]
+},
+"Q826": {
+"alias": [
+"MDV",
+"mv",
+"Republic of Maldives"
+],
+"demonym": [
+"Maldivian"
+],
+"iso3": "MDV",
+"label": [
+"Maldives"
+]
+},
+"Q830084": {
+"alias": [
+"Brunswick-Wolfenbüttel"
+],
+"label": [
+"Principality of Brunswick-Wolfenbüttel"
+],
+"successor": [
+"Q326029"
+]
+},
+"Q83286": {
+"alias": [
+"Yugoslavia",
+"SFR Yugoslavia",
+"SFRY"
+],
+"iso3": "YUG",
+"label": [
+"Socialist Federal Republic of Yugoslavia"
+]
+},
+"Q833": {
+"alias": [
+"Federation of Malaysia",
+"Malaysia Federation"
+],
+"demonym": [
+"Malaysian"
+],
+"iso3": "MYS",
+"label": [
+"Malaysia"
+]
+},
+"Q836": {
+"alias": [
+"Union of Burma",
+"Republic of the Union of Myanmar"
+],
+"demonym": [
+"Burmese",
+"Myanma"
+],
+"iso3": "MMR",
+"label": [
+"Myanmar"
+]
+},
+"Q837": {
+"alias": [
+"Palpa",
+"Balbo",
+"Nekbal",
+"Bal-bo",
+"Bal-po'i yul",
+"Bal-yul",
+"Balpo",
+"Balpo-yul",
+"Federal Democratic Republic of Nepal",
+"Naipál",
+"Naipala",
+"Naipála",
+"Ne-pel",
+"Necbal",
+"Nehpal",
+"Nei-pal",
+"Nekpal",
+"Népaal",
+"Nepál",
+"Népál",
+"Nepall",
+"Nepaul",
+"Nercerri",
+"Ni-po-lo",
+"Ni-po-louo",
+"Niepal",
+"Nipal",
+"Pa-eul-pou",
+"Pa-le-pou",
+"Pa-lo-pou",
+"Pai-pou",
+"Paï-pou",
+"Palpou"
+],
+"demonym": [
+"Nepali",
+"Nepalese"
+],
+"iso3": "NPL",
+"label": [
+"Nepal"
+]
+},
+"Q838261": {
+"alias": [
+"FRY",
+"Yugoslavia",
+"FR Yugoslavia",
+"Third  Yugoslavia"
+],
+"iso3": "YUG",
+"label": [
+"Federal Republic of Yugoslavia"
+]
+},
+"Q838291": {
+"alias": [
+"People's Republic of Montenegro",
+"PR Montenegro",
+"Socijalistička Republika Crna Gora",
+"SR Crna Gora",
+"SR Montenegro"
+],
+"label": [
+"Socialist Republic of Montenegro"
+],
+"successor": [
+"Q1150680"
+]
+},
+"Q83891": {
+"alias": [
+"Ērān",
+"Ērānshahr",
+"Neo-Persian Empire",
+"Sasanian Persia",
+"Sasanid Empire",
+"Sasanid Persia",
+"Sassanian Empire",
+"Sassanian Persia",
+"Sassanid Empire",
+"Sassanid Persia",
+"Second Persian Empire"
+],
+"demonym": [
+"Persian",
+"Sassanian"
+],
+"label": [
+"Sasanian Empire"
+]
+},
+"Q842": {
+"alias": [
+"Uman",
+"om",
+"omn",
+"Sultanate of Oman"
+],
+"demonym": [
+"Omani"
+],
+"iso3": "OMN",
+"label": [
+"Oman"
+]
+},
+"Q842794": {
+"alias": [
+"Ceauşescu Romania",
+"Ceauşescu Rumania",
+"Republica Socialistă România",
+"RS Romania",
+"RS România",
+"Socialist Republic of Rumania",
+"SR Romania",
+"SR Rumania"
+],
+"label": [
+"Socialist Republic of Romania"
+],
+"successor": [
+"Q218"
+]
+},
+"Q842829": {
+"alias": [
+"🇸🇯",
+"sj"
+],
+"iso3": "SJM",
+"label": [
+"Svalbard and Jan Mayen"
+]
+},
+"Q843": {
+"alias": [
+"pk",
+"Islamic Republic of Pakistan",
+"Republic of Pakistan",
+"Hồi Quốc",
+"Tây Hồi"
+],
+"demonym": [
+"Pakistani"
+],
+"iso3": "PAK",
+"label": [
+"Pakistan"
+]
+},
+"Q846": {
+"alias": [
+"qat",
+"qa",
+"State of Qatar"
+],
+"demonym": [
+"Qatari"
+],
+"iso3": "QAT",
+"label": [
+"Qatar"
+]
+},
+"Q851": {
+"alias": [
+"Kingdom of Saudi Arabia",
+"Saudi"
+],
+"iso3": "SAU",
+"label": [
+"Saudi Arabia"
+]
+},
+"Q854": {
+"alias": [
+"SRI",
+"Ceylan",
+"ce",
+"Serendib",
+"Taprobane",
+"sri",
+"Srilanka",
+"Democratic Socialist Republic of Sri Lanka",
+"Lanka, Sri",
+"lk",
+"lke"
+],
+"demonym": [
+"Sri Lankan"
+],
+"iso3": "LKA",
+"label": [
+"Sri Lanka"
+]
+},
+"Q858": {
+"alias": [
+"Sūriyā",
+"Syrian Arab Republic"
+],
+"demonym": [
+"Syrian"
+],
+"iso3": "SYR",
+"label": [
+"Syria"
+]
+},
+"Q862304": {
+"alias": [
+"Great Liao",
+"Kara Khitan Khanate",
+"Western Liao"
+],
+"label": [
+"Qara Khitai"
+],
+"successor": [
+"Q12557"
+]
+},
+"Q863": {
+"alias": [
+"Republic of Tajikistan",
+"tj"
+],
+"demonym": [
+"Tajikistani"
+],
+"iso3": "TJK",
+"label": [
+"Tajikistan"
+]
+},
+"Q8646": {
+"alias": [
+"HKSAR",
+"Hong Kong SAR",
+"Hong Kong SAR, China",
+"Hong Kong Special Administrative Region",
+"Hong Kong Special Administrative Region of the People's Republic of China",
+"Hong Kong, China",
+"Hongkong"
+],
+"demonym": [
+"Hong Kong people",
+"Hong Kong",
+"Hongkonger"
+],
+"iso3": "HKG",
+"label": [
+"Hong Kong"
+]
+},
+"Q865": {
+"alias": [
+"ROC",
+"Chinese Taipei",
+"TWN",
+"Taiwan",
+"Republic of China (Taiwan)",
+"China, Republic of",
+"Chinese Republic",
+"TW",
+"Republic of China",
+"Nationalist China",
+"Free China",
+"Taiwan ROC",
+"Chunghwa Minkuo",
+"Chunghwa Minkwo",
+"The ROC"
+],
+"demonym": [
+"Taiwan",
+"Taiwanese",
+"taiwanese"
+],
+"iso3": "TWN",
+"label": [
+"Taiwan"
+]
+},
+"Q86673759": {
+"label": [
+"Provisional Municipality of Venice"
+]
+},
+"Q869": {
+"alias": [
+"th",
+"Thai",
+"Kingdom of Siam",
+"Kingdom of Thailand",
+"The Kingdom of Siam",
+"The Kingdom of Thailand",
+"Prathet Thai",
+"Ratcha-anachak Thai"
+],
+"demonym": [
+"Thai"
+],
+"iso3": "THA",
+"label": [
+"Thailand"
+]
+},
+"Q8733": {
+"alias": [
+"Ch'ing China",
+"Ch'ing dynasty",
+"Ch'ing Empire",
+"Chinese-Tartar empire",
+"Empire of the Great Qing",
+"Great Ching dynasty",
+"Great Pure dynasty",
+"Great Qing",
+"Great Qing Empire",
+"Great Qing state",
+"Great Tsing dynasty",
+"Manchu China",
+"Manchu dynasty",
+"Manchu empire",
+"Manchu Tartar dynasty",
+"Qing China",
+"Qing Empire",
+"Ta Tsing Empire",
+"Ta-tsing dynasty",
+"Tai Ching Ti Kuo",
+"Tai-tsing dynasty",
+"Tartar Chinese Empire",
+"Tartar-Manchu dynasty",
+"Tsing dynasty"
+],
+"label": [
+"Qing dynasty"
+],
+"successor": [
+"Q865"
+]
+},
+"Q874": {
+"alias": [
+"TKM",
+"tm",
+"Turkmenia"
+],
+"demonym": [
+"Turkmen",
+"Turkmenistani"
+],
+"iso3": "TKM",
+"label": [
+"Turkmenistan"
+]
+},
+"Q878": {
+"alias": [
+"Emirates",
+"ae",
+"the United Arab Emirates",
+"the Emirates",
+"the U.A.E.",
+"the UAE",
+"U.A.E."
+],
+"demonym": [
+"Emirati",
+"Emiri",
+"Emirian"
+],
+"iso3": "ARE",
+"label": [
+"United Arab Emirates"
+]
+},
+"Q881": {
+"alias": [
+"VNM",
+"VN",
+"Viet Nam",
+"SRV",
+"VIE",
+"Socialist Republic of Viet Nam",
+"Socialist Republic of Vietnam",
+"Việt Nam"
+],
+"demonym": [
+"Vietnamese"
+],
+"iso3": "VNM",
+"label": [
+"Vietnam"
+]
+},
+"Q884": {
+"alias": [
+"Republic of Korea",
+"Silla",
+"Choson",
+"Korea (South)",
+"Hanguk",
+"Daehan Minguk",
+"Daehanminguk",
+"Korea Republic",
+"Rep. Korea",
+"S. Korea"
+],
+"demonym": [
+"South Korean"
+],
+"iso3": "KOR",
+"label": [
+"South Korea"
+]
+},
+"Q889": {
+"alias": [
+"Affghanistan",
+"Affghanisthan",
+"Affghaunistan",
+"Afghania",
+"Afghanisthan",
+"Afghaunistan",
+"Afghaunistaun"
+],
+"demonym": [
+"Afghan"
+],
+"iso3": "AFG",
+"label": [
+"Afghanistan"
+]
+},
+"Q902": {
+"alias": [
+"bd",
+"Bangla Desh",
+"Country of Bengal",
+"Land of Bengal",
+"People's Republic of Bangladesh"
+],
+"demonym": [
+"Bangladeshi"
+],
+"iso3": "BGD",
+"label": [
+"Bangladesh"
+]
+},
+"Q912": {
+"alias": [
+"ml",
+"Republic of Mali"
+],
+"demonym": [
+"Malian"
+],
+"iso3": "MLI",
+"label": [
+"Mali"
+]
+},
+"Q916": {
+"alias": [
+"Ngola",
+"ao",
+"Republic of Angola"
+],
+"demonym": [
+"Angolan"
+],
+"iso3": "AGO",
+"label": [
+"Angola"
+]
+},
+"Q917": {
+"alias": [
+"BHU",
+"Kingdom of Bhutan"
+],
+"demonym": [
+"Bhutanese"
+],
+"iso3": "BTN",
+"label": [
+"Bhutan"
+]
+},
+"Q921": {
+"alias": [
+"bn",
+"Nation of Brunei, the Abode of Peace",
+"Negara Brunei Darussalam"
+],
+"iso3": "BRN",
+"label": [
+"Brunei"
+]
+},
+"Q924": {
+"alias": [
+"United Republic of Tanzania",
+"Tanzania, United Republic of",
+"tz",
+"tza",
+"United Republic of Tanganyika and Zanzibar"
+],
+"demonym": [
+"Tanzanian"
+],
+"iso3": "TZA",
+"label": [
+"Tanzania"
+]
+},
+"Q928": {
+"alias": [
+"RP",
+"Republic of the Philippines",
+"Philippine Islands",
+"The Philippines"
+],
+"demonym": [
+"Filipino",
+"Filipina",
+"Philippine"
+],
+"iso3": "PHL",
+"label": [
+"Philippines"
+]
+},
+"Q929": {
+"alias": [
+"Central Africa",
+"cf"
+],
+"demonym": [
+"Central African"
+],
+"iso3": "CAF",
+"label": [
+"Central African Republic"
+]
+},
+"Q940741": {
+"alias": [
+"Hungarian Republic"
+],
+"label": [
+"Second Hungarian Republic"
+],
+"successor": [
+"Q16410"
+]
+},
+"Q945": {
+"alias": [
+"tg",
+"Togolese Republic"
+],
+"demonym": [
+"Togolese"
+],
+"iso3": "TGO",
+"label": [
+"Togo"
+]
+},
+"Q948": {
+"alias": [
+"tn",
+"Republic of Tunisia",
+"Tunisian Republic"
+],
+"demonym": [
+"Tunisian"
+],
+"iso3": "TUN",
+"label": [
+"Tunisia"
+]
+},
+"Q953": {
+"alias": [
+"Zed",
+"Republic of Zambia"
+],
+"demonym": [
+"Zambian",
+"Zambians"
+],
+"iso3": "ZMB",
+"label": [
+"Zambia"
+]
+},
+"Q954": {
+"alias": [
+"Rhodesia",
+"Southern Rhodesia",
+"Zimbabwe Rhodesia",
+"Republic of Zimbabwe"
+],
+"demonym": [
+"Zimbabwean",
+"Zimbabweans"
+],
+"iso3": "ZWE",
+"label": [
+"Zimbabwe"
+]
+},
+"Q958": {
+"alias": [
+"ss",
+"SSD",
+"Southern Sudan",
+"Republic of South Sudan"
+],
+"demonym": [
+"South Sudanese"
+],
+"iso3": "SSD",
+"label": [
+"South Sudan"
+]
+},
+"Q96": {
+"alias": [
+"United Mexican States",
+"mx",
+"MXN",
+"Mexican Republic",
+"Mexican United States",
+"US of M",
+"United States of Mexico"
+],
+"demonym": [
+"Mexican",
+"Mexicans"
+],
+"iso3": "MEX",
+"label": [
+"Mexico"
+]
+},
+"Q962": {
+"alias": [
+"Republic of Benin"
+],
+"demonym": [
+"Beninese"
+],
+"iso3": "BEN",
+"label": [
+"Benin"
+]
+},
+"Q963": {
+"alias": [
+"bw",
+"Lefatshe la Botswana",
+"Republic of Botswana"
+],
+"demonym": [
+"Botswanan",
+"Botswanans",
+"Batswana",
+"Motswana"
+],
+"iso3": "BWA",
+"label": [
+"Botswana"
+]
+},
+"Q9648": {
+"alias": [
+"Falklands",
+"FK",
+"Islas Malvinas",
+"FLK",
+"Malvinas",
+"Malvinas Islands"
+],
+"iso3": "FLK",
+"label": [
+"Falkland Islands"
+]
+},
+"Q965": {
+"alias": [
+"bf",
+"Republic of Burkina Faso",
+"Republic of Upper Volta (-1984)"
+],
+"demonym": [
+"Burkinabé",
+"Burkinabè",
+"Burkinabe"
+],
+"iso3": "BFA",
+"label": [
+"Burkina Faso"
+]
+},
+"Q967": {
+"alias": [
+"bi",
+"Gouvernement du Burundi",
+"Republic of Burundi",
+"Republika y'Uburundi"
+],
+"demonym": [
+"Burundian"
+],
+"iso3": "BDI",
+"label": [
+"Burundi"
+]
+},
+"Q9676": {
+"alias": [
+"Man",
+"the Isle of Man",
+"Mann",
+"Manx",
+"I. M.",
+"I. Man",
+"I. Mann",
+"I. Mannin",
+"Isle of Mann"
+],
+"demonym": [
+"Manx"
+],
+"iso3": "IMN",
+"label": [
+"Isle of Man"
+]
+},
+"Q970": {
+"alias": [
+"the Comoros",
+"km",
+"al-Ittiḥād al-Qumurī",
+"Juzur al-Qamar",
+"Juzur al-Qumur",
+"Massiwa ya komori",
+"ouvoimoja wakomori",
+"Udzima wa Komori",
+"Union des Comores",
+"Union of the Comoros"
+],
+"demonym": [
+"Comorian",
+"Comoran",
+"Comorans",
+"Comorians"
+],
+"iso3": "COM",
+"label": [
+"Comoros"
+]
+},
+"Q971": {
+"alias": [
+"Congo",
+"CGO",
+"cg",
+"Congo (Brazzaville)",
+"Congo Republic",
+"Congo-Brazzaville",
+"Rep. Congo",
+"Republic of Congo",
+"Republique du Congo",
+"République du Congo"
+],
+"demonym": [
+"Congolese"
+],
+"iso3": "COG",
+"label": [
+"Republic of the Congo"
+]
+},
+"Q974": {
+"alias": [
+"Congo (Kinshasa)",
+"Dem. Rep. Congo",
+"Dem. Republic of Congo",
+"Dem. Republic of the Congo",
+"Democratic Republic of Congo",
+"DR Congo",
+"DRC",
+"D.R.C.",
+"COD",
+"cd"
+],
+"demonym": [
+"Congolese"
+],
+"iso3": "COD",
+"label": [
+"Democratic Republic of the Congo"
+]
+},
+"Q977": {
+"alias": [
+"dj",
+"Jabuuti",
+"Gabuuti",
+"Jībūtī",
+"Republic of Djibouti"
+],
+"demonym": [
+"Djiboutian"
+],
+"iso3": "DJI",
+"label": [
+"Djibouti"
+]
+},
+"Q983": {
+"alias": [
+"GEQ",
+"gq",
+"Republic of Equatorial Guinea"
+],
+"demonym": [
+"Equatorial Guinean",
+"Equatoguinean"
+],
+"iso3": "GNQ",
+"label": [
+"Equatorial Guinea"
+]
+},
+"Q986": {
+"alias": [
+"er",
+"Ertrā",
+"Iritriyā",
+"State of Eritrea"
+],
+"demonym": [
+"Eritrean"
+],
+"iso3": "ERI",
+"label": [
+"Eritrea"
+]
+},
+"Q9903": {
+"alias": [
+"Ming",
+"Empire of the Great Ming",
+"Great Ming",
+"Ming China",
+"Ming Empire",
+"Ming era",
+"Ming imperium",
+"Ming period",
+"Ming-era"
+],
+"label": [
+"Ming dynasty"
+],
+"successor": [
+"Q8733",
+"Q1198163",
+"Q2370784"
+]
+}
+}

@@ -1,0 +1,18 @@
+# Versions the results in runs/ were produced with (read from the environment on 2026-11-13, restricted
+# to packages the code actually imports).  The core -- rtg/ and its tests -- needs only the first block.
+
+# core: the LP, the MILP baselines, the tests
+numpy==2.3.5
+scipy==1.18.0          # HiGHS, through scipy.optimize.linprog / milp
+scikit-learn==1.9.0    # the learned inverter A3+
+pytest==9.1.1
+
+# text pipeline: the NLI gate, embeddings, local and paid attackers
+torch==2.11.0          # installed here as 2.11.0+cu129
+transformers==5.13.1
+openai==2.53.0         # also the client for local vLLM servers
+requests==2.34.2
+
+# analysis and figures
+pandas==3.0.5
+matplotlib==3.11.1

@@ -1,0 +1,130 @@
+{
+ "floor": {
+  "tab": [
+   49,
+   46,
+   49
+  ],
+  "adult": [
+   28,
+   23,
+   28
+  ],
+  "r2": [
+   28,
+   24,
+   28
+  ],
+  "total": [
+   105,
+   93,
+   105
+  ]
+ },
+ "tier_a": {
+  "tab": [
+   54,
+   50,
+   39,
+   11,
+   0,
+   19
+  ],
+  "adult": [
+   36,
+   33,
+   22,
+   11,
+   0,
+   15
+  ],
+  "r2": [
+   36,
+   34,
+   24,
+   10,
+   0,
+   10
+  ]
+ },
+ "tallies": {
+  "cost": {
+   "tab": [
+    40,
+    7,
+    0
+   ],
+   "adult": [
+    23,
+    5,
+    0
+   ],
+   "r2": [
+    19,
+    9,
+    0
+   ]
+  },
+  "suppressed": {
+   "tab": [
+    40,
+    4,
+    3
+   ],
+   "adult": [
+    21,
+    7,
+    0
+   ],
+   "r2": [
+    15,
+    12,
+    1
+   ]
+  },
+  "mutual_information": {
+   "tab": [
+    37,
+    3,
+    7
+   ],
+   "adult": [
+    21,
+    5,
+    2
+   ],
+   "r2": [
+    13,
+    9,
+    6
+   ]
+  },
+  "bayes_vulnerability": {
+   "tab": [
+    7,
+    7,
+    33
+   ],
+   "adult": [
+    3,
+    12,
+    13
+   ],
+   "r2": [
+    6,
+    11,
+    11
+   ]
+  }
+ },
+ "sources": [
+  "runs/rtg/e1/rtg_gains.json",
+  "runs/rtg/e1/rtg_gains_adult.json",
+  "runs/rtg/e1/rtg_frontier.json",
+  "runs/rtg/e1/rtg_frontier_adult.json",
+  "runs/rtg/e1/vuln_floor.json",
+  "runs/rtg/e1/vuln_floor_adult.json",
+  "runs/rtg/e1/tier_a.json",
+  "runs/rtg/e1/tier_a_adult.json"
+ ]
+}
